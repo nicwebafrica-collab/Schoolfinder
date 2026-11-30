@@ -270,19 +270,45 @@ if (pageFiles.length || fs.existsSync(path.join(root, "sitemap.xml"))) {
       check(sitemap.indexOf("<loc>https://schoolmap.co.za/school/" + raw.id + "/</loc>") !== -1, "sitemap.xml: missing " + raw.id);
     });
   });
-  // Links between pages ("Other schools nearby", the list page) only go to live school pages: no broken links for Google or parents.
+  // School group pages (school/chain/<slug>/, e.g. all Curro schools side by side, 30 Nov 2026). They show prices from
+  // several schools, so each must list exactly the live schools whose name starts with the group's name, and be built
+  // from today's records of all of them plus the cost maths. Otherwise one member's new fee could leave an old price here.
+  check(!liveIds.chain, "data: no school may have the id \"chain\" (the school group pages use school/chain/)");
+  var rawLive = {};
+  (index.areas || []).forEach(function (a) { JSON.parse(read("data/" + a.file)).forEach(function (raw) { rawLive[raw.id] = raw; }); });
+  var chainPages = {};
+  pageFiles.forEach(function (f) {
+    var m = /^school\/chain\/([a-z0-9-]+)\/index\.html$/.exec(f);
+    if (!m) return;
+    chainPages[m[1]] = true;
+    var p = read(f);
+    var name = ((p.match(/<meta name="schoolmap-chain" content="([^"]+)">/) || [])[1] || "").replace(/&amp;/g, "&").replace(/&#39;/g, "'");
+    var listed = ((p.match(/<meta name="schoolmap-members" content="([a-z0-9 -]*)">/) || [])[1] || "").split(" ").filter(Boolean);
+    var want = Object.keys(rawLive).filter(function (id) { return name && String(rawLive[id].name).indexOf(name + " ") === 0; }).sort();
+    check(name.length > 0 && listed.length >= 2, f + ": group page without a group name or with fewer than 2 schools");
+    check(listed.join(" ") === want.join(" "), f + ": lists " + listed.length + " schools but " + want.length + " live schools start with \"" + name + " \". Rebuild the school pages");
+    var fp = crypto.createHash("sha256").update(want.map(function (id) { return JSON.stringify(rawLive[id]); }).join("\n") + "\n" + maths).digest("hex").slice(0, 32);
+    check((p.match(/<meta name="schoolmap-data" content="([0-9a-f]+)">/) || [])[1] === fp, f + ": out of date (a school's data or the cost maths changed). Rebuild the school pages");
+    check(sitemap.indexOf("<loc>https://schoolmap.co.za/school/chain/" + m[1] + "/</loc>") !== -1, "sitemap.xml: missing school/chain/" + m[1] + "/");
+  });
+  // Links between pages ("Other schools nearby", the list page, group pages) only go to live pages: no broken links for Google or parents.
   pageFiles.forEach(function (f) {
     (read(f).match(/href="\/school\/[^"#]+"/g) || []).forEach(function (h) {
+      var c = /^href="\/school\/chain\/([a-z0-9-]+)\/"$/.exec(h);
+      if (c) { check(!!chainPages[c[1]], f + ": links to a group page that doesn't exist: " + h); return; }
       var m = /^href="\/school\/([a-z0-9-]+)\/"$/.exec(h);
       check(!!m && !!liveIds[m[1]], f + ": links to a school page that isn't live: " + h);
     });
   });
   pageFiles.forEach(function (f) {
+    if (/^school\/chain\/[a-z0-9-]+\/index\.html$/.test(f)) return; // checked above
     var m = /^school\/([^\/]+)\/index\.html$/.exec(f);
     if (m) check(!!liveIds[m[1]], f + ": not a live school (removed, or not verified). It must not be published");
     else check(f === "school/index.html" || f === "our-data/index.html", f + ": unexpected file in school/ or our-data/");
   });
   (sitemap.match(/<loc>[^<]*<\/loc>/g) || []).forEach(function (l) {
+    var c = /^<loc>https:\/\/schoolmap\.co\.za\/school\/chain\/([a-z0-9-]+)\/<\/loc>$/.exec(l);
+    if (c) { check(!!chainPages[c[1]], "sitemap.xml: lists a group page that doesn't exist: " + l); return; }
     var m = /^<loc>https:\/\/schoolmap\.co\.za\/(?:school\/(?:([a-z0-9-]+)\/)?|our-data\/)?<\/loc>$/.exec(l);
     check(!!m && (!m[1] || !!liveIds[m[1]]), "sitemap.xml: lists something that isn't a live page: " + l);
   });
