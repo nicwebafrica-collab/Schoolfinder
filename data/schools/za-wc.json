@@ -3116,7 +3116,7 @@
       "registration": null,
       "deposit": null,
       "instalments": 10,
-      "notes": "Public boys' high school in Stellenbosch (fee-charging). 2027 school fees: one amount for the school, R76,200 per year, or R7,620 a month for 10 months (February to November). Hostel (boarding) fees are separate: R82,500 per year for boarders. The school's page prints the monthly hostel figure with a misprint, so it is not used; ask the school for the monthly hostel amount. The fees page shows no separate amounts per grade and no registration or deposit amounts. The 2027 exemption forms show no fee amounts.",
+      "notes": "Public boys' high school in Stellenbosch (fee-charging). 2027 school fees: one amount for the school, R76,200 per year, or R7,620 a month for 10 months (February to November). Hostel (boarding) fees are separate: R82,500 per year for boarders. The school's page prints the monthly hostel figure with a misprint, so it is not used; ask the school for the monthly hostel amount. The fees page shows no separate amounts per grade and no registration or deposit amounts.",
       "sourceKind": "the school's 2027 fees page",
       "byGrade": [
         {
@@ -4136,7 +4136,7 @@
         "amount": 20185,
         "frequency": "per term",
         "note": "Boarders only; printed as '2027 Hostel Fees, Termly'",
-        "applies": "some",
+        "applies": "boarders",
         "included": false
       }
     ]
