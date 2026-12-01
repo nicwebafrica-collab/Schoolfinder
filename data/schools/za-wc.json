@@ -1138,58 +1138,82 @@
       "monthly": null
     },
     "sports": [],
-    "lastChecked": "2026-11-12",
+    "lastChecked": "2026-12-01",
     "sources": [
-      "https://www.applewood.co.za/_files/ugd/b6b20c_a5f80813d9084bb5bfc0eb5ad78a2a7c.pdf"
+      "https://www.applewood.co.za/_files/ugd/b6b20c_64e6bf24621647f3a1217200f82237d2.pdf"
     ],
     "fees": {
-      "year": 2026,
-      "yearly": 40590,
-      "monthly": 3690,
-      "registration": 300,
+      "year": 2027,
+      "yearly": 42460,
+      "monthly": 3860,
+      "registration": null,
       "deposit": 3000,
       "instalments": 11,
-      "notes": "Independent school, Apple Blossoms to Grade 7. 2026 fees: Apple Blossoms R40,590 a year or R3,690 a month for 11 months (January to November); fees rise by grade up to R91,300 a year for Grades 4 to 7 (see grade list). Part-week places for Apple Blossoms: 2 days R22,990, 3 days R27,830, 4 days R33,000 a year. Annual payment by 31 January gets a 2.5% discount on school fees. R300 application fee, non-refundable, paid with the application. R3,000 non-refundable acceptance fee per child enrolled, which the sheet doesn't say comes off the fees. A swimming pool levy of R180 per child per month is not included in the fees; the sheet doesn't say for how many months or who pays, so ask the school.",
+      "notes": "Independent school, Apple Blossoms to Grade 7. 2027 fees per grade, monthly over 11 months (January to November) and the annual column: Apple Blossoms R3,860 (R42,460); Apple Pips and Busy Bees R4,280 (R47,080); Grade R R5,970 (R65,670); Grades 1-2 R7,550 (R83,050); Grade 3 R7,880 (R86,680); Grades 4-7 R8,680 (R95,480). Part-week places printed for Apple Blossoms (2 days R2,190 a month, 3 days R2,650, 4 days R3,140) and Apple Pips (2 days R2,340, 3 days R3,070, 4 days R3,500). Annual payment received by 31 January gets 2.5% off school fees only. Application and acceptance fee R3,300 on confirmation of a placement, made up of a R3,000 non-refundable deposit and a R300 application fee. Fees include tuition, stationery, sports transport, medical insurance, levies and outings. Not included: swimming pool levy, individual stationery, private lessons.",
+      "sourceKind": "the school's 2027 fee schedule",
       "byGrade": [
         {
           "grade": "Apple Blossoms",
-          "yearly": 40590,
-          "monthly": 3690
+          "yearly": 42460,
+          "monthly": 3860,
+          "instalments": 11
         },
         {
           "grade": "Apple Pips",
-          "yearly": 44990,
-          "monthly": 4090
+          "yearly": 47080,
+          "monthly": 4280,
+          "instalments": 11
         },
         {
           "grade": "Busy Bees",
-          "yearly": 44990,
-          "monthly": 4090
+          "yearly": 47080,
+          "monthly": 4280,
+          "instalments": 11
         },
         {
           "grade": "Grade R",
-          "yearly": 62810,
-          "monthly": 5710
+          "yearly": 65670,
+          "monthly": 5970,
+          "instalments": 11
         },
         {
           "grade": "Grades 1-2",
-          "yearly": 79420,
-          "monthly": 7220
+          "yearly": 83050,
+          "monthly": 7550,
+          "instalments": 11
         },
         {
           "grade": "Grade 3",
-          "yearly": 82940,
-          "monthly": 7540
+          "yearly": 86680,
+          "monthly": 7880,
+          "instalments": 11
         },
         {
           "grade": "Grades 4-7",
-          "yearly": 91300,
-          "monthly": 8300
+          "yearly": 95480,
+          "monthly": 8680,
+          "instalments": 11
         }
-      ],
-      "sourceKind": "the school's 2026 fee schedule"
+      ]
     },
-    "hiddenCosts": []
+    "hiddenCosts": [
+      {
+        "item": "Application fee",
+        "amount": 300,
+        "frequency": "once",
+        "note": "Part of the R3,300 application and acceptance fee, paid on confirmation of a placement",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Swimming pool levy",
+        "amount": 180,
+        "frequency": "monthly",
+        "note": "R180 per child per month, not included in the fees; the sheet does not say for how many months",
+        "applies": "everyone",
+        "included": false
+      }
+    ]
   },
   {
     "id": "capella-house",
@@ -3081,33 +3105,34 @@
       "monthly": null
     },
     "sports": [],
-    "lastChecked": "2026-11-16",
+    "lastChecked": "2026-12-01",
     "sources": [
       "https://paulroos.co.za/fooie-fees/"
     ],
     "fees": {
-      "year": 2026,
-      "yearly": 69300,
-      "monthly": 6930,
+      "year": 2027,
+      "yearly": 76200,
+      "monthly": 7620,
       "registration": null,
       "deposit": null,
       "instalments": 10,
-      "notes": "Public boys' high school in Stellenbosch (fee-charging). 2026 school fees: one amount for the school, R69,300 per year, or R6,930 a month for 10 months (February to November). Hostel (boarding) fees are separate: R76,200 per year, or R7,620 a month for 10 months (February to November). The fees page shows no separate amounts per grade and no registration or deposit amounts. Debit order forms are 2026 forms and show no amounts.",
-      "sourceKind": "the school's 2026 fees page",
+      "notes": "Public boys' high school in Stellenbosch (fee-charging). 2027 school fees: one amount for the school, R76,200 per year, or R7,620 a month for 10 months (February to November). Hostel (boarding) fees are separate: R82,500 per year for boarders. The school's page prints the monthly hostel figure with a misprint, so it is not used; ask the school for the monthly hostel amount. The fees page shows no separate amounts per grade and no registration or deposit amounts. The 2027 exemption forms show no fee amounts.",
+      "sourceKind": "the school's 2027 fees page",
       "byGrade": [
         {
           "grade": "All grades",
-          "yearly": 69300,
-          "monthly": 6930
+          "yearly": 76200,
+          "monthly": 7620,
+          "instalments": 10
         }
       ]
     },
     "hiddenCosts": [
       {
         "item": "Hostel (boarding) fees",
-        "amount": 76200,
+        "amount": 82500,
         "frequency": "yearly",
-        "note": "Per year, or R7,620 a month for 10 months (Feb-Nov); in addition to school fees",
+        "note": "Per year, in addition to school fees; boarders only. Monthly figure is misprinted on the page and not used",
         "applies": "boarders",
         "included": false
       }
@@ -4048,5 +4073,72 @@
       ]
     },
     "hiddenCosts": []
+  },
+  {
+    "country": "ZA",
+    "quintile": 5,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-01",
+    "postcode": null,
+    "language": null,
+    "id": "groote-schuur-high-school",
+    "name": "Groote Schuur High School",
+    "type": "Public",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "area": "Newlands",
+    "city": "Cape Town",
+    "province": "Western Cape",
+    "address": "76 Palmyra Road, Newlands, Cape Town, 7700",
+    "lat": -33.9744,
+    "lng": 18.4712,
+    "website": "https://gshs.co.za/",
+    "phone": "021 674 2165",
+    "email": "bursar@gshs.co.za",
+    "emis": "105310240",
+    "sources": [
+      "https://gshs.co.za/finance/"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 46770,
+      "monthly": null,
+      "registration": null,
+      "deposit": null,
+      "instalments": null,
+      "notes": "Public school. 2027 school fees per year as printed on the school's finance page: Gr 8-9 R46,770; Gr 10-12 R44,500. The page prints no monthly amount and no instalment count. Early-payment prices are conditional and not yet passed: Gr 8-9 R42,093 if paid before 31 December 2026 or R44,431.50 if paid before 31 January 2027; Gr 10-12 R40,050 if paid before 31 December 2026 or R42,275 if paid before 31 January 2027. Music fees R6,000, with no frequency or who-pays printed. Hostel fees (boarders only): R20,185 termly; R16,785 listed as weekly (the page does not explain it further). The page prints no registration, deposit or application fee. Fee queries: bursar@gshs.co.za.",
+      "sourceKind": "the school's 2027 fee table on its finance page",
+      "byGrade": [
+        {
+          "grade": "Gr 8-9",
+          "yearly": 46770,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 10-12",
+          "yearly": 44500,
+          "monthly": null
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Hostel fee (termly)",
+        "amount": 20185,
+        "frequency": "per term",
+        "note": "Boarders only; printed as '2027 Hostel Fees, Termly'",
+        "applies": "some",
+        "included": false
+      }
+    ]
   }
 ]

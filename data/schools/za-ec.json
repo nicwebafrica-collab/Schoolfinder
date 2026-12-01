@@ -1021,5 +1021,93 @@
         "included": false
       }
     ]
+  },
+  {
+    "country": "ZA",
+    "quintile": 5,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-01",
+    "postcode": null,
+    "language": null,
+    "id": "transkei-primary-school",
+    "name": "Transkei Primary School",
+    "type": "Public",
+    "phase": "Primary",
+    "grades": "Gr R-7",
+    "area": "Umtata",
+    "city": "Mthatha",
+    "province": "Eastern Cape",
+    "address": "77 Victoria Road, Mthatha, 5099",
+    "lat": -31.5918,
+    "lng": 28.7824,
+    "website": "https://transkeiprimary.co.za/",
+    "phone": "047 532 3118",
+    "email": null,
+    "emis": "200401063",
+    "sources": [
+      "https://transkeiprimary.co.za/index.php/admissions/fee-structure"
+    ],
+    "fees": {
+      "year": 2026,
+      "yearly": 21562,
+      "monthly": null,
+      "registration": null,
+      "deposit": null,
+      "instalments": null,
+      "notes": "Public school. 2026 fees per year as printed on the school's fee page (the page has no 2027 table): Gr R R21,562; Gr 1 R21,200; Gr 2 R20,980; Gr 3 R20,965; Gr 4 R18,830; Gr 5 R20,630; Gr 6 R21,130; Gr 7 R18,830. The page says fees are payable in advance by EFT only and prints no monthly amount. Settlement discounts (10% if paid in full by 31 January 2026, 5% from 1 to 28 February 2026) have passed; they do not apply to levies and trips. Levies and trips are mentioned but no amounts are printed. No registration or deposit is printed.",
+      "sourceKind": "the school's 2026 fee table",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": 21562,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": 21200,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 20980,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 20965,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 18830,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 20630,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 21130,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 18830,
+          "monthly": null
+        }
+      ]
+    },
+    "hiddenCosts": []
   }
 ]

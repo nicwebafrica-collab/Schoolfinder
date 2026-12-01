@@ -2506,89 +2506,103 @@
       "monthly": null
     },
     "sports": [],
-    "lastChecked": "2026-11-12",
+    "lastChecked": "2026-12-01",
     "sources": [
-      "https://delasalleholycrosscollege.co.za/wp-content/uploads/2026/01/DLSHCC-School-Fee-Letter-2026-Updated-22-January-2026.pdf"
+      "https://delasalleholycrosscollege.co.za/wp-content/uploads/2026/11/DLSHCC-School-Fees-2027.pdf"
     ],
     "fees": {
-      "year": 2026,
-      "yearly": 84000,
-      "monthly": 8400,
+      "year": 2027,
+      "yearly": 90300,
+      "monthly": 9030,
       "registration": null,
       "deposit": null,
       "instalments": 10,
-      "notes": "Independent school, Grade RR to 12. Fees differ by grade, from R84,000 a year (Gr RR) to R140,500 (Gr 12). Pay per year, per term (due on the first day of term: January, May and September) or per month for 10 months (January to October); for Gr RR that is R28,000 a term or R8,400 a month. Capital levy R3,500 per family each January, due by March. Extra subject costs for some learners (AP Maths, Visual Arts, IT and CAT, Geography); some amounts aren't labelled by subject (Gr 7 and Gr 8-9: R250 and R300; Gr 10: R1,500 and R930), so ask the school. Junior School phone: 011 782 5217. Discounts: full annual fee by EFT earns 5% if received by 15 December 2025, or 4% by 6 February 2026; when all are enrolled together, the third child's annual fee is reduced by 25% and a fourth child pays no annual fee. The sheet lists no registration fee and no book pack price.",
-      "sourceKind": "the school's 2026 fee schedule",
+      "notes": "Independent school, Grade RR to 12. 2027 fees differ by grade, from R90,300 a year (Gr RR, R9,030 a month) to R151,000 (Gr 12, R15,100 a month). Pay per year, per term (due on the first day of term: January, May and September) or per month for 10 months (January to October). Capital levy R3,500 per family, charged each January and due by March. The sheet also prints extra subject costs (AP Maths per term, Visual Arts, IT and CAT, Geography) but the amounts cannot be matched to their subject columns, so none are recorded. Discounts for paying the full annual fee by EFT: 5% if received by 15 December 2026 (a deadline that is close or passed), 4% if received by 8 February 2027; no discount for credit card. When all are enrolled together, the third child's annual fee is reduced by 25% and a fourth child pays no annual fee. The sheet lists no registration fee and no book pack price.",
+      "sourceKind": "the school's 2027 fee schedule",
       "byGrade": [
         {
           "grade": "Gr RR",
-          "yearly": 84000,
-          "monthly": 8400
+          "yearly": 90300,
+          "monthly": 9030,
+          "instalments": 10
         },
         {
           "grade": "Gr R",
-          "yearly": 92800,
-          "monthly": 9280
+          "yearly": 99800,
+          "monthly": 9980,
+          "instalments": 10
         },
         {
           "grade": "Gr 1",
-          "yearly": 105200,
-          "monthly": 10520
+          "yearly": 113100,
+          "monthly": 11310,
+          "instalments": 10
         },
         {
           "grade": "Gr 2",
-          "yearly": 105700,
-          "monthly": 10570
+          "yearly": 113600,
+          "monthly": 11360,
+          "instalments": 10
         },
         {
           "grade": "Gr 3",
-          "yearly": 108500,
-          "monthly": 10850
+          "yearly": 116600,
+          "monthly": 11660,
+          "instalments": 10
         },
         {
           "grade": "Gr 4",
-          "yearly": 109300,
-          "monthly": 10930
+          "yearly": 117500,
+          "monthly": 11750,
+          "instalments": 10
         },
         {
           "grade": "Gr 5",
-          "yearly": 112500,
-          "monthly": 11250
+          "yearly": 120900,
+          "monthly": 12090,
+          "instalments": 10
         },
         {
           "grade": "Gr 6",
-          "yearly": 114500,
-          "monthly": 11450
+          "yearly": 123100,
+          "monthly": 12310,
+          "instalments": 10
         },
         {
           "grade": "Gr 7",
-          "yearly": 116600,
-          "monthly": 11660
+          "yearly": 125300,
+          "monthly": 12530,
+          "instalments": 10
         },
         {
           "grade": "Gr 8",
-          "yearly": 116600,
-          "monthly": 11660
+          "yearly": 125300,
+          "monthly": 12530,
+          "instalments": 10
         },
         {
           "grade": "Gr 9",
-          "yearly": 118200,
-          "monthly": 11820
+          "yearly": 127100,
+          "monthly": 12710,
+          "instalments": 10
         },
         {
           "grade": "Gr 10",
-          "yearly": 125600,
-          "monthly": 12560
+          "yearly": 135000,
+          "monthly": 13500,
+          "instalments": 10
         },
         {
           "grade": "Gr 11",
-          "yearly": 139700,
-          "monthly": 13970
+          "yearly": 150200,
+          "monthly": 15020,
+          "instalments": 10
         },
         {
           "grade": "Gr 12",
-          "yearly": 140500,
-          "monthly": 14050
+          "yearly": 151000,
+          "monthly": 15100,
+          "instalments": 10
         }
       ]
     },
@@ -2599,30 +2613,6 @@
         "frequency": "yearly",
         "note": "Per family, charged in January each year and due by March",
         "applies": "everyone",
-        "included": false
-      },
-      {
-        "item": "AP Maths",
-        "amount": 1000,
-        "frequency": "per term",
-        "note": "Grade 8 to 12, only learners taking it",
-        "applies": "some",
-        "included": false
-      },
-      {
-        "item": "Visual Arts (Gr 11-12)",
-        "amount": 1300,
-        "frequency": "yearly",
-        "note": "Only learners taking it",
-        "applies": "some",
-        "included": false
-      },
-      {
-        "item": "Geography (Gr 12)",
-        "amount": 800,
-        "frequency": "yearly",
-        "note": "Only learners taking it",
-        "applies": "some",
         "included": false
       }
     ]

@@ -10,8 +10,8 @@
       "short": "Eastern Cape",
       "file": "schools/za-ec.json",
       "rules": null,
-      "schoolCount": 13,
-      "updated": "2026-11",
+      "schoolCount": 14,
+      "updated": "2026-12",
       "ids": [
         "clarendon-park-primary-school",
         "bedford-country-school",
@@ -25,13 +25,14 @@
         "st-dominic-s-priory-school",
         "stulting-primary-school",
         "sterkspruit-christian-private-school",
-        "herbert-hurd-primary-school"
+        "herbert-hurd-primary-school",
+        "transkei-primary-school"
       ],
       "bounds": [
         -34.0248,
         24.7699,
         -30.5282,
-        28.0083
+        28.7824
       ]
     },
     {
@@ -42,7 +43,7 @@
       "file": "schools/za-gp.json",
       "rules": null,
       "schoolCount": 143,
-      "updated": "2026-11",
+      "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
         "curro-pretoria-high",
@@ -306,8 +307,8 @@
       "short": "Western Cape",
       "file": "schools/za-wc.json",
       "rules": null,
-      "schoolCount": 44,
-      "updated": "2026-11",
+      "schoolCount": 45,
+      "updated": "2026-12",
       "ids": [
         "bizweni-primary-school",
         "fish-hoek-primary-school",
@@ -352,7 +353,8 @@
         "tate-international-school",
         "pinelands-north-primary-school",
         "rhenish-primary",
-        "zwaanswyk-high-school"
+        "zwaanswyk-high-school",
+        "groote-schuur-high-school"
       ],
       "bounds": [
         -34.172504,
