@@ -13316,7 +13316,7 @@
       "registration": null,
       "deposit": null,
       "instalments": null,
-      "notes": "The 2027 fee sheet prints one school fee of R29,700 per annum per learner, with no split by grade (for 2026 the school printed separate Gr 1-3 and Gr 4-7 fees). No monthly amount is printed on the fee sheet. Early-payment discounts as printed, not yet passed: pay by end December 2026 R26,730 (10%), by end January 2027 R27,621 (7%), by end February 2027 R28,215 (5%). Book packs differ by grade and are listed below as printed per grade totals; the Gr 1 book pack is printed as R6,500 in total with no breakdown, and the school's tuition agreement separately shows a R6,500 new-learner deposit, so Gr 1 is left out until the school confirms. New learners for Gr 2-3 entering 2027 pay a R1,500 development levy and no e-levy; the 2026 R300 e-levy for returning learners is not on the 2027 sheet with an amount, so it is left out.",
+      "notes": "The 2027 fee sheet prints one school fee of R29,700 per annum per learner, with no split by grade (for 2026 the school printed separate Gr 1-3 and Gr 4-7 fees). No monthly amount is printed; the tuition agreement also offers 10 equal monthly payments up to October (no monthly amount printed). Early-payment discounts as printed, not yet passed: pay by end December 2026 R26,730 (10%), by end January 2027 R27,621 (7%), by end February 2027 R28,215 (5%). Book packs differ by grade and are listed below. The Gr 1 book pack line is printed as R6,500, the same as the R6,500 deposit every new learner pays on acceptance; the school's tuition agreement says R1,500 of it is the development levy and the rest goes towards school fees and the stationery pack, so it is not shown as an extra cost. New learners don't pay the e-levy; returning learners do (no amount printed).",
       "sourceKind": "the school's 2027 fee structure sheet",
       "byGrade": [
         {
@@ -13331,7 +13331,7 @@
         "item": "Development levy",
         "amount": 1500,
         "frequency": "once",
-        "note": "New learners entering Gr 2-3 in 2027 (sheet wording); not charged to returning learners",
+        "note": "New learners entering in 2027 (the fee sheet names Gr 2-3 and Gr 4-7; the tuition agreement says all new learners), paid out of the R6,500 new-learner deposit",
         "applies": "some",
         "included": false
       },
@@ -13374,6 +13374,14 @@
         "note": "2027 book pack for this grade, printed as a per-grade total",
         "applies": "Gr 7",
         "included": false
+      },
+      {
+        "item": "E-levy",
+        "amount": null,
+        "frequency": "yearly",
+        "applies": "some",
+        "included": false,
+        "note": "Returning learners; the 2027 fee sheet names it but prints no amount"
       }
     ]
   }

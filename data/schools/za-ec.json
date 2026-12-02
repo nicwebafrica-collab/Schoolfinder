@@ -1151,7 +1151,7 @@
       "registration": null,
       "deposit": null,
       "instalments": 11,
-      "notes": "Public (fee-charging) high school in Gqeberha. 2026 school fees R37,686 a year, or 11 equal monthly payments of R3,426 from January to November 2026. The sheet's early-payment discounts (R33,918 before 22 Dec 2025 and R34,860 before 28 Feb 2026) have passed. Annual music fees are separate and optional: instrument hire R850 and extra-mural music lessons R1,850 a year, plus a once-off refundable deposit of R800 when hiring an instrument. Exemption applications closed 31 March 2026. The sheet does not say which grades it covers and is a picture-only PDF, so the figures were read by OCR.",
+      "notes": "Public (fee-charging) high school in Gqeberha. 2026 school fees R37,686 a year, or 11 equal monthly payments of R3,426 from January to November 2026. The sheet's early-payment discounts (R33,918 before 22 Dec 2025 and R34,860 before 28 Feb 2026) have passed. Annual music fees are separate and optional: instrument hire R850 and extra-mural music lessons R1,850 a year, plus a once-off refundable deposit of R800 when hiring an instrument. Exemption applications closed 31 March 2026. The sheet does not say which grades it covers.",
       "sourceKind": "the school's 2026 fee sheet",
       "byGrade": [
         {
@@ -1168,7 +1168,7 @@
         "amount": 850,
         "frequency": "yearly",
         "note": "Optional, music learners",
-        "applies": "some",
+        "applies": "optional",
         "included": false
       },
       {
@@ -1176,7 +1176,7 @@
         "amount": 1850,
         "frequency": "yearly",
         "note": "Optional, music learners",
-        "applies": "some",
+        "applies": "optional",
         "included": false
       }
     ]

@@ -7863,7 +7863,7 @@
         "amount": 89110,
         "frequency": "yearly",
         "note": "Boarders only; R7,430 a month",
-        "applies": "some",
+        "applies": "boarders",
         "included": false
       },
       {
@@ -7871,7 +7871,7 @@
         "amount": 120060,
         "frequency": "yearly",
         "note": "Boarders only; R10,010 a month",
-        "applies": "some",
+        "applies": "boarders",
         "included": false
       },
       {
@@ -7879,7 +7879,7 @@
         "amount": 119600,
         "frequency": "yearly",
         "note": "Boarders only; over 10 months, R11,960 a month",
-        "applies": "some",
+        "applies": "boarders",
         "included": false
       },
       {
