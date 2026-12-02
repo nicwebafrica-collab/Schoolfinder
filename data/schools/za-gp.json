@@ -2266,72 +2266,84 @@
       "monthly": null
     },
     "sports": [],
-    "lastChecked": "2026-11-12",
+    "lastChecked": "2026-12-02",
     "sources": [
       "https://basafreedom.co.za/school-matters/school-fees/"
     ],
     "fees": {
-      "year": 2026,
-      "yearly": 10560,
-      "monthly": 880,
+      "year": 2027,
+      "yearly": 11640,
+      "monthly": 970,
       "registration": null,
       "deposit": null,
-      "instalments": 12,
-      "notes": "Independent school, Grade R to Grade 12. The 2026 page says there is no registration fee. Grade R: R880 a month, R10,560 a year (Grade 1 the same). Fees rise to R1,500 a month in Grade 4-7 and R2,652 a month in Grade 11-12. Grades R to 9 pay over 12 months; Grades 10 to 12 pay over 10 months. Fees are paid in advance, due by the 1st of each month. Brothers and sisters: a 3% sibling discount is printed from the second child, for example Grade R R850 a month, R10,200 a year. The sheet printed early-payment discounts for the full annual fee: 15% before 31 December 2025, 10% before 31 January 2026, or one month off before 28 February 2026; those dates have passed, so ask the school if they apply for 2027.",
-      "sourceKind": "the 2026 fees on the school's website",
+      "instalments": null,
+      "notes": "Independent school, Grade R to Grade 12. The 2027 page says 'NO registration fee'. Standard fees per grade are in the table below, each with a monthly and a yearly amount as printed. The page does not say how many monthly payments there are, so no instalment count is shown; it says fees are paid in advance and due by the 1st of each month. The Grade 8 row is printed as R1,620 a month and R19,400 a year, kept as printed. Sibling discount: 3% from the second child, with its own lower table (not copied). Early full-payment discounts as printed: 15% before 30 November 2026 (passed), 10% before 31 December 2026, or one month off if the annual fee is paid in full before 28 February 2027.",
+      "sourceKind": "the 2027 fees on the school's website",
       "byGrade": [
         {
           "grade": "Gr R",
-          "yearly": 10560,
-          "monthly": 880
+          "yearly": 11640,
+          "monthly": 970
         },
         {
           "grade": "Gr 1",
-          "yearly": 10560,
-          "monthly": 880
+          "yearly": 11640,
+          "monthly": 970
         },
         {
           "grade": "Gr 2",
-          "yearly": 14760,
-          "monthly": 1230
+          "yearly": 16320,
+          "monthly": 1360
         },
         {
           "grade": "Gr 3",
-          "yearly": 15480,
-          "monthly": 1290
+          "yearly": 17040,
+          "monthly": 1420
         },
         {
-          "grade": "Gr 4-7",
-          "yearly": 18000,
-          "monthly": 1500
+          "grade": "Gr 4",
+          "yearly": 19800,
+          "monthly": 1650
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 19800,
+          "monthly": 1650
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 19800,
+          "monthly": 1650
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 19800,
+          "monthly": 1650
         },
         {
           "grade": "Gr 8",
-          "yearly": 17640,
-          "monthly": 1470
+          "yearly": 19400,
+          "monthly": 1620
         },
         {
           "grade": "Gr 9",
-          "yearly": 19320,
-          "monthly": 1610
+          "yearly": 21360,
+          "monthly": 1780
         },
         {
           "grade": "Gr 10",
-          "yearly": 22440,
-          "monthly": 2244,
-          "instalments": 10
+          "yearly": 24720,
+          "monthly": 2060
         },
         {
           "grade": "Gr 11",
-          "yearly": 26520,
-          "monthly": 2652,
-          "instalments": 10
+          "yearly": 29280,
+          "monthly": 2440
         },
         {
           "grade": "Gr 12",
-          "yearly": 26520,
-          "monthly": 2652,
-          "instalments": 10
+          "yearly": 29280,
+          "monthly": 2440
         }
       ]
     },
@@ -13293,29 +13305,23 @@
       "monthly": null
     },
     "sports": [],
-    "lastChecked": "2026-11-26",
+    "lastChecked": "2026-12-02",
     "sources": [
-      "https://www.saxonwoldprimary.co.za/wp-content/uploads/2025/12/2026-GRADE-1-3-FEE-STRUCTURE.pdf",
-      "https://www.saxonwoldprimary.co.za/wp-content/uploads/2025/12/2026-GRADE-4-7-FEE-STRUCTURE.pdf"
+      "https://www.saxonwoldprimary.co.za/wp-content/uploads/2026/12/Saxonwold-Primary-School-Fee-structure-2027-1.pdf"
     ],
     "fees": {
-      "year": 2026,
-      "yearly": 27500,
+      "year": 2027,
+      "yearly": 29700,
       "monthly": null,
       "registration": null,
       "deposit": null,
       "instalments": null,
-      "notes": "Public school, fee-charging. 2026 school fees per annum: Gr 1-3 R27,500; Gr 4-7 R28,500. Early-payment discounts (10%, 7%, 5%, deadlines 31 December 2025 to 28 February 2026) have passed and the printed discounted amounts are the same on both sheets, so they are not used; discounts depend on paying by the dates printed. New learners pay a once-off development levy of R1,500 on registration and no e-levy; returning learners pay an e-levy of R300 (Gr 2-7). Book packs and textbook levies are listed per grade below (the sheet does not say 'yearly' outright; they are for 2026). Optional aftercare is R850 a month, supervision only (R1,450 with lunch), over 11 months, plus R100 a day casual.",
-      "sourceKind": "the school's 2026 fee structure sheets",
+      "notes": "The 2027 fee sheet prints one school fee of R29,700 per annum per learner, with no split by grade (for 2026 the school printed separate Gr 1-3 and Gr 4-7 fees). No monthly amount is printed on the fee sheet. Early-payment discounts as printed, not yet passed: pay by end December 2026 R26,730 (10%), by end January 2027 R27,621 (7%), by end February 2027 R28,215 (5%). Book packs differ by grade and are listed below as printed per grade totals; the Gr 1 book pack is printed as R6,500 in total with no breakdown, and the school's tuition agreement separately shows a R6,500 new-learner deposit, so Gr 1 is left out until the school confirms. New learners for Gr 2-3 entering 2027 pay a R1,500 development levy and no e-levy; the 2026 R300 e-levy for returning learners is not on the 2027 sheet with an amount, so it is left out.",
+      "sourceKind": "the school's 2027 fee structure sheet",
       "byGrade": [
         {
-          "grade": "Gr 1-3",
-          "yearly": 27500,
-          "monthly": null
-        },
-        {
-          "grade": "Gr 4-7",
-          "yearly": 28500,
+          "grade": "Gr 1-7",
+          "yearly": 29700,
           "monthly": null
         }
       ]
@@ -13325,95 +13331,47 @@
         "item": "Development levy",
         "amount": 1500,
         "frequency": "once",
-        "note": "New learners only, once, paid on registration (Gr 1-7)",
+        "note": "New learners entering Gr 2-3 in 2027 (sheet wording); not charged to returning learners",
         "applies": "some",
         "included": false
       },
       {
-        "item": "Book pack Gr 1",
-        "amount": 1500,
+        "item": "Book pack Gr 2-3",
+        "amount": 1650,
         "frequency": "yearly",
-        "note": "2026 Foundation Phase book pack, new Gr 1 learners' start-up list",
-        "applies": "Gr 1",
-        "included": false
-      },
-      {
-        "item": "Book pack Gr 2-3 (returning learners)",
-        "amount": 1350,
-        "frequency": "yearly",
-        "note": "Returning Gr 2 and 3 learners",
+        "note": "2027 book pack for this grade, printed as a per-grade total",
         "applies": "Gr 2-3",
         "included": false
       },
       {
-        "item": "E-levy (returning learners)",
-        "amount": 300,
+        "item": "Book pack Gr 4",
+        "amount": 2850,
         "frequency": "yearly",
-        "note": "Returning learners Gr 2-7; new learners pay no e-levy",
-        "applies": "some",
-        "included": false
-      },
-      {
-        "item": "Book pack Gr 4 (returning learners)",
-        "amount": 1250,
-        "frequency": "yearly",
-        "note": "Returning learners",
+        "note": "2027 book pack for this grade, printed as a per-grade total",
         "applies": "Gr 4",
         "included": false
       },
       {
-        "item": "Textbook levy Gr 4",
-        "amount": 1300,
+        "item": "Book pack Gr 5",
+        "amount": 1500,
         "frequency": "yearly",
-        "note": "Returning learners; new learners pay the same grade-dependent textbook levy",
-        "applies": "Gr 4",
-        "included": false
-      },
-      {
-        "item": "Book pack Gr 5 (returning learners)",
-        "amount": 900,
-        "frequency": "yearly",
-        "note": "Returning learners",
+        "note": "2027 book pack for this grade, printed as a per-grade total",
         "applies": "Gr 5",
         "included": false
       },
       {
-        "item": "Textbook levy Gr 5",
-        "amount": 300,
+        "item": "Book pack Gr 6",
+        "amount": 1600,
         "frequency": "yearly",
-        "note": "Returning learners; new learners pay the same grade-dependent textbook levy",
-        "applies": "Gr 5",
-        "included": false
-      },
-      {
-        "item": "Book pack Gr 6 (returning learners)",
-        "amount": 1000,
-        "frequency": "yearly",
-        "note": "Returning learners",
+        "note": "2027 book pack for this grade, printed as a per-grade total",
         "applies": "Gr 6",
         "included": false
       },
       {
-        "item": "Textbook levy Gr 6",
-        "amount": 300,
+        "item": "Book pack Gr 7",
+        "amount": 1750,
         "frequency": "yearly",
-        "note": "Returning learners; new learners pay the same grade-dependent textbook levy",
-        "applies": "Gr 6",
-        "included": false
-      },
-      {
-        "item": "Book pack Gr 7 (returning learners)",
-        "amount": 1150,
-        "frequency": "yearly",
-        "note": "Returning learners",
-        "applies": "Gr 7",
-        "included": false
-      },
-      {
-        "item": "Textbook levy Gr 7",
-        "amount": 300,
-        "frequency": "yearly",
-        "note": "Returning learners; new learners pay the same grade-dependent textbook levy",
+        "note": "2027 book pack for this grade, printed as a per-grade total",
         "applies": "Gr 7",
         "included": false
       }

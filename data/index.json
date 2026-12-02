@@ -10,7 +10,7 @@
       "short": "Eastern Cape",
       "file": "schools/za-ec.json",
       "rules": null,
-      "schoolCount": 14,
+      "schoolCount": 15,
       "updated": "2026-12",
       "ids": [
         "clarendon-park-primary-school",
@@ -26,7 +26,8 @@
         "stulting-primary-school",
         "sterkspruit-christian-private-school",
         "herbert-hurd-primary-school",
-        "transkei-primary-school"
+        "transkei-primary-school",
+        "victoria-park-high-school"
       ],
       "bounds": [
         -34.0248,
@@ -203,8 +204,8 @@
       "short": "KZN",
       "file": "schools/za-kzn.json",
       "rules": "rules/za-kzn.json",
-      "schoolCount": 67,
-      "updated": "2026-11",
+      "schoolCount": 68,
+      "updated": "2026-12",
       "ids": [
         "waterfall-preparatory",
         "waterfall-college",
@@ -272,7 +273,8 @@
         "maritzburg-christian-school",
         "umdoni-christian-academy",
         "phoenix-muslim-school",
-        "capulum-college"
+        "capulum-college",
+        "wembley-college"
       ],
       "bounds": [
         -30.8726,
@@ -307,7 +309,7 @@
       "short": "Western Cape",
       "file": "schools/za-wc.json",
       "rules": null,
-      "schoolCount": 45,
+      "schoolCount": 46,
       "updated": "2026-12",
       "ids": [
         "bizweni-primary-school",
@@ -354,7 +356,8 @@
         "pinelands-north-primary-school",
         "rhenish-primary",
         "zwaanswyk-high-school",
-        "groote-schuur-high-school"
+        "groote-schuur-high-school",
+        "peak-academy"
       ],
       "bounds": [
         -34.172504,

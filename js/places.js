@@ -128,6 +128,7 @@
     { name: "Kimberley", region: "Northern Cape", lat: -28.7280, lng: 24.7500 },
     { name: "Mtubatuba", region: "KZN", lat: -28.4170, lng: 32.1830 },
     { name: "Park Rynie", region: "KZN", lat: -30.3170, lng: 30.7330, note: "Scottburgh" },
+    { name: "Greytown", region: "KZN", lat: -29.0740, lng: 30.6020 },
     { name: "Queenstown", region: "Eastern Cape", lat: -31.8976, lng: 26.8753, aliases: ["komani"] }
   ];
 

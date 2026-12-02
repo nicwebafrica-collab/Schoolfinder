@@ -1109,5 +1109,76 @@
       ]
     },
     "hiddenCosts": []
+  },
+  {
+    "id": "victoria-park-high-school",
+    "name": "Victoria Park High School",
+    "type": "Public",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "area": "Walmer",
+    "city": "Gqeberha",
+    "province": "Eastern Cape",
+    "postcode": null,
+    "address": "Victoria Park Drive, Walmer, Gqeberha, 6001",
+    "lat": -33.9755,
+    "lng": 25.6132,
+    "website": "https://victoriaparkhigh.com/",
+    "phone": "041 508 6400",
+    "email": null,
+    "language": null,
+    "emis": "200100823",
+    "country": "ZA",
+    "quintile": 5,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-02",
+    "sources": [
+      "https://victoriaparkhigh.com/wp-content/uploads/2026/01/Fees-for-2026.pdf"
+    ],
+    "fees": {
+      "year": 2026,
+      "yearly": 37686,
+      "monthly": 3426,
+      "registration": null,
+      "deposit": null,
+      "instalments": 11,
+      "notes": "Public (fee-charging) high school in Gqeberha. 2026 school fees R37,686 a year, or 11 equal monthly payments of R3,426 from January to November 2026. The sheet's early-payment discounts (R33,918 before 22 Dec 2025 and R34,860 before 28 Feb 2026) have passed. Annual music fees are separate and optional: instrument hire R850 and extra-mural music lessons R1,850 a year, plus a once-off refundable deposit of R800 when hiring an instrument. Exemption applications closed 31 March 2026. The sheet does not say which grades it covers and is a picture-only PDF, so the figures were read by OCR.",
+      "sourceKind": "the school's 2026 fee sheet",
+      "byGrade": [
+        {
+          "grade": "All grades",
+          "yearly": 37686,
+          "monthly": 3426,
+          "instalments": 11
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Instrument hire",
+        "amount": 850,
+        "frequency": "yearly",
+        "note": "Optional, music learners",
+        "applies": "some",
+        "included": false
+      },
+      {
+        "item": "Extra-mural music lessons",
+        "amount": 1850,
+        "frequency": "yearly",
+        "note": "Optional, music learners",
+        "applies": "some",
+        "included": false
+      }
+    ]
   }
 ]

@@ -1071,7 +1071,7 @@
     "area": "Fish Hoek",
     "city": "Cape Town",
     "province": "Western Cape",
-    "postcode": "7975",
+    "postcode": "7974",
     "address": "13th Avenue, Fish Hoek, Cape Town",
     "lat": -34.134839,
     "lng": 18.420551,
@@ -1092,19 +1092,19 @@
       "monthly": null
     },
     "sports": [],
-    "lastChecked": "2026-11-12",
+    "lastChecked": "2026-12-02",
     "sources": [
       "https://fishhoekhighschool.co.za/school-fees/"
     ],
     "fees": {
-      "year": 2026,
-      "yearly": 37800,
-      "monthly": null,
-      "instalments": null,
+      "year": 2027,
+      "yearly": 40700,
+      "monthly": 4070,
+      "instalments": 10,
       "registration": null,
       "deposit": null,
-      "notes": "Public high school. The school's annual fee for 2026 is R37,800 per learner, the same for every learner as printed. Pay annually in advance and get a 5% discount if paid by the end of February (the school doesn't print the rand amount), or pay monthly in advance over ten months, from 1 February to 1 November (no monthly amount is printed). EFT is preferred; the Bursar's office also accepts credit cards. Fee exemptions are available; the application form comes from the Finance Department in February. The page lists no other fees.",
-      "sourceKind": "the 2026 fees on the school's website"
+      "notes": "Public high school. The school's 2027 fee is R40,700 per learner per annum, the same for every learner as printed. The monthly option is 10 equal payments of R4,070 from January to October 2027. Early full-payment discounts as printed, not yet passed: pay in full before 31 December 2026 R37,648 (7.5%), or before 28 February 2027 R38,665 (5%). Parents who cannot afford the full fee may apply for full, partial or conditional exemption. The page lists no other fees and says the school relies on fundraising.",
+      "sourceKind": "the 2027 fees on the school's website"
     },
     "hiddenCosts": []
   },
@@ -4137,6 +4137,81 @@
         "frequency": "per term",
         "note": "Boarders only; printed as '2027 Hostel Fees, Termly'",
         "applies": "boarders",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "peak-academy",
+    "name": "Peak Academy",
+    "type": "Private",
+    "phase": "High",
+    "grades": "Gr 8-12, A Levels",
+    "area": "Fish Hoek",
+    "city": "Cape Town",
+    "province": "Western Cape",
+    "postcode": null,
+    "address": "72 Main Road Fish Hoek 7975",
+    "lat": -34.1367,
+    "lng": 18.4315,
+    "website": "https://www.peakacademy.co.za/",
+    "phone": "021 782 0659",
+    "email": "info@peakacademy.co.za",
+    "language": null,
+    "emis": "100000722",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-02",
+    "sources": [
+      "https://www.peakacademy.co.za/tuition-fees"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 94800,
+      "monthly": 7900,
+      "registration": 6500,
+      "deposit": null,
+      "instalments": 12,
+      "notes": "Independent school, Gr 8-12 plus A Levels. 2027 fees: Gr 8-9 R94,800 a year or R7,900 a month over 12 months (entry grade); Gr 10-12 (IGCSE-AS) R110,400 or R9,200 a month over 12 months; A Levels R32,400 or R3,600 a month over 9 months. Registration R6,500, once-off, new students only. Laboratory fee R250 a year at every level. Upfront annual payment discounts, not yet passed: Gr 8-9 R88,164 if paid by 15 Dec 2026 or R91,956 by 8 Jan 2027; Gr 10-12 R102,672 or R107,088 on the same dates; not offered for A Levels. Textbooks (about R5,500 for Gr 8-9), art kits (about R595 Gr 8-9, about R1,553 Gr 10-12) are approximate and subject to increase, so not listed as costs. Not priced on the sheet: Cambridge access arrangements (per paper), graduation tickets, school camp, stationery. External art classes Gr 10-12 R3,150, invoiced monthly for 10 months; AS lab workshop R500.",
+      "sourceKind": "the school's 2027 schedule of fees",
+      "byGrade": [
+        {
+          "grade": "Gr 8-9",
+          "yearly": 94800,
+          "monthly": 7900,
+          "instalments": 12
+        },
+        {
+          "grade": "Gr 10-12 (IGCSE-AS)",
+          "yearly": 110400,
+          "monthly": 9200,
+          "instalments": 12
+        },
+        {
+          "grade": "A Levels",
+          "yearly": 32400,
+          "monthly": 3600,
+          "instalments": 9
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Laboratory fee",
+        "amount": 250,
+        "frequency": "yearly",
+        "note": "At every level",
+        "applies": "everyone",
         "included": false
       }
     ]

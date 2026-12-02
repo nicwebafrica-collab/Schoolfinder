@@ -7706,5 +7706,198 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "wembley-college",
+    "name": "Wembley College",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr RRRR-Form 6",
+    "area": "Greytown",
+    "city": "Greytown",
+    "province": "KwaZulu-Natal",
+    "postcode": null,
+    "address": "Wembley Farm, Wembley, Umvoti Rural, Greytown, 3250",
+    "lat": -29.0792,
+    "lng": 30.5948,
+    "website": "https://www.wembleycollege.co.za/",
+    "phone": "033 413 2677",
+    "email": null,
+    "language": null,
+    "emis": "500325894",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-02",
+    "sources": [
+      "https://www.wembleycollege.co.za/documents/fees-2027.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 42620,
+      "monthly": 3550,
+      "registration": null,
+      "deposit": null,
+      "instalments": null,
+      "notes": "Independent Cambridge school near Greytown, Gr RRRR to Form 6 (the school's own class names). Fees depend on the number of children: the 1st child amounts are shown (the sheet also has lower 2nd, 3rd and 4th child columns). Entry grades Gr RRRR and RRR: R42,620 a year / R3,550 a month; every grade is in the list below. Form 6 is over 10 months. Number of monthly payments not printed (except Form 6), and the monthly amounts are rounded. Boarding is extra (boarders only). Insurance R260 a year is included in the levy. Cambridge exam fees are charged per exam (A-Levels R1,850, AS-Levels R1,850, IGCSEs R1,600; may change if exchange rates move by more than 5%). Individual music lessons are optional (R4,000 a year over 10 months).",
+      "sourceKind": "the school's 2027 fees list",
+      "byGrade": [
+        {
+          "grade": "Gr RRRR",
+          "yearly": 42620,
+          "monthly": 3550,
+          "instalments": null
+        },
+        {
+          "grade": "Gr RRR",
+          "yearly": 42620,
+          "monthly": 3550,
+          "instalments": null
+        },
+        {
+          "grade": "Gr RR",
+          "yearly": 51670,
+          "monthly": 4310,
+          "instalments": null
+        },
+        {
+          "grade": "Gr R",
+          "yearly": 62030,
+          "monthly": 5170,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": 82620,
+          "monthly": 6890,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 87730,
+          "monthly": 7310,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 90360,
+          "monthly": 7530,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 92980,
+          "monthly": 7750,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 96840,
+          "monthly": 8070,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 98090,
+          "monthly": 8170,
+          "instalments": null
+        },
+        {
+          "grade": "Form 1",
+          "yearly": 101960,
+          "monthly": 8500,
+          "instalments": null
+        },
+        {
+          "grade": "Form 2",
+          "yearly": 103330,
+          "monthly": 8610,
+          "instalments": null
+        },
+        {
+          "grade": "Form 3",
+          "yearly": 103330,
+          "monthly": 8610,
+          "instalments": null
+        },
+        {
+          "grade": "Form 4",
+          "yearly": 103330,
+          "monthly": 8610,
+          "instalments": null
+        },
+        {
+          "grade": "Form 5",
+          "yearly": 103330,
+          "monthly": 8610,
+          "instalments": null
+        },
+        {
+          "grade": "Form 6",
+          "yearly": 108680,
+          "monthly": 10870,
+          "instalments": null
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Insurance",
+        "amount": 260,
+        "frequency": "yearly",
+        "note": "All scholars; included in the levy",
+        "applies": "everyone",
+        "included": true
+      },
+      {
+        "item": "Full boarding - middle school",
+        "amount": 89110,
+        "frequency": "yearly",
+        "note": "Boarders only; R7,430 a month",
+        "applies": "some",
+        "included": false
+      },
+      {
+        "item": "Full boarding - high school",
+        "amount": 120060,
+        "frequency": "yearly",
+        "note": "Boarders only; R10,010 a month",
+        "applies": "some",
+        "included": false
+      },
+      {
+        "item": "Full boarding - Form 6",
+        "amount": 119600,
+        "frequency": "yearly",
+        "note": "Boarders only; over 10 months, R11,960 a month",
+        "applies": "some",
+        "included": false
+      },
+      {
+        "item": "Rugby insurance",
+        "amount": 100,
+        "frequency": "yearly",
+        "note": "Rugby players, Form 2-6",
+        "applies": "some",
+        "included": false
+      },
+      {
+        "item": "Horse riding insurance",
+        "amount": 100,
+        "frequency": "yearly",
+        "note": "Horse riders",
+        "applies": "some",
+        "included": false
+      }
+    ]
   }
 ]
