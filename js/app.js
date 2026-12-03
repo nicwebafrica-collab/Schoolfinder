@@ -87,7 +87,13 @@
   var ESTIMATE_NOTE = "Not on the school's fee sheet. Our calculation: yearly fee\u00a0\u00f7\u00a012.";
   function monthlyText(s, grade) {
     var est = L.monthlyEstimate(s, grade);
-    return est !== null ? "About " + L.formatRand(est) : money(L.monthlyFees(s, grade));
+    if (est !== null) return "About " + L.formatRand(est);
+    return L.monthlySplit(s, grade) ? "About " + L.formatRand(L.monthlyFees(s, grade)) : money(L.monthlyFees(s, grade));
+  }
+  // The yearly fee split over the school's payments when it doesn't divide exactly (V75-6): say it's our sum.
+  function splitNote(s, grade) {
+    var sp = L.monthlySplit(s, grade);
+    return sp ? "Not on the school's fee sheet. Our calculation: " + L.formatRand(sp.yearly) + "\u00a0\u00f7\u00a0" + sp.payments + " payments." : null;
   }
 
   function link(url, text) {
@@ -140,7 +146,7 @@
         el("div", { className: "muted small" }, "True cost per year" + (grade ? " \u00b7 " + grade : "") + (s.fees && s.fees.year ? " \u00b7 " + s.fees.year + " fees" : "")),
         el("div", { className: "big-money" }, L.formatRand(total)),
         extras > 0 ? el("div", { className: "extras-line" }, icon("alert"), el("span", {}, "Includes " + L.formatRand(extras) + " on top of the fee")) : null,
-        L.isNum(monthly) ? el("div", { className: "muted small" }, "School fees " + L.formatRand(monthly) + " a month") : null,
+        L.isNum(monthly) ? el("div", { className: "muted small" }, "School fees " + (L.monthlySplit(s, grade) ? "about " : "") + L.formatRand(monthly) + " a month") : null,
         el("span", { className: "example-more" }, "See how it adds up", icon("chevron")));
       card.addEventListener("click", function () { if (grade) state.grade[s.id] = grade; });
       slot.appendChild(card);
@@ -1036,6 +1042,8 @@
             el("div", { className: "money" }, el("div", { className: "label" }, "Fees / month"),
               L.monthlyEstimate(s) !== null
                 ? [el("strong", {}, monthlyText(s)), el("div", { className: "muted small" }, "Not on the fee sheet. Yearly\u00a0\u00f7\u00a012")]
+                : L.monthlySplit(s)
+                ? [el("strong", {}, monthlyText(s)), el("div", { className: "muted small" }, "Not on the fee sheet. Yearly\u00a0\u00f7\u00a0" + L.monthlySplit(s).payments)]
                 : el("strong", {}, feeText(s, monthly, "No fees"))),
             el("div", { className: "money true" }, el("div", { className: "label" }, "True cost / yr"), el("strong", {}, feeText(s, total, "Extras only")))),
       extras && el("div", { className: "extras-line one-line" }, icon("alert"), el("span", {}, extras)));
@@ -1107,6 +1115,7 @@
     var facts = el("div", { className: "facts" },
       el("div", { className: "fact" }, el("div", { className: "label" }, "Monthly fee"), el("strong", {}, monthlyText(s, grade)),
         L.monthlyEstimate(s, grade) !== null ? el("div", { className: "muted small" }, ESTIMATE_NOTE)
+          : splitNote(s, grade) ? el("div", { className: "muted small" }, splitNote(s, grade))
           : payments ? el("div", { className: "muted small" }, payments + " payments") : null),
       fact("Registration", registrationText(s, grade)),
       fact("Once-off to start", startUpText(s, grade)),
@@ -1381,7 +1390,7 @@
 
     // B9: the per-month view is an average over 12 months; say so when the school bills over fewer months.
     var monthNote = state.costView === "month" && payments && payments !== 12 && L.isNum(L.monthlyFees(s, grade))
-      ? "Average per month over 12 months. School fees are paid in " + payments + " instalments of " + L.formatRand(L.monthlyFees(s, grade)) + "."
+      ? "Average per month over 12 months. School fees are paid in " + payments + " instalments of " + (L.monthlySplit(s, grade) ? "about " : "") + L.formatRand(L.monthlyFees(s, grade)) + "."
       : state.costView === "month" ? "Average per month over 12 months." : null;
 
     var byGrade = Array.isArray(f.byGrade) && f.byGrade.length
@@ -1405,7 +1414,9 @@
       extras > 0 ? el("div", { className: "extras-line" }, icon("alert"), "Includes " + L.formatRand(extras / div) + " on top of the fee") : null,
       panel("On the fee sheet" + (f.year ? " (" + f.year + ")" : ""), el("ul", { className: "rows" },
         state.costView === "month" && L.isNum(L.monthlyFees(s, grade))
-          ? row("School fees" + (payments ? " (" + payments + " payments a year)" : ""), L.formatRand(L.monthlyFees(s, grade)))
+          ? el("li", {}, el("span", { className: "name" }, "School fees" + (payments ? " (" + payments + " payments a year)" : ""),
+              splitNote(s, grade) ? el("span", { className: "note" }, splitNote(s, grade)) : null),
+            el("span", { className: "amt" }, monthlyText(s, grade)))
           // Per month with no published instalment: say it's the year split in 12, so it isn't read as the school's
           // monthly amount (V39-1, costs page).
           : row(state.costView === "month" ? "School fees (yearly\u00a0\u00f7\u00a012)" : "School fees",
@@ -1533,8 +1544,8 @@
           el("div", { className: "crow chead", aria: { hidden: "true" } }, el("div", { className: "label" }, ""),
             el("div", { className: "two" }, el("span", {}, A.name), el("span", {}, B.name))),
           crow("School fees / year", asSchool(A, function () { return money(L.yearlyFees(A, ga)); }), asSchool(B, function () { return money(L.yearlyFees(B, gb)); })),
-          crow("Monthly fee", asSchool(A, function () { return [monthlyText(A, ga), L.monthlyEstimate(A, ga) !== null ? " (not on the fee sheet; yearly\u00a0\u00f7\u00a012)" : paymentsText(A, ga)]; }),
-            asSchool(B, function () { return [monthlyText(B, gb), L.monthlyEstimate(B, gb) !== null ? " (not on the fee sheet; yearly\u00a0\u00f7\u00a012)" : paymentsText(B, gb)]; })),
+          crow("Monthly fee", asSchool(A, function () { return [monthlyText(A, ga), compareMonthNote(A, ga)]; }),
+            asSchool(B, function () { return [monthlyText(B, gb), compareMonthNote(B, gb)]; })),
           crow("Extras on top of the fee / year", extrasText(A, ga), extrasText(B, gb), true),
           crow("Extras with no price yet", String(L.unpricedCosts(A).length), String(L.unpricedCosts(B).length), true),
           crow("Costs that might also apply (not in total)", String(L.mightAlsoApply(A, ga).length), String(L.mightAlsoApply(B, gb).length), true),
@@ -1672,6 +1683,11 @@
   function monthlyLabel(s, grade) {
     var n = L.instalments(s, grade);
     return n ? "Monthly fee (" + n + " payments)" : "Monthly fee (average)";
+  }
+  function compareMonthNote(s, grade) {
+    if (L.monthlyEstimate(s, grade) !== null) return " (not on the fee sheet; yearly\u00a0\u00f7\u00a012)";
+    var sp = L.monthlySplit(s, grade);
+    return sp ? " (not on the fee sheet; yearly\u00a0\u00f7\u00a0" + sp.payments + ")" : paymentsText(s, grade);
   }
   function paymentsText(s, grade) {
     var n = L.instalments(s, grade);

@@ -185,6 +185,18 @@
     return null;
   }
 
+  // When the monthly figure is ours (yearly fee ÷ the school's number of payments, no monthly printed) and doesn't
+  // divide exactly: { yearly, payments }, so the app says "About R5,664 (our calculation: R56,637 ÷ 10 payments)"
+  // instead of a rounded amount the school never charges (V75-6, Camps Bay 2027). Null when the school prints the
+  // monthly amount, or the split is exact to the rand, or there's nothing to split.
+  function monthlySplit(school, grade) {
+    var f = feeRow(school, grade);
+    if (isNum(f.monthly)) return null;
+    var n = instalments(school, grade);
+    if (!isNum(f.yearly) || !n || f.yearly % n === 0) return null;
+    return { yearly: f.yearly, payments: n };
+  }
+
   // When the school doesn't publish a monthly amount or its number of payments: the yearly fee spread over
   // 12 months, shown clearly as our own calculation next to the unknown label (Nicholas, 5 Nov).
   function monthlyEstimate(school, grade) {
@@ -569,7 +581,7 @@
     normaliseFrequency: normaliseFrequency, normaliseApplies: normaliseApplies, parseAmount: parseAmount,
     countsInTotal: countsInTotal, entryGrade: entryGrade, headlineGrade: headlineGrade, defaultGrade: defaultGrade, costGrade: costGrade, outingApplies: outingApplies, outingCounts: outingCounts, gradeSet: gradeSet, appliesLabel: appliesLabel, mightAlsoApply: mightAlsoApply, perYear: perYear,
     instalments: instalments, dataProblems: dataProblems,
-    normalise: normalise, yearlyFees: yearlyFees, monthlyFees: monthlyFees, monthlyEstimate: monthlyEstimate,
+    normalise: normalise, yearlyFees: yearlyFees, monthlyFees: monthlyFees, monthlyEstimate: monthlyEstimate, monthlySplit: monthlySplit,
     yearlyHiddenCosts: yearlyHiddenCosts, startUpCosts: startUpCosts, yearlyOutings: yearlyOutings,
     trueYearlyCost: trueYearlyCost, distanceKm: distanceKm, matchesQuery: matchesQuery,
     searchSchools: searchSchools, formatRand: formatRand, safeUrl: safeUrl,
