@@ -3555,7 +3555,7 @@
     "city": "Pietermaritzburg",
     "province": "KwaZulu-Natal",
     "postcode": "3245",
-    "address": "Winkslead Road, Hilton, Howick",
+    "address": "1 Winstead Road, Hilton",
     "lat": -29.5536,
     "lng": 30.299,
     "website": "https://www.laddsworth.co.za/",
@@ -4293,7 +4293,7 @@
       "registration": null,
       "deposit": 6500,
       "instalments": 11,
-      "notes": "Independent school, Grade 1 to Grade 11 in 2027. Gr 1: R61,600 a year, 4 x R15,400 a term or 11 x R5,600 a month (January to November); up to R86,900 a year for Gr 11. Payment is strictly in advance before the 7th of each month. 'Deposit' is the once-off, non-refundable fee for new learners, paid on acceptance: R6,500 Primary School, R8,500 High School. The sheet does not say which grades are Primary and High School; we took Gr 1-7 and Gr 8-11 from its layout. Every child also pays a R3,800 stationery fee a year (Primary: presentations, consumables, school bags and all stationery; High School: Wi-Fi, presentations, consumables and stationery; High School textbooks are not included). Textbooks and uniform are not priced.",
+      "notes": "Independent school, Grade 1 to Grade 11 in 2027. Gr 1: R61,600 a year, R15,400 a term or 11 x R5,600 a month (January to November); up to R86,900 a year for Gr 11. Payment is strictly in advance before the 7th of each month. 'Deposit' is the once-off, non-refundable fee for new learners, paid on acceptance: R6,500 Primary School (Gr 1-7), R8,500 High School (Gr 8-11). Every child also pays a R3,800 stationery fee a year (Primary: presentations, consumables, school bags and all stationery; High School: Wi-Fi, presentations, consumables and stationery; High School textbooks are not included). Textbooks and uniform are not priced.",
       "byGrade": [
         {
           "grade": "Gr 1",
@@ -4702,37 +4702,43 @@
       "registration": null,
       "deposit": 4500,
       "instalments": null,
-      "notes": "Independent boys' school from Grade 00 to Grade 12. 2027 tuition: Gr 00 R60,600, Gr R R90,520, Gr 1 R129,960, Gr 2-3 R142,520, Gr 4-7 R159,880, Gr 8-12 R195,440. On top of tuition each grade pays a development levy, a book charge and accident insurance (amounts differ by grade), plus a voluntary levy of R5,700 (every grade). 'Deposit' is the once-off acceptance fee, which rises with the grade (R4,500 for Gr 00 up to R11,500 for Gr 8-12). Gr 12 pays a R9,760 IEB exam fee. Boarding for Gr 8-12: weekly R138,880 a year (R34,720 a term), termly R149,280 a year (R37,320 a term), casual R870 a night. A 33% tuition discount applies to the third and later sons attending at the same time. The page lists amounts without saying 'per year' or how to pay; they are shown as yearly amounts.",
+      "notes": "Independent boys' school from Grade 00 to Grade 12. 2027 tuition: Gr 00 R60,600, Gr R R90,520, Gr 1 R129,960, Gr 2-3 R142,520, Gr 4-7 R159,880, Gr 8-12 R195,440. On top of tuition each grade pays a development levy, a book charge and accident insurance (amounts differ by grade), plus a voluntary levy of R5,700 (every grade). 'Deposit' is the once-off acceptance fee, which rises with the grade (R4,500 for Gr 00 up to R11,500 for Gr 8-12). Gr 12 pays a R9,760 IEB exam fee. Boarding for Gr 8-12: weekly R138,880 a year, termly R149,280 a year, casual R870 a night. A 33% tuition discount applies to the third and later sons attending at the same time. The page lists amounts without saying 'per year' or how to pay; they are shown as yearly amounts.",
       "byGrade": [
         {
           "grade": "Gr 00",
           "yearly": 60600,
-          "monthly": null
+          "monthly": null,
+          "deposit": 4500
         },
         {
           "grade": "Gr R",
           "yearly": 90520,
-          "monthly": null
+          "monthly": null,
+          "deposit": 6500
         },
         {
           "grade": "Gr 1",
           "yearly": 129960,
-          "monthly": null
+          "monthly": null,
+          "deposit": 8800
         },
         {
           "grade": "Gr 2-3",
           "yearly": 142520,
-          "monthly": null
+          "monthly": null,
+          "deposit": 8800
         },
         {
           "grade": "Gr 4-7",
           "yearly": 159880,
-          "monthly": null
+          "monthly": null,
+          "deposit": 8800
         },
         {
           "grade": "Gr 8-12",
           "yearly": 195440,
-          "monthly": null
+          "monthly": null,
+          "deposit": 11500
         }
       ],
       "sourceKind": "the 2027 fees on the school's website"
@@ -4895,14 +4901,14 @@
         "amount": 9760,
         "frequency": "once",
         "note": "Grade 12 candidates only, set by the IEB",
-        "applies": "Gr 12",
+        "applies": "some",
         "included": false
       },
       {
         "item": "Weekly boarding (Gr 8-12)",
         "amount": 138880,
         "frequency": "yearly",
-        "note": "Or R34,720 a term; casual boarding R870 a night. The page heads this block weekly boarding",
+        "note": "Printed as 'Weekly Boarding' R34,720 and 'Annual Weekly Fee' R138,880; casual boarding R870 a night",
         "applies": "boarders",
         "included": false
       },
@@ -4910,7 +4916,7 @@
         "item": "Termly boarding (Gr 8-12)",
         "amount": 149280,
         "frequency": "yearly",
-        "note": "Or R37,320 a term. New on the 2027 page next to weekly boarding; the page does not explain the difference from weekly boarding",
+        "note": "Printed as 'Termly Boarding' R37,320 and 'Annual Termly Fee' R149,280",
         "applies": "boarders",
         "included": false
       }
@@ -7922,7 +7928,7 @@
     "address": "Ward 11, Nkombose Area Mtubatuba 3935",
     "lat": -28.3777,
     "lng": 32.1635,
-    "website": null,
+    "website": "https://sambuloschool.co.za/",
     "phone": null,
     "email": null,
     "language": null,
@@ -7957,19 +7963,22 @@
           "grade": "Gr RR-R",
           "yearly": 10500,
           "monthly": 1050,
-          "instalments": 10
+          "instalments": 10,
+          "registration": 1500
         },
         {
           "grade": "Gr 1-3",
           "yearly": 14000,
           "monthly": 1400,
-          "instalments": 10
+          "instalments": 10,
+          "registration": 2200
         },
         {
           "grade": "Gr 4-7",
           "yearly": 16000,
           "monthly": 1600,
-          "instalments": 10
+          "instalments": 10,
+          "registration": 2500
         }
       ]
     },
