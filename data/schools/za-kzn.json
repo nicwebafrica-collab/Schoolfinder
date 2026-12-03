@@ -3575,29 +3575,21 @@
       "monthly": null
     },
     "sports": [],
-    "lastChecked": "2026-11-04",
+    "lastChecked": "2026-12-03",
     "sources": [
       "https://www.laddsworth.co.za/admissions/school-fees"
     ],
     "fees": {
-      "year": 2026,
-      "yearly": 41500,
-      "monthly": 4150,
+      "year": 2027,
+      "yearly": 44750,
+      "monthly": 4475,
       "registration": null,
       "deposit": null,
       "instalments": 10,
-      "notes": "Fee-paying public primary school. 2026 fee R41,500 per child (same for every grade on the page), or R4,150 a month over 10 months (January to October). 5% off if paid in full (R39,425); the page dates this 'by 28/2/2025', which looks like a typo for 2026, so check with the school. Deposits, levies, aftercare and camps are not on the school's fee sheet. The page doesn't say which grades the school has (the government list gives only 'primary school').",
-      "sourceKind": "the 2026 fees on the school's website"
+      "notes": "Fee-paying public primary school. 2027 fee R44,750 for one child (same for every grade on the page), or R4,475 a month over 10 months (January to October). The page prices by number of children: 2 children R89,500 a year or R8,950 a month; 3 children R134,250 or R13,425 a month; 4 children R179,000 or R17,900 a month. A 5% discount for paying the year in full early (see the school's page for the date) gives R42,512.50 for one child, R85,025 for two, R127,537.50 for three and R170,050 for four. Deposits, levies, aftercare, camps, uniform and stationery are not on the school's fee sheet. The page doesn't say which grades the school has.",
+      "sourceKind": "the 2027 fees on the school's website"
     },
-    "hiddenCosts": [
-      {
-        "item": "Uniform, stationery, camps, aftercare",
-        "amount": null,
-        "frequency": "yearly",
-        "applies": "everyone",
-        "included": false
-      }
-    ]
+    "hiddenCosts": []
   },
   {
     "id": "the-browns-school",
@@ -4265,7 +4257,7 @@
     "name": "Charlton Scholars",
     "type": "Private",
     "phase": "Combined",
-    "grades": "Gr 1-10",
+    "grades": "Gr 1-11",
     "area": "Kloof",
     "city": "Durban",
     "province": "KwaZulu-Natal",
@@ -4290,97 +4282,106 @@
       "monthly": null
     },
     "sports": [],
-    "lastChecked": "2026-11-10",
+    "lastChecked": "2026-12-03",
     "sources": [
-      "https://charltonscholars.co.za/wp-content/uploads/2025/08/2026-SCHOOL-FEES-1-1.pdf"
+      "https://charltonscholars.co.za/wp-content/uploads/2026/11/2027-SCHOOL-FEES-.pdf.pdf"
     ],
     "fees": {
-      "year": 2026,
-      "yearly": 59400,
-      "monthly": 5400,
+      "year": 2027,
+      "yearly": 61600,
+      "monthly": 5600,
       "registration": null,
       "deposit": 6500,
       "instalments": 11,
-      "notes": "Independent school, Grade 1 to Grade 10 in 2026 (no Grade 11-12 yet). Gr 1 shown: R59,400 a year, 4 x R14,850 a term or 11 x R5,400 a month (January to November); up to R81,400 for Gr 10. 'Deposit' is the once-off, non-refundable R6,500 Primary School deposit for new learners on acceptance; High School is R8,500. The fee sheet doesn't say which grades are 'Primary' and 'High School'; we've taken Gr 1-7 and Gr 8-10. Every child also pays a R3,500 stationery fee a year (Primary: stationery, consumables and school bags; High School: Wi-Fi, consumables and stationery; textbooks not included for High School). The school's home page says it caters for children with learning barriers.",
+      "notes": "Independent school, Grade 1 to Grade 11 in 2027. Gr 1: R61,600 a year, 4 x R15,400 a term or 11 x R5,600 a month (January to November); up to R86,900 a year for Gr 11. Payment is strictly in advance before the 7th of each month. 'Deposit' is the once-off, non-refundable fee for new learners, paid on acceptance: R6,500 Primary School, R8,500 High School. The sheet does not say which grades are Primary and High School; we took Gr 1-7 and Gr 8-11 from its layout. Every child also pays a R3,800 stationery fee a year (Primary: presentations, consumables, school bags and all stationery; High School: Wi-Fi, presentations, consumables and stationery; High School textbooks are not included). Textbooks and uniform are not priced.",
       "byGrade": [
         {
           "grade": "Gr 1",
-          "yearly": 59400,
-          "monthly": 5400,
+          "yearly": 61600,
+          "monthly": 5600,
+          "instalments": 11,
           "deposit": 6500
         },
         {
           "grade": "Gr 2",
-          "yearly": 60500,
-          "monthly": 5500,
+          "yearly": 62700,
+          "monthly": 5700,
+          "instalments": 11,
           "deposit": 6500
         },
         {
           "grade": "Gr 3",
-          "yearly": 61600,
-          "monthly": 5600,
+          "yearly": 63800,
+          "monthly": 5800,
+          "instalments": 11,
           "deposit": 6500
         },
         {
           "grade": "Gr 4",
-          "yearly": 66000,
-          "monthly": 6000,
+          "yearly": 68200,
+          "monthly": 6200,
+          "instalments": 11,
           "deposit": 6500
         },
         {
           "grade": "Gr 5",
-          "yearly": 68200,
-          "monthly": 6200,
+          "yearly": 70400,
+          "monthly": 6400,
+          "instalments": 11,
           "deposit": 6500
         },
         {
           "grade": "Gr 6",
-          "yearly": 70400,
-          "monthly": 6400,
+          "yearly": 72600,
+          "monthly": 6600,
+          "instalments": 11,
           "deposit": 6500
         },
         {
           "grade": "Gr 7",
-          "yearly": 73700,
-          "monthly": 6700,
+          "yearly": 75900,
+          "monthly": 6900,
+          "instalments": 11,
           "deposit": 6500
         },
         {
           "grade": "Gr 8",
-          "yearly": 77000,
-          "monthly": 7000,
+          "yearly": 80300,
+          "monthly": 7300,
+          "instalments": 11,
           "deposit": 8500
         },
         {
           "grade": "Gr 9",
-          "yearly": 79200,
-          "monthly": 7200,
+          "yearly": 82500,
+          "monthly": 7500,
+          "instalments": 11,
           "deposit": 8500
         },
         {
           "grade": "Gr 10",
-          "yearly": 81400,
-          "monthly": 7400,
+          "yearly": 84700,
+          "monthly": 7700,
+          "instalments": 11,
+          "deposit": 8500
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 86900,
+          "monthly": 7900,
+          "instalments": 11,
           "deposit": 8500
         }
       ],
-      "sourceKind": "the school's 2026 fee sheet"
+      "sourceKind": "the school's 2027 fee schedule"
     },
     "hiddenCosts": [
       {
         "item": "Stationery fee",
-        "amount": 3500,
+        "amount": 3800,
         "frequency": "yearly",
-        "note": "Every child; High School fee covers Wi-Fi, consumables and stationery but not textbooks",
+        "note": "Every child. Primary: presentations, consumables, school bags and all stationery. High School: Wi-Fi, presentations, consumables and all stationery; textbooks not included",
         "applies": "everyone",
-        "included": false
-      },
-      {
-        "item": "Textbooks (High School), uniform",
-        "amount": null,
-        "frequency": "yearly",
-        "note": "Not priced",
-        "applies": "some",
         "included": false
       }
     ]
@@ -4690,64 +4691,56 @@
       "available": null,
       "monthly": null
     },
-    "lastChecked": "2026-11-07",
+    "lastChecked": "2026-12-03",
     "sources": [
       "https://www.cliftonschool.co.za/school-fees/"
     ],
     "fees": {
-      "year": 2026,
-      "yearly": 56920,
+      "year": 2027,
+      "yearly": 60600,
       "monthly": null,
       "registration": null,
       "deposit": 4500,
       "instalments": null,
-      "notes": "Independent boys' school from Grade 00 to Grade 12. 2026 tuition: Gr 00 R56,920, Gr R R85,000, Gr 1 R122,040, Gr 2-3 R133,840, Gr 4-7 R150,120, Gr 8-12 R183,520. On top of tuition each grade pays a development levy, a book charge and accident insurance (amounts differ by grade), plus a voluntary levy (R5,380 Gr 00, R5,700 other grades). 'Deposit' is the once-off acceptance fee, which rises with the grade (R4,500 for Gr 00 up to R11,500 for Gr 8-12). Gr 12 pays a R9,760 IEB exam fee. Weekly boarding for Gr 8-12 is R129,800 a year. A 33% tuition discount applies to the third and later brothers at the school at the same time. The school's page lists the amounts without saying 'per year' or how to pay; they are shown here as yearly amounts (boarding is listed as R129,800 a year or R32,450 a term).",
+      "notes": "Independent boys' school from Grade 00 to Grade 12. 2027 tuition: Gr 00 R60,600, Gr R R90,520, Gr 1 R129,960, Gr 2-3 R142,520, Gr 4-7 R159,880, Gr 8-12 R195,440. On top of tuition each grade pays a development levy, a book charge and accident insurance (amounts differ by grade), plus a voluntary levy of R5,700 (every grade). 'Deposit' is the once-off acceptance fee, which rises with the grade (R4,500 for Gr 00 up to R11,500 for Gr 8-12). Gr 12 pays a R9,760 IEB exam fee. Boarding for Gr 8-12: weekly R138,880 a year (R34,720 a term), termly R149,280 a year (R37,320 a term), casual R870 a night. A 33% tuition discount applies to the third and later sons attending at the same time. The page lists amounts without saying 'per year' or how to pay; they are shown as yearly amounts.",
       "byGrade": [
         {
           "grade": "Gr 00",
-          "yearly": 56920,
+          "yearly": 60600,
           "monthly": null
         },
         {
           "grade": "Gr R",
-          "yearly": 85000,
+          "yearly": 90520,
           "monthly": null
         },
         {
           "grade": "Gr 1",
-          "yearly": 122040,
+          "yearly": 129960,
           "monthly": null
         },
         {
           "grade": "Gr 2-3",
-          "yearly": 133840,
+          "yearly": 142520,
           "monthly": null
         },
         {
           "grade": "Gr 4-7",
-          "yearly": 150120,
+          "yearly": 159880,
           "monthly": null
         },
         {
           "grade": "Gr 8-12",
-          "yearly": 183520,
+          "yearly": 195440,
           "monthly": null
         }
       ],
-      "sourceKind": "the 2026 fees on the school's website"
+      "sourceKind": "the 2027 fees on the school's website"
     },
     "hiddenCosts": [
       {
         "item": "Development levy",
-        "amount": 1138,
-        "frequency": "yearly",
-        "note": "The school's page doesn't say 'per year'",
-        "applies": "Gr 00",
-        "included": false
-      },
-      {
-        "item": "Book charge",
-        "amount": 683,
+        "amount": 1212,
         "frequency": "yearly",
         "note": "The school's page doesn't say 'per year'",
         "applies": "Gr 00",
@@ -4755,15 +4748,7 @@
       },
       {
         "item": "Development levy",
-        "amount": 1284,
-        "frequency": "yearly",
-        "note": "The school's page doesn't say 'per year'",
-        "applies": "Gr R",
-        "included": false
-      },
-      {
-        "item": "Book charge",
-        "amount": 993,
+        "amount": 1368,
         "frequency": "yearly",
         "note": "The school's page doesn't say 'per year'",
         "applies": "Gr R",
@@ -4771,15 +4756,7 @@
       },
       {
         "item": "Development levy",
-        "amount": 6230,
-        "frequency": "yearly",
-        "note": "The school's page doesn't say 'per year'",
-        "applies": "Gr 1",
-        "included": false
-      },
-      {
-        "item": "Book charge",
-        "amount": 1307,
+        "amount": 6635,
         "frequency": "yearly",
         "note": "The school's page doesn't say 'per year'",
         "applies": "Gr 1",
@@ -4787,15 +4764,7 @@
       },
       {
         "item": "Development levy",
-        "amount": 6804,
-        "frequency": "yearly",
-        "note": "The school's page doesn't say 'per year'",
-        "applies": "Gr 2-3",
-        "included": false
-      },
-      {
-        "item": "Book charge",
-        "amount": 1412,
+        "amount": 7246,
         "frequency": "yearly",
         "note": "The school's page doesn't say 'per year'",
         "applies": "Gr 2-3",
@@ -4803,15 +4772,7 @@
       },
       {
         "item": "Development levy",
-        "amount": 8530,
-        "frequency": "yearly",
-        "note": "The school's page doesn't say 'per year'",
-        "applies": "Gr 4-7",
-        "included": false
-      },
-      {
-        "item": "Book charge",
-        "amount": 1726,
+        "amount": 9084,
         "frequency": "yearly",
         "note": "The school's page doesn't say 'per year'",
         "applies": "Gr 4-7",
@@ -4819,7 +4780,7 @@
       },
       {
         "item": "Development levy",
-        "amount": 30302,
+        "amount": 32272,
         "frequency": "yearly",
         "note": "The school's page doesn't say 'per year'",
         "applies": "Gr 8-12",
@@ -4827,7 +4788,47 @@
       },
       {
         "item": "Book charge",
-        "amount": 4763,
+        "amount": 727,
+        "frequency": "yearly",
+        "note": "The school's page doesn't say 'per year'",
+        "applies": "Gr 00",
+        "included": false
+      },
+      {
+        "item": "Book charge",
+        "amount": 1057,
+        "frequency": "yearly",
+        "note": "The school's page doesn't say 'per year'",
+        "applies": "Gr R",
+        "included": false
+      },
+      {
+        "item": "Book charge",
+        "amount": 1392,
+        "frequency": "yearly",
+        "note": "The school's page doesn't say 'per year'",
+        "applies": "Gr 1",
+        "included": false
+      },
+      {
+        "item": "Book charge",
+        "amount": 1503,
+        "frequency": "yearly",
+        "note": "The school's page doesn't say 'per year'",
+        "applies": "Gr 2-3",
+        "included": false
+      },
+      {
+        "item": "Book charge",
+        "amount": 1838,
+        "frequency": "yearly",
+        "note": "The school's page doesn't say 'per year'",
+        "applies": "Gr 4-7",
+        "included": false
+      },
+      {
+        "item": "Book charge",
+        "amount": 5073,
         "frequency": "yearly",
         "note": "The school's page doesn't say 'per year'",
         "applies": "Gr 8-12",
@@ -4835,7 +4836,7 @@
       },
       {
         "item": "Accident insurance",
-        "amount": 920,
+        "amount": 960,
         "frequency": "yearly",
         "note": "The school's page doesn't say 'per year'",
         "applies": "Gr 00",
@@ -4843,7 +4844,7 @@
       },
       {
         "item": "Accident insurance",
-        "amount": 920,
+        "amount": 960,
         "frequency": "yearly",
         "note": "The school's page doesn't say 'per year'",
         "applies": "Gr R",
@@ -4851,7 +4852,7 @@
       },
       {
         "item": "Accident insurance",
-        "amount": 920,
+        "amount": 960,
         "frequency": "yearly",
         "note": "The school's page doesn't say 'per year'",
         "applies": "Gr 1",
@@ -4859,7 +4860,7 @@
       },
       {
         "item": "Accident insurance",
-        "amount": 920,
+        "amount": 960,
         "frequency": "yearly",
         "note": "The school's page doesn't say 'per year'",
         "applies": "Gr 2-3",
@@ -4867,7 +4868,7 @@
       },
       {
         "item": "Accident insurance",
-        "amount": 920,
+        "amount": 960,
         "frequency": "yearly",
         "note": "The school's page doesn't say 'per year'",
         "applies": "Gr 4-7",
@@ -4875,7 +4876,7 @@
       },
       {
         "item": "Accident insurance",
-        "amount": 1060,
+        "amount": 1120,
         "frequency": "yearly",
         "note": "The school's page doesn't say 'per year'",
         "applies": "Gr 8-12",
@@ -4885,7 +4886,7 @@
         "item": "Voluntary levy",
         "amount": 5700,
         "frequency": "yearly",
-        "note": "Voluntary. R5,380 for Gr 00, R5,700 for Gr R-12. The page doesn't say what it covers",
+        "note": "Voluntary. R5,700 for every grade, Gr 00 to Gr 12. The page doesn't say what it covers",
         "applies": "optional",
         "included": false
       },
@@ -4893,15 +4894,23 @@
         "item": "IEB exam fee",
         "amount": 9760,
         "frequency": "once",
-        "note": "Grade 12 only, set by the IEB",
+        "note": "Grade 12 candidates only, set by the IEB",
         "applies": "Gr 12",
         "included": false
       },
       {
         "item": "Weekly boarding (Gr 8-12)",
-        "amount": 129800,
+        "amount": 138880,
         "frequency": "yearly",
-        "note": "Or R32,450 a term; casual boarding R775 a night",
+        "note": "Or R34,720 a term; casual boarding R870 a night. The page heads this block weekly boarding",
+        "applies": "boarders",
+        "included": false
+      },
+      {
+        "item": "Termly boarding (Gr 8-12)",
+        "amount": 149280,
+        "frequency": "yearly",
+        "note": "Or R37,320 a term. New on the 2027 page next to weekly boarding; the page does not explain the difference from weekly boarding",
         "applies": "boarders",
         "included": false
       }
@@ -7896,6 +7905,81 @@
         "frequency": "yearly",
         "note": "Horse riders",
         "applies": "some",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "isambulo-christian-school",
+    "name": "Isambulo Christian School",
+    "type": "Private",
+    "phase": "Primary",
+    "grades": "Gr RR-7",
+    "area": "Mtubatuba",
+    "city": "Mtubatuba",
+    "province": "KwaZulu-Natal",
+    "postcode": null,
+    "address": "Ward 11, Nkombose Area Mtubatuba 3935",
+    "lat": -28.3777,
+    "lng": 32.1635,
+    "website": null,
+    "phone": null,
+    "email": null,
+    "language": null,
+    "emis": "500506049",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-03",
+    "sources": [
+      "https://sambuloschool.co.za/wp-content/uploads/2026/10/2027-School-Fees.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 10500,
+      "monthly": 1050,
+      "registration": 1500,
+      "deposit": null,
+      "instalments": 10,
+      "notes": "2027 fees. School fees (registration excluded) for Gr RR-R: R1 050 a month over 10 months (1 Feb to 1 Nov 2027), annual R10 500 (entry grade). Gr 1-3: R1 400 a month, annual R14 000. Gr 4-7: R1 600 a month, annual R16 000. Termly and bi-annual options also printed (Gr RR-R R2 625 termly / R5 250 bi-annual; Gr 1-3 R3 500 / R7 000; Gr 4-7 R4 000 / R8 000). Registration is once-off and non-refundable: R1 500 for Gr RR-R (shown here), R2 200 for Gr 1-3, R2 500 for Gr 4-7. Application fee is once-off and non-refundable: R300 new learner, R150 old/returning learner. Transport is not priced; the sheet says to request prices from the admin office.",
+      "sourceKind": "the school's 2027 school fees sheet",
+      "byGrade": [
+        {
+          "grade": "Gr RR-R",
+          "yearly": 10500,
+          "monthly": 1050,
+          "instalments": 10
+        },
+        {
+          "grade": "Gr 1-3",
+          "yearly": 14000,
+          "monthly": 1400,
+          "instalments": 10
+        },
+        {
+          "grade": "Gr 4-7",
+          "yearly": 16000,
+          "monthly": 1600,
+          "instalments": 10
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Application fee",
+        "amount": 300,
+        "frequency": "once",
+        "note": "New learner, once-off non-refundable; old/returning learner pays R150",
+        "applies": "everyone",
         "included": false
       }
     ]

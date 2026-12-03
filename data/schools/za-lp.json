@@ -1,0 +1,68 @@
+[
+  {
+    "id": "cradle-academy",
+    "name": "Cradle Academy",
+    "type": "Private",
+    "phase": "Primary",
+    "grades": "Gr R-7",
+    "area": "Modimolle",
+    "city": "Modimolle",
+    "province": "Limpopo",
+    "postcode": null,
+    "address": "Cnr 12 & 13 van Rensburg Street",
+    "lat": -24.7131,
+    "lng": 28.4126,
+    "website": null,
+    "phone": null,
+    "email": null,
+    "language": null,
+    "emis": "991104205",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-03",
+    "sources": [
+      "https://cradleacademy.co.za/admissions/"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": null,
+      "monthly": 2000,
+      "registration": 1500,
+      "deposit": null,
+      "instalments": null,
+      "notes": "2027 monthly fees: Gr R R2 000 (entry grade), Gr 1-3 R2 300, Gr 4-7 R2 400. The page does not say how many months are charged, so no yearly total is given. Once-off registration fee of R1 500 applies to new learners. No discounts printed. Aftercare fees and transport routes and costs are not priced on the page (contact the school); there is no registration fee for aftercare.",
+      "sourceKind": "the school's 2027 admissions page",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": null,
+          "monthly": 2000,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 1-3",
+          "yearly": null,
+          "monthly": 2300,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 4-7",
+          "yearly": null,
+          "monthly": 2400,
+          "instalments": null
+        }
+      ]
+    },
+    "hiddenCosts": []
+  }
+]

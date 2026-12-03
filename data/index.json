@@ -10,7 +10,7 @@
       "short": "Eastern Cape",
       "file": "schools/za-ec.json",
       "rules": null,
-      "schoolCount": 15,
+      "schoolCount": 16,
       "updated": "2026-12",
       "ids": [
         "clarendon-park-primary-school",
@@ -27,7 +27,8 @@
         "sterkspruit-christian-private-school",
         "herbert-hurd-primary-school",
         "transkei-primary-school",
-        "victoria-park-high-school"
+        "victoria-park-high-school",
+        "westering-primary-school"
       ],
       "bounds": [
         -34.0248,
@@ -204,7 +205,7 @@
       "short": "KZN",
       "file": "schools/za-kzn.json",
       "rules": "rules/za-kzn.json",
-      "schoolCount": 68,
+      "schoolCount": 69,
       "updated": "2026-12",
       "ids": [
         "waterfall-preparatory",
@@ -274,13 +275,33 @@
         "umdoni-christian-academy",
         "phoenix-muslim-school",
         "capulum-college",
-        "wembley-college"
+        "wembley-college",
+        "isambulo-christian-school"
       ],
       "bounds": [
         -30.8726,
         29.418402,
         -27.1272,
         32.1832
+      ]
+    },
+    {
+      "id": "za-lp",
+      "country": "ZA",
+      "province": "Limpopo",
+      "short": "Limpopo",
+      "file": "schools/za-lp.json",
+      "rules": null,
+      "schoolCount": 1,
+      "updated": "2026-12",
+      "ids": [
+        "cradle-academy"
+      ],
+      "bounds": [
+        -24.7131,
+        28.4126,
+        -24.7131,
+        28.4126
       ]
     },
     {
@@ -309,7 +330,7 @@
       "short": "Western Cape",
       "file": "schools/za-wc.json",
       "rules": null,
-      "schoolCount": 46,
+      "schoolCount": 47,
       "updated": "2026-12",
       "ids": [
         "bizweni-primary-school",
@@ -357,7 +378,8 @@
         "rhenish-primary",
         "zwaanswyk-high-school",
         "groote-schuur-high-school",
-        "peak-academy"
+        "peak-academy",
+        "edgemead-high-school"
       ],
       "bounds": [
         -34.172504,

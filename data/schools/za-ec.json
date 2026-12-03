@@ -1180,5 +1180,65 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "westering-primary-school",
+    "name": "Westering Primary School",
+    "type": "Public",
+    "phase": "Primary",
+    "grades": "Pre-primary-Gr 7",
+    "area": "Westering",
+    "city": "Gqeberha",
+    "province": "Eastern Cape",
+    "postcode": null,
+    "address": "Papenkuils Street,westering,gqeberha,6025",
+    "lat": -33.9371,
+    "lng": 25.5243,
+    "website": null,
+    "phone": "041 360 7818",
+    "email": null,
+    "language": null,
+    "emis": "200100847",
+    "country": "ZA",
+    "quintile": 5,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-03",
+    "sources": [
+      "https://westeringprimary.co.za/wp-content/uploads/2026/01/2026-FEE-STRUCTURE.pdf"
+    ],
+    "fees": {
+      "year": 2026,
+      "yearly": 21648,
+      "monthly": 1968,
+      "registration": null,
+      "deposit": null,
+      "instalments": 11,
+      "notes": "2026 fee structure. Primary school, one child: R1 968 a month over 11 months (1 Jan to 1 Nov 2026), R21 648.00 a year (shown here). Second and following children: R1 532 a month, R16 852.00 a year. Pre-primary: R2 136 a month, R23 496.00 a year, no second-child discount. Fees are payable in advance. An 8% discount is awarded to those paying in full before 31 March 2026 (discounted amount not printed). Parents who cannot pay may apply for a subsidy (applications closed 27 March 2026). Aftercare and music fees are mentioned in the letter but not priced on this sheet. No registration fee printed.",
+      "sourceKind": "the school's 2026 fee structure",
+      "byGrade": [
+        {
+          "grade": "Gr 1-7",
+          "yearly": 21648,
+          "monthly": 1968,
+          "instalments": 11
+        },
+        {
+          "grade": "Pre-primary",
+          "yearly": 23496,
+          "monthly": 2136,
+          "instalments": 11
+        }
+      ]
+    },
+    "hiddenCosts": []
   }
 ]
