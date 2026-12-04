@@ -3969,7 +3969,7 @@
     "city": "Stellenbosch",
     "province": "Western Cape",
     "postcode": null,
-    "address": "Doornbosch Street, Krigeville, Stellenbosch 7600",
+    "address": "Doornbosch Road, Krigeville, Stellenbosch 7600",
     "lat": -33.9467,
     "lng": 18.8554,
     "website": "https://rhenishprimary.co.za/",
@@ -3989,38 +3989,29 @@
       "monthly": null
     },
     "sports": [],
-    "lastChecked": "2026-11-26",
+    "lastChecked": "2026-12-04",
     "sources": [
-      "https://rhenishprimary.co.za/wp-content/uploads/2026/04/2026_school-fees-letter-1.pdf"
+      "https://rhenishprimary.co.za/wp-content/uploads/2026/12/2027-School-Fees-letter.pdf"
     ],
     "fees": {
-      "year": 2026,
-      "yearly": 34800,
+      "year": 2027,
+      "yearly": 38450,
       "monthly": null,
       "registration": null,
       "deposit": null,
       "instalments": null,
-      "notes": "Public school. 2026 school fees R34,800 a year for Gr 1-7, payable in advance, due 1 January. Payment options: 10 equal EFT instalments from 1 January to 1 October 2026, or ten monthly debit-order instalments January to October (no monthly amount is printed, so monthly is left out). A compulsory ICT levy of R1,500 a year applies to Gr 1-7. A fee of R37,100 is also printed for the pre-primary class; the grade isn't named, so it is left out. Full-payment discounts (5% until 31 January 2026, 2.5% before 28 February 2026) have passed. Exemption forms were due before 27 February 2026.",
-      "sourceKind": "the school's 2026 fee letter",
+      "notes": "Public school. 2027 school fees R38,450 a year for Gr 1-7, accepted at the governing body AGM on 22 October 2026; payable in advance, due 1 January 2027. Ways to pay: one upfront payment (5% discount for full payment until 31 January 2027, 2.5% before 28 February 2027), 10 equal EFT instalments from 1 January to 1 October 2027, or ten monthly debit-order instalments January to October (no monthly amount is printed, so monthly is left out). A fee of R42,850 is also printed for the pre-primary classes; the grade isn't named, so it is left out. The 2027 letter lists no ICT levy (the 2026 letter had one). Exemption forms must be collected from the Finance Office before 1 March 2027.",
+      "sourceKind": "the school's 2027 fee letter",
       "byGrade": [
         {
           "grade": "Gr 1-7",
-          "yearly": 34800,
+          "yearly": 38450,
           "monthly": null,
           "instalments": null
         }
       ]
     },
-    "hiddenCosts": [
-      {
-        "item": "ICT levy",
-        "amount": 1500,
-        "frequency": "yearly",
-        "note": "Compulsory",
-        "applies": "Gr 1-7",
-        "included": false
-      }
-    ]
+    "hiddenCosts": []
   },
   {
     "id": "zwaanswyk-high-school",
