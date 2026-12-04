@@ -8002,8 +8002,8 @@
     "area": "Clarendon",
     "city": "Pietermaritzburg",
     "province": "KwaZulu-Natal",
-    "postcode": "3200",
-    "address": "100 Villiers Drive, Wembley, Pietermaritzburg, 3200",
+    "postcode": "3201",
+    "address": "100 Villiers Drive, Clarendon, Pietermaritzburg, 3201",
     "lat": -29.6001,
     "lng": 30.3482,
     "website": "https://www.twc.org.za/",
@@ -8034,7 +8034,7 @@
       "registration": null,
       "deposit": null,
       "instalments": null,
-      "notes": "Independent girls' school, Gr RRR to 12, day and boarding. 2027 annual day fees from R64,490 (Gr RRR-RR) and R70,590 (Gr R) to R193,840 (Gr 12); see each grade. Boarders (Gr 1-12) pay R268,760 (Gr 1) up to R356,640 (Gr 12) a year, tuition and boarding together. Fees are paid by debit order termly (termly amounts printed, e.g. Gr 1 R26,490) or monthly; matric pays monthly over eight months, January to August. No monthly amount is printed. Acceptance fee (once, non-refundable): one month's tuition for Gr RRR-7 (plus one month's boarding for boarders); Gr 8-12 R36,620 day, R52,900 boarding. Early settlement: 6% off tuition and boarding if paid in full by 30 November 2026, 3.5% by 15 January 2027. Fees cover select excursions, the Gr 9 camp and Gr 12 IEB exam fees. Laptop compulsory from Gr 8, transport billed separately (no prices printed).",
+      "notes": "Independent girls' school, Gr RRR to 12, day and boarding. 2027 annual day fees from R64,490 (Gr RRR-RR) and R70,590 (Gr R) to R193,840 (Gr 12); see each grade. Boarders (Gr 1-12) pay R268,760 (Gr 1) up to R356,640 (Gr 12) a year, tuition and boarding together. Fees are paid by debit order termly (termly amounts printed, e.g. Gr 1 R26,490) or monthly over ten months, January to October; matric pays monthly over eight months, January to August. No monthly amount is printed. Acceptance fee (once, non-refundable): one month's tuition for Gr RRR-7 (plus one month's boarding for boarders); Gr 8-12 R36,620 day, R52,900 boarding. Early settlement: 3.5% off tuition and boarding if paid in full by 15 January 2027 (the 6% by 30 November 2026 has passed). Fees cover select excursions, the Gr 9 camp and Gr 12 IEB exam fees. Transport billed separately (no prices printed).",
       "sourceKind": "the school's 2027 fees and financial information",
       "byGrade": [
         {
@@ -8096,28 +8096,28 @@
           "yearly": 183220,
           "monthly": null,
           "instalments": null,
-          "deposit": 36620
+          "registration": 36620
         },
         {
           "grade": "Gr 9",
           "yearly": 190500,
           "monthly": null,
           "instalments": null,
-          "deposit": 36620
+          "registration": 36620
         },
         {
           "grade": "Gr 10-11",
           "yearly": 183220,
           "monthly": null,
           "instalments": null,
-          "deposit": 36620
+          "registration": 36620
         },
         {
           "grade": "Gr 12",
           "yearly": 193840,
           "monthly": null,
           "instalments": null,
-          "deposit": 36620
+          "registration": 36620
         }
       ]
     },
@@ -8134,8 +8134,16 @@
         "item": "Aftercare",
         "amount": 8436,
         "frequency": "yearly",
-        "note": "Or R2,109 a term",
+        "note": "Gr RRR-3 only; or R2,109 a term",
         "applies": "optional",
+        "included": false
+      },
+      {
+        "item": "Laptop",
+        "amount": null,
+        "frequency": "once",
+        "note": "Compulsory from Gr 8. New pupils: part of the acceptance fee; current Gr 7 pupils are billed by 31 October of Gr 7. No amount printed",
+        "applies": "some",
         "included": false
       },
       {

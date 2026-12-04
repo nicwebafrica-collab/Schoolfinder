@@ -3999,15 +3999,15 @@
       "monthly": null,
       "registration": null,
       "deposit": null,
-      "instalments": null,
-      "notes": "Public school. 2027 school fees R38,450 a year for Gr 1-7, accepted at the governing body AGM on 22 October 2026; payable in advance, due 1 January 2027. Ways to pay: one upfront payment (5% discount for full payment until 31 January 2027, 2.5% before 28 February 2027), 10 equal EFT instalments from 1 January to 1 October 2027, or ten monthly debit-order instalments January to October (no monthly amount is printed, so monthly is left out). A fee of R42,850 is also printed for the pre-primary classes; the grade isn't named, so it is left out. The 2027 letter lists no ICT levy (the 2026 letter had one). Exemption forms must be collected from the Finance Office before 1 March 2027.",
+      "instalments": 10,
+      "notes": "Public school. 2027 school fees R38,450 a year for Gr 1-7, accepted at the governing body AGM on 22 October 2026; payable in advance, due 1 January 2027. Ways to pay: one upfront payment (5% discount for full payment until 31 January 2027, 2.5% before 28 February 2027), 10 equal EFT instalments from 1 January to 1 October 2027, ten monthly debit-order instalments January to October, or four quarterly payments on the first day of each term (no monthly amount is printed). A fee of R42,850 is also printed for the pre-primary classes; the grade isn't named, so it is left out. The 2027 letter lists no ICT levy (the 2026 letter had one). Exemption forms must be collected from the Finance Office before 1 March 2027.",
       "sourceKind": "the school's 2027 fee letter",
       "byGrade": [
         {
           "grade": "Gr 1-7",
           "yearly": 38450,
           "monthly": null,
-          "instalments": null
+          "instalments": 10
         }
       ]
     },
