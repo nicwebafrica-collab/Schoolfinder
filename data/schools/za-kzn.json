@@ -8296,5 +8296,297 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "pietermaritzburg-girls-high-school",
+    "name": "Pietermaritzburg Girls' High School",
+    "type": "Public",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "area": "Scottsville",
+    "city": "Pietermaritzburg",
+    "province": "KwaZulu-Natal",
+    "postcode": null,
+    "address": "Alexandra Road, Scottsville, Pietermaritzburg",
+    "lat": -29.6267,
+    "lng": 30.3848,
+    "website": "https://ghspmb.co.za/",
+    "phone": "033 386 9271",
+    "email": null,
+    "language": null,
+    "emis": "500250342",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-05",
+    "sources": [
+      "https://ghspmb.co.za/admissions/"
+    ],
+    "fees": {
+      "year": 2026,
+      "yearly": 59500,
+      "monthly": null,
+      "instalments": 10,
+      "registration": null,
+      "deposit": null,
+      "notes": "Public school, 2026 fees. School fees are R59,500 a year for Grade 8 and R55,600 a year for Grades 9 to 12, paid over 10 months; no monthly amount is printed. Boarding is R86,355 a year, paid termly in advance before the start of each term, and is optional. No annual discount and no once-off fees are listed. Uniform shop fittings are mentioned but no price is given; ask the school.",
+      "sourceKind": "the school's 2026 fee page",
+      "byGrade": [
+        {
+          "grade": "Gr 8",
+          "yearly": 59500,
+          "monthly": null,
+          "instalments": 10
+        },
+        {
+          "grade": "Gr 9-12",
+          "yearly": 55600,
+          "monthly": null,
+          "instalments": 10
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Boarding",
+        "amount": 86355,
+        "frequency": "yearly",
+        "note": "Paid termly in advance before the start of every term",
+        "applies": "optional",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "hilton-college",
+    "name": "Hilton College",
+    "type": "Private",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "area": "Hilton",
+    "city": "Hilton",
+    "province": "KwaZulu-Natal",
+    "postcode": "3245",
+    "address": "Hilton College Road, Hilton",
+    "lat": -29.4925,
+    "lng": 30.3017,
+    "website": "https://hiltoncollege.com/",
+    "phone": "033 383 0100",
+    "email": null,
+    "language": null,
+    "emis": "500155696",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-05",
+    "sources": [
+      "https://hiltoncollege.com/enrolment-dates-and-fees/"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 466000,
+      "monthly": null,
+      "instalments": 10,
+      "registration": 116500,
+      "deposit": null,
+      "notes": "Independent boarding school for boys, 2027 fees. The R466,000 a year covers tuition and boarding. Parents living locally can pay annually, termly, or monthly over 10 months by debit order in advance; no monthly amount is printed. Parents living abroad can pay annually or termly. A discount may apply for paying the annual fee before the end of January, but no amount is printed. Entry fee R116,500, non-refundable, payable on acceptance. Extras are R625 per term (dry cleaning, laundry bags, newspapers, sunscreen, certain plays and socials). Accident insurance is compulsory; the page gives cover limits but no price. Foreign pupils pay a refundable deposit of one and a half terms' fees. Golf, rowing and canoeing extras, books, stationery and medical costs have no amounts printed; ask the school.",
+      "sourceKind": "the school's 2027 fee page",
+      "byGrade": [
+        {
+          "grade": "Gr 8-12",
+          "yearly": 466000,
+          "monthly": null,
+          "instalments": 10
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Extras (consolidated fee)",
+        "amount": 625,
+        "frequency": "per term",
+        "note": "Dry cleaning, laundry bags, newspapers, sunscreen, certain plays and socials",
+        "applies": "everyone",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "inanda-seminary-secondary-school",
+    "name": "Inanda Seminary Secondary School",
+    "type": "Private",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "area": "Inanda",
+    "city": "Durban",
+    "province": "KwaZulu-Natal",
+    "postcode": "4071",
+    "address": "Inanda Road, Inanda, Durban",
+    "lat": -29.6881,
+    "lng": 30.9106,
+    "website": "https://inanda.org/",
+    "phone": "031 510 1011",
+    "email": null,
+    "language": null,
+    "emis": "500161801",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-05",
+    "sources": [
+      "https://inanda.org/admissions/fee-structure.html"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 98400,
+      "monthly": 9840,
+      "instalments": 10,
+      "registration": 1200,
+      "deposit": null,
+      "notes": "Independent school, 2027 fees. The R98,400 a year covers tuition, boarding and the Maintenance Trust. It can be paid as R24,600 per term, or R9,840 a month in advance over ten months; fees are due quarterly in advance. A 2.5% discount applies for paying the year before 28 February, and a 2.5% sibling discount applies for a second or third child. Acceptance fee R1,200, non-refundable, payable within one month of the acceptance letter. Application fee R600, non-refundable. A textbook levy of R600 is compulsory; the page does not say how often, and full replacement cost is charged for lost or damaged books. Stationery, excursions, uniform and bedding have no amounts printed; ask the school.",
+      "sourceKind": "the school's 2027 fee page",
+      "byGrade": [
+        {
+          "grade": "Gr 8-12",
+          "yearly": 98400,
+          "monthly": 9840,
+          "instalments": 10
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Application fee",
+        "amount": 600,
+        "frequency": "once",
+        "note": "Non-refundable",
+        "applies": "everyone",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "kainon-primary-school",
+    "name": "Kainon Primary School",
+    "type": "Private",
+    "phase": "Primary",
+    "grades": "Pre-primary-Gr 7",
+    "area": "Westville",
+    "city": "Durban",
+    "province": "KwaZulu-Natal",
+    "postcode": "3629",
+    "address": "36 Perth Road, Westville",
+    "lat": -29.8237,
+    "lng": 30.9221,
+    "website": "https://kainonschool.co.za/",
+    "phone": "031 262 2342",
+    "email": null,
+    "language": null,
+    "emis": "500172087",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-05",
+    "sources": [
+      "https://kainonschool.co.za/wp-content/uploads/2026/11/School-fees-2027.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 41950,
+      "monthly": 4195,
+      "instalments": 10,
+      "registration": 3000,
+      "deposit": null,
+      "notes": "Independent primary school, 2027 fees. Pre-primary groups are by colour (Yellow, Blue/Red, Green); no ages are printed. Fees can be paid annually, termly, monthly over 10 months (January to October), or monthly over 11 months. Monthly x 11 amounts: Yellow R3,815, Blue/Red R5,045, Green R5,145, Gr R R5,590, Gr 1 R6,995, Gr 2-3 R7,165, Gr 4-7 R7,365. Termly: R10,488 (Yellow), R13,875 (Blue/Red), R14,150 (Green), R15,375 (Gr R), R19,238 (Gr 1), R19,700 (Gr 2-3), R20,250 (Gr 4-7). A 5% discount applies to the annual fee if paid in full before 29 January 2027. Acceptance fee, one-time and non-refundable per child: R1,500 (Gr 00000 to 00) or R3,000 (Gr 0 to 7). Locker R100 for Gr 4-7 only; the sheet does not say how often. Textbooks and stationery are charged separately; ask the school. Aftercare is included in pre-primary fees.",
+      "sourceKind": "the school's 2027 fee schedule",
+      "byGrade": [
+        {
+          "grade": "Yellow Group (pre-primary)",
+          "yearly": 41950,
+          "monthly": 4195,
+          "instalments": 10,
+          "registration": 1500
+        },
+        {
+          "grade": "Blue/Red Group (pre-primary)",
+          "yearly": 55500,
+          "monthly": 5550,
+          "instalments": 10,
+          "registration": 1500
+        },
+        {
+          "grade": "Green Group (pre-primary)",
+          "yearly": 56600,
+          "monthly": 5660,
+          "instalments": 10,
+          "registration": 1500
+        },
+        {
+          "grade": "Gr R",
+          "yearly": 61500,
+          "monthly": 6150,
+          "instalments": 10,
+          "registration": 3000
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": 76950,
+          "monthly": 7695,
+          "instalments": 10,
+          "registration": 3000
+        },
+        {
+          "grade": "Gr 2-3",
+          "yearly": 78800,
+          "monthly": 7880,
+          "instalments": 10,
+          "registration": 3000
+        },
+        {
+          "grade": "Gr 4-7",
+          "yearly": 81000,
+          "monthly": 8100,
+          "instalments": 10,
+          "registration": 3000
+        }
+      ]
+    },
+    "hiddenCosts": []
   }
 ]

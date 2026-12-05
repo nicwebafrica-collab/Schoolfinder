@@ -13385,5 +13385,428 @@
         "note": "Returning learners; the 2027 fee sheet names it but prints no amount"
       }
     ]
+  },
+  {
+    "id": "ashton-international-college",
+    "name": "Ashton International College",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr 0000-12",
+    "area": "Farrarmere",
+    "city": "Benoni",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "47 Beryl Street, Farrarmere, Benoni",
+    "lat": -26.1462,
+    "lng": 28.2923,
+    "website": "https://ashtoncollege.co.za/",
+    "phone": "011 395 2070",
+    "email": null,
+    "language": null,
+    "emis": "700312116",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 1600
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-05",
+    "sources": [
+      "https://ashtoncollege.co.za/site/wp-content/uploads/bsk-pdf-manager/2026/10/Ashton-Benoni-Fee-Structure-2027-1.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": null,
+      "monthly": 3650,
+      "registration": 4000,
+      "deposit": null,
+      "instalments": null,
+      "notes": "Independent combined school in Benoni, Gr 0000 to Gr 12 (Form 1-5 are Gr 8-12), 2027 fees. The sheet prints an annual discounted price, a termly discounted price and a monthly fee. Monthly fees run over 12 instalments (Form 5: 11, January to November); because the printed annual is a discounted price and not the monthly fee times 12, no plain yearly fee is given. Example: Gr 1 is R6,900 a month or R78,660 discounted annually. A non-refundable enrolment fee of R4,000 is payable on acceptance. Fees include consumables and, for the younger grades, stationery; stationery for Gr 1 to Form 5 is excluded. Settling the annual fee before 7 January earns a 5% discount; a 10% sibling discount applies from the second child. Cambridge exam fees are extra (roughly R2,100 per entry plus R2,400 or more per subject; approximate).",
+      "sourceKind": "the school's 2027 standard fee structure",
+      "byGrade": [
+        {
+          "grade": "Gr 0000",
+          "yearly": null,
+          "monthly": 3650,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 000",
+          "yearly": null,
+          "monthly": 4305,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 00",
+          "yearly": null,
+          "monthly": 4860,
+          "instalments": null
+        },
+        {
+          "grade": "Gr R",
+          "yearly": null,
+          "monthly": 6100,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": null,
+          "monthly": 6900,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": null,
+          "monthly": 7665,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": null,
+          "monthly": 7810,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": null,
+          "monthly": 8530,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": null,
+          "monthly": 8530,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": null,
+          "monthly": 8530,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": null,
+          "monthly": 8530,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": null,
+          "monthly": 9125,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": null,
+          "monthly": 9840,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": null,
+          "monthly": 10730,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": null,
+          "monthly": 10730,
+          "instalments": null
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": null,
+          "monthly": 11990,
+          "instalments": null
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Academic help sessions (full time, 12h30-17h30)",
+        "amount": 1600,
+        "frequency": "monthly",
+        "note": "Grades 0000-7, paid over ten months February to November; other options R810 (half day), R950 (three days a week), R80 a day",
+        "applies": "optional",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "aster-academy",
+    "name": "Aster Academy",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr RRR-12",
+    "area": "Carletonville",
+    "city": "Carletonville",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "32 Aster Drive, Carletonville Ext 4, Carletonville",
+    "lat": -26.37,
+    "lng": 27.407,
+    "website": "https://www.asteracademy.co.za/",
+    "phone": null,
+    "email": null,
+    "language": null,
+    "emis": "700401030",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-05",
+    "sources": [
+      "https://www.asteracademy.co.za/wp-content/uploads/2026/06/FEES-2026-NEW-LEARNERS.pdf"
+    ],
+    "fees": {
+      "year": 2026,
+      "yearly": 28490,
+      "monthly": 2590,
+      "registration": 2350,
+      "deposit": null,
+      "instalments": 11,
+      "notes": "Independent combined school, Gr RRR to Gr 12, 2026 fees for new learners. Fees are paid monthly over 11 months, January to November (for example Gr 1 R3,080 a month, R33,880 a year). Paying the whole year before 31 January 2026 earns an early-bird price, for example R32,186 for Gr 1 and R60,923.50 for Gr 12. Application fee R400; registration fee R2,350 is payable only after the learner passes the entrance exam. Extra yearly items are listed separately. Approximate extras: Apple iPad (Gr R-12, bought through the school) about R13,500; Snapplify textbooks (Gr 4-12) about R2,000; textbooks Gr 1-3 about R350. A vehicle access sticker is R20 per vehicle (how often is not stated). Sundry charges such as concerts may be billed monthly. Ask the school about a R150 per month charge listed for Gr RRR to 3.",
+      "sourceKind": "the school's 2026 fee structure for new learners",
+      "byGrade": [
+        {
+          "grade": "Gr RRR-RR",
+          "yearly": 28490,
+          "monthly": 2590,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr R",
+          "yearly": 32450,
+          "monthly": 2950,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": 33880,
+          "monthly": 3080,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 33880,
+          "monthly": 3080,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 35365,
+          "monthly": 3215,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 41030,
+          "monthly": 3730,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 41030,
+          "monthly": 3730,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 41030,
+          "monthly": 3730,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 48730,
+          "monthly": 4430,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": 48730,
+          "monthly": 4430,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 48730,
+          "monthly": 4430,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 56540,
+          "monthly": 5140,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 59730,
+          "monthly": 5430,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 64130,
+          "monthly": 5830,
+          "instalments": 11
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Application fee",
+        "amount": 400,
+        "frequency": "once",
+        "note": "New learners",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Paper",
+        "amount": 525,
+        "frequency": "yearly",
+        "note": "Per year",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Snapplify registration",
+        "amount": 320,
+        "frequency": "yearly",
+        "note": "Gr 1-12; listed under yearly fees",
+        "applies": "Gr 1-12",
+        "included": false
+      },
+      {
+        "item": "Jamf licence",
+        "amount": 325,
+        "frequency": "yearly",
+        "note": "Gr R-12; listed under yearly fees",
+        "applies": "Gr R-12",
+        "included": false
+      },
+      {
+        "item": "Oxford Reading Buddy",
+        "amount": 170,
+        "frequency": "yearly",
+        "note": "Gr 1-9; listed under yearly fees",
+        "applies": "Gr 1-9",
+        "included": false
+      },
+      {
+        "item": "Crate",
+        "amount": 275,
+        "frequency": "yearly",
+        "note": "Listed under yearly fees; grades not stated",
+        "applies": "some",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "arrow-academy",
+    "name": "Arrow Academy",
+    "type": "Private",
+    "phase": "Primary",
+    "grades": "Gr RRR-9",
+    "area": "Die Hoewes",
+    "city": "Centurion",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "85 South Street, Die Hoewes, Centurion",
+    "lat": -25.8574,
+    "lng": 28.1987,
+    "website": "https://www.arrowacademy.co.za/",
+    "phone": "012 663 3482",
+    "email": null,
+    "language": null,
+    "emis": "700401279",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 690
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-05",
+    "sources": [
+      "https://www.arrowacademy.co.za/wp-content/uploads/2026/11/Arrow-FEES-2027-Adjusted-Aftercare-Fee.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 27000,
+      "monthly": 2250,
+      "registration": 2350,
+      "deposit": null,
+      "instalments": 12,
+      "notes": "Independent primary school, Gr RRR to Gr 9, 2027 fees. Fees are paid monthly over 12 instalments, January to December: Gr RRR-RR R2,250, Gr R-3 R3,200, Gr 4-7 R3,450, Gr 8-9 R4,200 a month (R27,000, R38,400, R41,400 and R50,400 a year). A registration fee of R2,350 is payable once on approval of the application, plus a R925 application fee. The 'annual advance payment' column on the sheet includes the R2,350 registration fee and a 5% discount for paying in full by 31 January 2027, so it is not the plain yearly fee. A 5% sibling discount applies to each sibling after the first child. Excluded: therapists and excursion fees. Late collection from aftercare carries a penalty.",
+      "sourceKind": "the school's 2027 fee schedule",
+      "byGrade": [
+        {
+          "grade": "Gr RRR-RR",
+          "yearly": 27000,
+          "monthly": 2250,
+          "instalments": 12
+        },
+        {
+          "grade": "Gr R-3",
+          "yearly": 38400,
+          "monthly": 3200,
+          "instalments": 12
+        },
+        {
+          "grade": "Gr 4-7",
+          "yearly": 41400,
+          "monthly": 3450,
+          "instalments": 12
+        },
+        {
+          "grade": "Gr 8-9",
+          "yearly": 50400,
+          "monthly": 4200,
+          "instalments": 12
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Application fee",
+        "amount": 925,
+        "frequency": "once",
+        "note": "Non-refundable, new applications",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Aftercare and holiday programme",
+        "amount": 690,
+        "frequency": "monthly",
+        "note": "R2,070 per term",
+        "applies": "optional",
+        "included": false
+      }
+    ]
   }
 ]

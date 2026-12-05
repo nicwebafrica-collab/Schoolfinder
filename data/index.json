@@ -10,7 +10,7 @@
       "short": "Eastern Cape",
       "file": "schools/za-ec.json",
       "rules": null,
-      "schoolCount": 16,
+      "schoolCount": 17,
       "updated": "2026-12",
       "ids": [
         "clarendon-park-primary-school",
@@ -28,10 +28,11 @@
         "herbert-hurd-primary-school",
         "transkei-primary-school",
         "victoria-park-high-school",
-        "westering-primary-school"
+        "westering-primary-school",
+        "jeffreys-bay-primary-school"
       ],
       "bounds": [
-        -34.0248,
+        -34.0513,
         24.7699,
         -30.5282,
         28.7824
@@ -44,7 +45,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 143,
+      "schoolCount": 146,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -189,11 +190,14 @@
         "laer-volkskool-heidelberg",
         "craiglands-remedial-school",
         "norridge-park-primary-school",
-        "saxonwold-primary-school"
+        "saxonwold-primary-school",
+        "ashton-international-college",
+        "aster-academy",
+        "arrow-academy"
       ],
       "bounds": [
         -26.7360185101,
-        27.767388,
+        27.407,
         -25.573378,
         28.435031
       ]
@@ -205,7 +209,7 @@
       "short": "KZN",
       "file": "schools/za-kzn.json",
       "rules": "rules/za-kzn.json",
-      "schoolCount": 71,
+      "schoolCount": 75,
       "updated": "2026-12",
       "ids": [
         "waterfall-preparatory",
@@ -278,7 +282,11 @@
         "wembley-college",
         "isambulo-christian-school",
         "the-wykeham-collegiate",
-        "our-lady-of-fatima-dominican-convent-school"
+        "our-lady-of-fatima-dominican-convent-school",
+        "pietermaritzburg-girls-high-school",
+        "hilton-college",
+        "inanda-seminary-secondary-school",
+        "kainon-primary-school"
       ],
       "bounds": [
         -30.8726,
@@ -304,6 +312,25 @@
         28.4126,
         -24.7131,
         28.4126
+      ]
+    },
+    {
+      "id": "za-mp",
+      "country": "ZA",
+      "province": "Mpumalanga",
+      "short": "Mpumalanga",
+      "file": "schools/za-mp.json",
+      "rules": null,
+      "schoolCount": 1,
+      "updated": "2026-12",
+      "ids": [
+        "hazyview-primary-school"
+      ],
+      "bounds": [
+        -25.0381,
+        31.1399,
+        -25.0381,
+        31.1399
       ]
     },
     {
