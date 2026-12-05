@@ -8155,5 +8155,146 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "our-lady-of-fatima-dominican-convent-school",
+    "name": "Our Lady of Fatima Dominican Convent School",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr 1-12",
+    "area": "Durban North",
+    "city": "Durban",
+    "province": "KwaZulu-Natal",
+    "postcode": "4051",
+    "address": "155 North Way, Durban North, Durban, 4051",
+    "lat": -29.7839,
+    "lng": 31.0354,
+    "website": "https://www.fatima.co.za/",
+    "phone": "031 563 5390",
+    "email": null,
+    "language": null,
+    "emis": "500245199",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": null
+    },
+    "transport": {
+      "available": true,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-05",
+    "sources": [
+      "https://www.fatima.co.za/wp-content/uploads/2026/10/Fee-Information-Booklet-2027-Website.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 97240,
+      "monthly": 8840,
+      "registration": null,
+      "deposit": null,
+      "instalments": 11,
+      "notes": "Independent Catholic girls' school; the 2027 fee booklet covers Grades 1 to 12. Fees are billed monthly for 11 months, January to November (Gr 12 over 8 months, January to August); see each grade. Paying the whole year by 31 January 2027 costs less: Gr 1-3 R91,350, Gr 4-6 R102,250, Gr 7 R109,420, Gr 8-9 R116,430, Gr 10-12 R140,580 (no credit cards for this option). Sisters pay a lower sibling rate (e.g. Gr 1-3 R8,398 a month). A book and development levy is due each year by 30 November (see extra costs). Gr 12 IEB exam fee R10,394 for 7 subjects, extra subjects R1,800. Overnight grade excursions (Gr 4-11) and sports tours are priced closer to the time. A morning bus from the North Coast is an 11-month charge; the table's bus amounts don't say which grades they apply to, so ask the school. Aftercare is offered (amounts not in the text we could read).",
+      "sourceKind": "the school's 2027 fee information booklet",
+      "byGrade": [
+        {
+          "grade": "Gr 1-3",
+          "yearly": 97240,
+          "monthly": 8840,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 4-6",
+          "yearly": 108075,
+          "monthly": 9825,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 115775,
+          "monthly": 10525,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 8-9",
+          "yearly": 123365,
+          "monthly": 11215,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 10-11",
+          "yearly": 148555,
+          "monthly": 13505,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 148000,
+          "monthly": 18500,
+          "instalments": 8
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Book and development levy, Gr 1-3",
+        "amount": 5100,
+        "frequency": "yearly",
+        "note": "Due by 30 November of the year before",
+        "applies": "Gr 1-3",
+        "included": false
+      },
+      {
+        "item": "Book and development levy, Gr 4-6",
+        "amount": 5150,
+        "frequency": "yearly",
+        "note": "Due by 30 November of the year before",
+        "applies": "Gr 4-6",
+        "included": false
+      },
+      {
+        "item": "Book and development levy, Gr 7",
+        "amount": 5200,
+        "frequency": "yearly",
+        "note": "Due by 30 November of the year before",
+        "applies": "Gr 7",
+        "included": false
+      },
+      {
+        "item": "Book and development levy, Gr 8-9",
+        "amount": 5950,
+        "frequency": "yearly",
+        "note": "Due by 30 November of the year before",
+        "applies": "Gr 8-9",
+        "included": false
+      },
+      {
+        "item": "Book and development levy, Gr 10-11",
+        "amount": 6000,
+        "frequency": "yearly",
+        "note": "Due by 30 November of the year before",
+        "applies": "Gr 10-11",
+        "included": false
+      },
+      {
+        "item": "Book and development levy, Gr 12",
+        "amount": 6050,
+        "frequency": "yearly",
+        "note": "Due by 30 November of the year before",
+        "applies": "Gr 12",
+        "included": false
+      },
+      {
+        "item": "Gr 12 IEB exam fee (7 subjects)",
+        "amount": 10394,
+        "frequency": "once",
+        "note": "Extra subjects R1,800 each",
+        "applies": "Gr 12",
+        "included": false
+      }
+    ]
   }
 ]
