@@ -131,7 +131,6 @@
     { name: "Greytown", region: "KZN", lat: -29.0740, lng: 30.6020 },
     { name: "Modimolle", region: "Limpopo", lat: -24.6996, lng: 28.4062, aliases: ["nylstroom"] },
     { name: "Carletonville", region: "Gauteng", lat: -26.3600, lng: 27.3980 },
-    { name: "Hazyview", region: "Mpumalanga", lat: -25.0450, lng: 31.1300 },
     { name: "Jeffreys Bay", region: "Eastern Cape", lat: -34.0500, lng: 24.9150, aliases: ["j-bay", "jbay"] },
     { name: "Queenstown", region: "Eastern Cape", lat: -31.8976, lng: 26.8753, aliases: ["komani"] }
   ];

@@ -8306,8 +8306,8 @@
     "area": "Scottsville",
     "city": "Pietermaritzburg",
     "province": "KwaZulu-Natal",
-    "postcode": null,
-    "address": "Alexandra Road, Scottsville, Pietermaritzburg",
+    "postcode": "3201",
+    "address": "186 Alexandra Road, Scottsville, Pietermaritzburg, 3201",
     "lat": -29.6267,
     "lng": 30.3848,
     "website": "https://ghspmb.co.za/",
@@ -8335,23 +8335,23 @@
       "year": 2026,
       "yearly": 59500,
       "monthly": null,
-      "instalments": 10,
+      "instalments": null,
       "registration": null,
       "deposit": null,
-      "notes": "Public school, 2026 fees. School fees are R59,500 a year for Grade 8 and R55,600 a year for Grades 9 to 12, paid over 10 months; no monthly amount is printed. Boarding is R86,355 a year, paid termly in advance before the start of each term, and is optional. No annual discount and no once-off fees are listed. Uniform shop fittings are mentioned but no price is given; ask the school.",
+      "notes": "Public school, 2026 fees. School fees are R59,500 a year for Grade 8 and R55,600 a year for Grades 9 to 12, paid over 10 months; no monthly amount is printed. Boarding is R86,355 a year, paid termly in advance before the start of each term,. No annual discount and no once-off fees are listed. Uniform shop fittings are mentioned but no price is given; ask the school.",
       "sourceKind": "the school's 2026 fee page",
       "byGrade": [
         {
           "grade": "Gr 8",
           "yearly": 59500,
           "monthly": null,
-          "instalments": 10
+          "instalments": null
         },
         {
           "grade": "Gr 9-12",
           "yearly": 55600,
           "monthly": null,
-          "instalments": 10
+          "instalments": null
         }
       ]
     },
@@ -8361,7 +8361,7 @@
         "amount": 86355,
         "frequency": "yearly",
         "note": "Paid termly in advance before the start of every term",
-        "applies": "optional",
+        "applies": "boarders",
         "included": false
       }
     ]
@@ -8404,17 +8404,17 @@
       "year": 2027,
       "yearly": 466000,
       "monthly": null,
-      "instalments": 10,
+      "instalments": null,
       "registration": 116500,
       "deposit": null,
-      "notes": "Independent boarding school for boys, 2027 fees. The R466,000 a year covers tuition and boarding. Parents living locally can pay annually, termly, or monthly over 10 months by debit order in advance; no monthly amount is printed. Parents living abroad can pay annually or termly. A discount may apply for paying the annual fee before the end of January, but no amount is printed. Entry fee R116,500, non-refundable, payable on acceptance. Extras are R625 per term (dry cleaning, laundry bags, newspapers, sunscreen, certain plays and socials). Accident insurance is compulsory; the page gives cover limits but no price. Foreign pupils pay a refundable deposit of one and a half terms' fees. Golf, rowing and canoeing extras, books, stationery and medical costs have no amounts printed; ask the school.",
+      "notes": "Independent boarding school for boys, 2027 fees. The R466,000 a year covers tuition and boarding. Parents living locally can pay annually, termly, or monthly over 10 months by debit order in advance; no monthly amount is printed. Parents living abroad can pay annually or termly. A discount may apply for paying the annual fee before the end of January, but no amount is printed. Entry fee R116,500, non-refundable, payable on acceptance. Extras are R625 per term (dry cleaning, laundry bags, newspapers, sunscreen, certain plays and socials). Foreign pupils pay a refundable deposit of one and a half terms' fees. Golf, rowing and canoeing extras, books, stationery and medical costs have no amounts printed; ask the school.",
       "sourceKind": "the school's 2027 fee page",
       "byGrade": [
         {
           "grade": "Gr 8-12",
           "yearly": 466000,
           "monthly": null,
-          "instalments": 10
+          "instalments": null
         }
       ]
     },
@@ -8424,6 +8424,14 @@
         "amount": 625,
         "frequency": "per term",
         "note": "Dry cleaning, laundry bags, newspapers, sunscreen, certain plays and socials",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Accident insurance",
+        "amount": null,
+        "frequency": "yearly",
+        "note": "Compulsory; the page gives cover limits but no price",
         "applies": "everyone",
         "included": false
       }
@@ -8470,7 +8478,7 @@
       "instalments": 10,
       "registration": 1200,
       "deposit": null,
-      "notes": "Independent school, 2027 fees. The R98,400 a year covers tuition, boarding and the Maintenance Trust. It can be paid as R24,600 per term, or R9,840 a month in advance over ten months; fees are due quarterly in advance. A 2.5% discount applies for paying the year before 28 February, and a 2.5% sibling discount applies for a second or third child. Acceptance fee R1,200, non-refundable, payable within one month of the acceptance letter. Application fee R600, non-refundable. A textbook levy of R600 is compulsory; the page does not say how often, and full replacement cost is charged for lost or damaged books. Stationery, excursions, uniform and bedding have no amounts printed; ask the school.",
+      "notes": "Independent girls' full boarding school, 2027 fees. The R98,400 a year covers tuition, boarding and the Maintenance Trust. It can be paid as R24,600 per term, or R9,840 a month in advance over ten months; fees are due quarterly in advance. A 2.5% discount applies for paying the year before 28 February, and a 2.5% sibling discount applies for a second or third child. Acceptance fee R1,200, non-refundable, payable within one month of the acceptance letter. Application fee R600, non-refundable. Full replacement cost is charged for lost or damaged textbooks. Stationery, excursions, uniform and bedding have no amounts printed; ask the school.",
       "sourceKind": "the school's 2027 fee page",
       "byGrade": [
         {
@@ -8487,6 +8495,14 @@
         "amount": 600,
         "frequency": "once",
         "note": "Non-refundable",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Textbook levy",
+        "amount": null,
+        "frequency": "yearly",
+        "note": "Compulsory, R600; new students pay it before admission; the page doesn't say how often",
         "applies": "everyone",
         "included": false
       }
@@ -8531,9 +8547,9 @@
       "yearly": 41950,
       "monthly": 4195,
       "instalments": 10,
-      "registration": 3000,
+      "registration": 1500,
       "deposit": null,
-      "notes": "Independent primary school, 2027 fees. Pre-primary groups are by colour (Yellow, Blue/Red, Green); no ages are printed. Fees can be paid annually, termly, monthly over 10 months (January to October), or monthly over 11 months. Monthly x 11 amounts: Yellow R3,815, Blue/Red R5,045, Green R5,145, Gr R R5,590, Gr 1 R6,995, Gr 2-3 R7,165, Gr 4-7 R7,365. Termly: R10,488 (Yellow), R13,875 (Blue/Red), R14,150 (Green), R15,375 (Gr R), R19,238 (Gr 1), R19,700 (Gr 2-3), R20,250 (Gr 4-7). A 5% discount applies to the annual fee if paid in full before 29 January 2027. Acceptance fee, one-time and non-refundable per child: R1,500 (Gr 00000 to 00) or R3,000 (Gr 0 to 7). Locker R100 for Gr 4-7 only; the sheet does not say how often. Textbooks and stationery are charged separately; ask the school. Aftercare is included in pre-primary fees.",
+      "notes": "Independent primary school, 2027 fees. Pre-primary groups are by colour (Yellow, Blue/Red, Green); no ages are printed. Fees can be paid annually, termly, monthly over 10 months (January to October), or monthly over 11 months. Monthly x 11 amounts: Yellow R3,815, Blue/Red R5,045, Green R5,145, Gr R R5,590, Gr 1 R6,995, Gr 2-3 R7,165, Gr 4-7 R7,365. Termly amounts are also printed (e.g. Gr 4-7 R20,250). A 5% discount applies to the annual fee if paid in full before 29 January 2027. Acceptance fee, one-time and non-refundable per child: R1,500 (Gr 00000 to 00) or R3,000 (Gr 0 to 7). Locker R100 for Gr 4-7 only; the sheet does not say how often. Textbooks and stationery are charged separately; ask the school. Aftercare is included in pre-primary fees; primary aftercare is billed separately, February to November (no amounts printed).",
       "sourceKind": "the school's 2027 fee schedule",
       "byGrade": [
         {
@@ -8587,6 +8603,15 @@
         }
       ]
     },
-    "hiddenCosts": []
+    "hiddenCosts": [
+      {
+        "item": "Development contribution",
+        "amount": null,
+        "frequency": "yearly",
+        "note": "As per the parent contract: pre-primary R170, primary school R670; the sheet doesn't say how often",
+        "applies": "everyone",
+        "included": false
+      }
+    ]
   }
 ]

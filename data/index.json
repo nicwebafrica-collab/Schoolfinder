@@ -315,25 +315,6 @@
       ]
     },
     {
-      "id": "za-mp",
-      "country": "ZA",
-      "province": "Mpumalanga",
-      "short": "Mpumalanga",
-      "file": "schools/za-mp.json",
-      "rules": null,
-      "schoolCount": 1,
-      "updated": "2026-12",
-      "ids": [
-        "hazyview-primary-school"
-      ],
-      "bounds": [
-        -25.0381,
-        31.1399,
-        -25.0381,
-        31.1399
-      ]
-    },
-    {
       "id": "za-nc",
       "country": "ZA",
       "province": "Northern Cape",

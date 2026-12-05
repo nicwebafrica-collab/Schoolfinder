@@ -13427,7 +13427,7 @@
       "registration": 4000,
       "deposit": null,
       "instalments": null,
-      "notes": "Independent combined school in Benoni, Gr 0000 to Gr 12 (Form 1-5 are Gr 8-12), 2027 fees. The sheet prints an annual discounted price, a termly discounted price and a monthly fee. Monthly fees run over 12 instalments (Form 5: 11, January to November); because the printed annual is a discounted price and not the monthly fee times 12, no plain yearly fee is given. Example: Gr 1 is R6,900 a month or R78,660 discounted annually. A non-refundable enrolment fee of R4,000 is payable on acceptance. Fees include consumables and, for the younger grades, stationery; stationery for Gr 1 to Form 5 is excluded. Settling the annual fee before 7 January earns a 5% discount; a 10% sibling discount applies from the second child. Cambridge exam fees are extra (roughly R2,100 per entry plus R2,400 or more per subject; approximate).",
+      "notes": "Independent combined school in Benoni, Gr 0000 to Gr 12 (Form 1-5 are Gr 8-12), 2027 fees. The sheet prints an annual discounted price, a termly discounted price and a monthly fee. Monthly fees run over 12 instalments (Form 5: 11, January to November); the printed annual is a discounted price, so no plain yearly fee is given. A non-refundable enrolment fee of R4,000 is payable on acceptance. Fees include consumables and, for the younger grades, stationery; stationery for Gr 1 to Form 5 is excluded. Settling the annual fee before 7 January earns a 5% discount; a 10% sibling discount applies from the second child. Cambridge and IEB exam fees are printed as approximate amounts that can change with the exchange rate; ask the school. Aftercare Gr 0000-7, February to November: full time R1,600 a month, half day R810, three days a week R950, or R80 a day.",
       "sourceKind": "the school's 2027 standard fee structure",
       "byGrade": [
         {
@@ -13530,11 +13530,11 @@
     },
     "hiddenCosts": [
       {
-        "item": "Academic help sessions (full time, 12h30-17h30)",
-        "amount": 1600,
-        "frequency": "monthly",
-        "note": "Grades 0000-7, paid over ten months February to November; other options R810 (half day), R950 (three days a week), R80 a day",
-        "applies": "optional",
+        "item": "Stationery",
+        "amount": null,
+        "frequency": "yearly",
+        "note": "Gr 1 to Form 5: excluded from fees, no amount printed",
+        "applies": "some",
         "included": false
       }
     ]
@@ -13580,7 +13580,7 @@
       "registration": 2350,
       "deposit": null,
       "instalments": 11,
-      "notes": "Independent combined school, Gr RRR to Gr 12, 2026 fees for new learners. Fees are paid monthly over 11 months, January to November (for example Gr 1 R3,080 a month, R33,880 a year). Paying the whole year before 31 January 2026 earns an early-bird price, for example R32,186 for Gr 1 and R60,923.50 for Gr 12. Application fee R400; registration fee R2,350 is payable only after the learner passes the entrance exam. Extra yearly items are listed separately. Approximate extras: Apple iPad (Gr R-12, bought through the school) about R13,500; Snapplify textbooks (Gr 4-12) about R2,000; textbooks Gr 1-3 about R350. A vehicle access sticker is R20 per vehicle (how often is not stated). Sundry charges such as concerts may be billed monthly. Ask the school about a R150 per month charge listed for Gr RRR to 3.",
+      "notes": "Independent combined school, Gr RRR to Gr 12, 2026 fees for new learners. Fees are paid monthly over 11 months, January to November (for example Gr 1 R3,080 a month, R33,880 a year). Early-bird prices for paying before 31 January 2026 have passed. Application fee R400; registration fee R2,350 is payable only after the learner passes the entrance exam. Extra yearly items are listed separately. Approximate extras: Apple iPad (Gr R-12, bought through the school) about R13,500; Snapplify textbooks (Gr 4-12) about R2,000; textbooks Gr 1-3 about R350. A vehicle access sticker is R20 per vehicle a year. Sundry charges such as concerts may be billed monthly. Stationery for Gr RRR-3 is bought through the school (amount to be confirmed).",
       "sourceKind": "the school's 2026 fee structure for new learners",
       "byGrade": [
         {
@@ -13717,6 +13717,14 @@
         "note": "Listed under yearly fees; grades not stated",
         "applies": "some",
         "included": false
+      },
+      {
+        "item": "Consumables",
+        "amount": 150,
+        "frequency": "monthly",
+        "note": "Toilet paper, hand soap, cleaning material",
+        "applies": "everyone",
+        "included": false
       }
     ]
   },
@@ -13724,7 +13732,7 @@
     "id": "arrow-academy",
     "name": "Arrow Academy",
     "type": "Private",
-    "phase": "Primary",
+    "phase": "Combined",
     "grades": "Gr RRR-9",
     "area": "Die Hoewes",
     "city": "Centurion",
@@ -13761,7 +13769,7 @@
       "registration": 2350,
       "deposit": null,
       "instalments": 12,
-      "notes": "Independent primary school, Gr RRR to Gr 9, 2027 fees. Fees are paid monthly over 12 instalments, January to December: Gr RRR-RR R2,250, Gr R-3 R3,200, Gr 4-7 R3,450, Gr 8-9 R4,200 a month (R27,000, R38,400, R41,400 and R50,400 a year). A registration fee of R2,350 is payable once on approval of the application, plus a R925 application fee. The 'annual advance payment' column on the sheet includes the R2,350 registration fee and a 5% discount for paying in full by 31 January 2027, so it is not the plain yearly fee. A 5% sibling discount applies to each sibling after the first child. Excluded: therapists and excursion fees. Late collection from aftercare carries a penalty.",
+      "notes": "Independent school, Gr RRR to Gr 9, 2027 fees. Fees are paid monthly over 12 instalments, January to December: Gr RRR-RR R2,250, Gr R-3 R3,200, Gr 4-7 R3,450, Gr 8-9 R4,200 a month (R27,000, R38,400, R41,400 and R50,400 a year). A registration fee of R2,350 is payable once on approval of the application, plus a R925 application fee. The 'annual advance payment' column on the sheet includes the R2,350 registration fee and a 5% discount for paying in full by 31 January 2027, so it is not the plain yearly fee. A 5% sibling discount applies to each sibling after the first child. Aftercare and holiday programme R690 a month (R2,070 a term); late collection carries a penalty. Not included: uniform, therapists, aftercare, extramurals and sport, transport, excursions, catering, school photos.",
       "sourceKind": "the school's 2027 fee schedule",
       "byGrade": [
         {
@@ -13797,14 +13805,6 @@
         "frequency": "once",
         "note": "Non-refundable, new applications",
         "applies": "everyone",
-        "included": false
-      },
-      {
-        "item": "Aftercare and holiday programme",
-        "amount": 690,
-        "frequency": "monthly",
-        "note": "R2,070 per term",
-        "applies": "optional",
         "included": false
       }
     ]
