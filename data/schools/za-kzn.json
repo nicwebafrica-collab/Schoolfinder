@@ -8651,12 +8651,12 @@
     ],
     "fees": {
       "year": 2027,
-      "yearly": 41420,
-      "monthly": 4142,
+      "yearly": 43880,
+      "monthly": 4388,
       "instalments": 10,
       "registration": null,
       "deposit": null,
-      "notes": "Fee-paying public school, 2027 fees approved at the annual budget meeting on 29 October 2026. Grade R R43,880 a year; Grade 1-7 R41,420 a year. Pay monthly over 10 months (31 January to 31 October 2027), or in full: 5% off before 31 January 2027 (Gr R R41,800; Gr 1-7 R39,340) or 4% off before 28 February 2027 (Gr R R42,220; Gr 1-7 R39,760). The discounts drop by R500 for card and R1,000 for cash payments. Parents can apply to the school for fee exemption. Pupil insurance is not included. Aftercare is offered from January to November 2027; the school's aftercare prospectus did not give amounts we could read, so ask the school.",
+      "notes": "Fee-paying public school, 2027 fees approved at the annual budget meeting on 29 October 2026. Grade R R43,880 a year; Grade 1-7 R41,420 a year. Pay monthly over 10 months (31 January to 31 October 2027), or in full: 5% off before 31 January 2027 (Gr R R41,800; Gr 1-7 R39,340) or 4% off before 28 February 2027 (Gr R R42,220; Gr 1-7 R39,760). The discounts drop by R500 for card and R1,000 for cash payments. Parents can apply to the school for fee exemption. Pupil insurance is not included. Aftercare is offered: ask the school for aftercare fees (the prospectus says they are paid monthly, January to November).",
       "sourceKind": "the school's 2027 school fee letter",
       "byGrade": [
         {

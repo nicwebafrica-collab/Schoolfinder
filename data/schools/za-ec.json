@@ -1336,7 +1336,7 @@
       "instalments": null,
       "registration": 800,
       "deposit": 5000,
-      "notes": "Independent school, Grade 000 to 12, 2027 fees set by the Board of Governors. Monthly amounts are payable in advance; termly amounts are also printed (e.g. Gr 1 R25,380 a term). Paying the year in full before 31 December 2026 gives 5% off (e.g. Gr 1 R96,444; Gr 12 R154,128). From the third child, 10% off the monthly fee. On acceptance: a fully refundable debenture of R16,000 for Gr 1-12 (at most R24,000 per family); pre-primary pays a R5,000 deposit that later counts towards the debenture. Application fee R200 (pre-primary) or R500 (prep and college); enrolment fee R800 (pre-primary) or R500 (prep and college). Returned debit orders R200; cash deposits 3.5%.",
+      "notes": "Independent school, Grade 000 to 12, 2027 fees set by the Board of Governors. Monthly amounts are payable in advance; termly amounts are also printed (e.g. Gr 1 R25,380 a term). Paying the year in full before 31 December 2026 gives 5% off (e.g. Gr 1 R96,444; Gr 12 R154,128). From the third child, 10% off the monthly fee. Gr 1-12 pay a fully refundable R16,000 debenture on acceptance (family maximum R24,000); pre-primary pays a R5,000 deposit, later counted towards the debenture (top-up R11,000 before Gr 1). Application fee R200 (pre-primary) or R500 (prep and college); enrolment fee R800 (pre-primary) or R500 (prep and college). Returned debit orders R200; cash deposits 3.5%.",
       "sourceKind": "the school's 2027 fee structure letter",
       "byGrade": [
         {
@@ -1344,105 +1344,120 @@
           "yearly": null,
           "monthly": 3200,
           "instalments": null,
-          "registration": 800
+          "registration": 800,
+          "deposit": 5000
         },
         {
           "grade": "Gr 00",
           "yearly": null,
           "monthly": 4200,
           "instalments": null,
-          "registration": 800
+          "registration": 800,
+          "deposit": 5000
         },
         {
           "grade": "Gr R",
           "yearly": null,
           "monthly": 5050,
           "instalments": null,
-          "registration": 800
+          "registration": 800,
+          "deposit": 5000
         },
         {
           "grade": "Gr 1",
           "yearly": null,
           "monthly": 8460,
           "instalments": null,
-          "registration": 500
+          "registration": 500,
+          "deposit": 16000
         },
         {
           "grade": "Gr 2",
           "yearly": null,
           "monthly": 8600,
           "instalments": null,
-          "registration": 500
+          "registration": 500,
+          "deposit": 16000
         },
         {
           "grade": "Gr 3",
           "yearly": null,
           "monthly": 8770,
           "instalments": null,
-          "registration": 500
+          "registration": 500,
+          "deposit": 16000
         },
         {
           "grade": "Gr 4",
           "yearly": null,
           "monthly": 8980,
           "instalments": null,
-          "registration": 500
+          "registration": 500,
+          "deposit": 16000
         },
         {
           "grade": "Gr 5",
           "yearly": null,
           "monthly": 9310,
           "instalments": null,
-          "registration": 500
+          "registration": 500,
+          "deposit": 16000
         },
         {
           "grade": "Gr 6",
           "yearly": null,
           "monthly": 9830,
           "instalments": null,
-          "registration": 500
+          "registration": 500,
+          "deposit": 16000
         },
         {
           "grade": "Gr 7",
           "yearly": null,
           "monthly": 10130,
           "instalments": null,
-          "registration": 500
+          "registration": 500,
+          "deposit": 16000
         },
         {
           "grade": "Gr 8",
           "yearly": null,
           "monthly": 11710,
           "instalments": null,
-          "registration": 500
+          "registration": 500,
+          "deposit": 16000
         },
         {
           "grade": "Gr 9",
           "yearly": null,
           "monthly": 11950,
           "instalments": null,
-          "registration": 500
+          "registration": 500,
+          "deposit": 16000
         },
         {
           "grade": "Gr 10",
           "yearly": null,
           "monthly": 12280,
           "instalments": null,
-          "registration": 500
+          "registration": 500,
+          "deposit": 16000
         },
         {
           "grade": "Gr 11",
           "yearly": null,
           "monthly": 12580,
           "instalments": null,
-          "registration": 500
+          "registration": 500,
+          "deposit": 16000
         },
         {
           "grade": "Gr 12",
           "yearly": null,
           "monthly": 13520,
           "instalments": null,
-          "registration": 500
+          "registration": 500,
+          "deposit": 16000
         }
       ]
     },

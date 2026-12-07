@@ -13850,7 +13850,7 @@
       "instalments": null,
       "registration": null,
       "deposit": 10000,
-      "notes": "Independent primary school, 2027 fees (one fee structure shared with Midstream College Primary). Monthly school fees are payable over 11 months, January to November: Gr 1 R6,350, Gr 2 R6,770, Gr 3 R7,200, Gr 4 R7,720, Gr 5-6 R8,070, Gr 7 R8,150. 5% off if the full year is paid before 31 January. After acceptance a non-interest-bearing deposit of R10,000 per learner is payable. An administration fee of R400 per learner is listed; the sheet doesn't say when or how often. Overdue accounts carry 2% interest a month. No cash payments.",
+      "notes": "Independent primary school, 2027 fees (one fee structure shared with Midstream College Primary). Monthly school fees are payable over 11 months, January to November: Gr 1 R6,350, Gr 2 R6,770, Gr 3 R7,200, Gr 4 R7,720, Gr 5-6 R8,070, Gr 7 R8,150. 5% off if the full year is paid before 31 January. After acceptance a non-interest-bearing deposit of R10,000 per learner is payable, refundable only with a full term's written notice. Administration fee R400 per learner (when or how often not stated). Overdue accounts carry 2% interest a month. No cash payments.",
       "sourceKind": "the school's 2027 fee structure",
       "byGrade": [
         {
@@ -13891,19 +13891,28 @@
         }
       ]
     },
-    "hiddenCosts": []
+    "hiddenCosts": [
+      {
+        "item": "Administration fee",
+        "amount": null,
+        "frequency": "once",
+        "note": "R400 per learner; the sheet doesn't say when or how often",
+        "applies": "everyone",
+        "included": false
+      }
+    ]
   },
   {
     "id": "charter-independent-college",
-    "name": "Charter Independent College",
+    "name": "Charter College International High School",
     "type": "Private",
     "phase": "High",
     "grades": "Gr 8-12",
     "area": "Honeydew",
     "city": "Roodepoort",
     "province": "Gauteng",
-    "postcode": null,
-    "address": "2 Johan Road, Honeydew",
+    "postcode": "2040",
+    "address": "2 Ambot AH, Johan Rd, Honeydew, 2040",
     "lat": -26.084,
     "lng": 27.9033,
     "website": "https://www.chartercollege.co.za/",
@@ -13935,7 +13944,7 @@
       "instalments": 10,
       "registration": 2500,
       "deposit": null,
-      "notes": "Independent high school (Gr 8-12, Cambridge), 2027 academic fees, the same for every grade. Options: R13,900 a month over 10 months (R139,000), R12,700 over 11 months (R139,700) or R11,700 over 12 months (R140,400), from January 2027; or R134,000 if paid in full by 31 December 2026. Fees include a locker and all extramural activities. Sibling discount R540 a month (1st sibling) and R270 a month (2nd sibling). Science students pay a practical laboratory fee of R800 (how often is not stated). Cambridge exam fees are extra: about GBP 55 per IGCSE subject (Gr 10) and GBP 62 per AS subject (Gr 11-12). Stationery, textbooks, photos and outings are extra.",
+      "notes": "Independent high school (Gr 8-12, Cambridge), 2027 academic fees, the same for every grade. Options: R13,900 a month over 10 months (R139,000), R12,700 over 11 months (R139,700) or R11,700 over 12 months (R140,400), from January 2027; or R134,000 if paid in full by 31 December 2026. Fees include a locker and all extramural activities. Sibling discount R540 a month (1st sibling) and R270 a month (2nd sibling). Cambridge exam fees are extra: about GBP 55 per IGCSE subject (Gr 10) and GBP 62 per AS subject (Gr 11-12). Stationery, textbooks, photos and outings are extra.",
       "sourceKind": "the school's 2027 fee structure",
       "byGrade": [
         {
@@ -13962,6 +13971,14 @@
         "frequency": "yearly",
         "note": "Charged annually, payable at the beginning of 2027, Gr 8-12",
         "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Practical laboratory fee",
+        "amount": null,
+        "frequency": "yearly",
+        "note": "R800 for students taking a science subject; the sheet doesn't say how often",
+        "applies": "some",
         "included": false
       }
     ]
