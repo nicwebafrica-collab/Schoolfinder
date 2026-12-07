@@ -64,5 +64,68 @@
       ]
     },
     "hiddenCosts": []
+  },
+  {
+    "id": "lord-milner-school",
+    "name": "Lord Milner School",
+    "type": "Public",
+    "phase": "Primary",
+    "grades": null,
+    "area": "Settlers",
+    "city": "Bela-Bela",
+    "province": "Limpopo",
+    "postcode": null,
+    "address": "Settlers",
+    "lat": -24.9552,
+    "lng": 28.537,
+    "website": "https://lordmilner.co.za/",
+    "phone": "014 730 0111",
+    "email": null,
+    "language": null,
+    "emis": "910130673",
+    "country": "ZA",
+    "quintile": 5,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-07",
+    "sources": [
+      "https://lordmilner.co.za/wp-content/uploads/2026/11/Fees-Structure-2027.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 20000,
+      "monthly": 2000,
+      "instalments": 10,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-paying public school with a hostel, 2027 fees (budget approved by parents on 29 October 2026). Day scholars: tuition R20,000 a year, paid monthly (R2,000 over 10 months, December 2026 to September 2027) or per term (R2,000 in December 2026, then R6,000 on the first day of each of terms 1-3). R500 off if the year's tuition is paid in full before 28 February 2027 (R19,500). Boarders pay boarding of R48,000 a year on top (total R68,000; R6,800 a month over 10 months).",
+      "sourceKind": "the school's 2027 fee structure",
+      "byGrade": [
+        {
+          "grade": "All grades (day scholars)",
+          "yearly": 20000,
+          "monthly": 2000,
+          "instalments": 10
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Boarding",
+        "amount": 48000,
+        "frequency": "yearly",
+        "note": "Boarders only (hostel), on top of tuition; R6,800 a month over 10 months covers both",
+        "applies": "boarders",
+        "included": false
+      }
+    ]
   }
 ]

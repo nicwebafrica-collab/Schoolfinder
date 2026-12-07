@@ -8613,5 +8613,66 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "manor-gardens-primary-school",
+    "name": "Manor Gardens Primary School",
+    "type": "Public",
+    "phase": "Primary",
+    "grades": "Gr R-7",
+    "area": "Howardene",
+    "city": "Durban",
+    "province": "KwaZulu-Natal",
+    "postcode": null,
+    "address": "95 Dale Road, Howardene, Durban",
+    "lat": -29.8644,
+    "lng": 30.9761,
+    "website": "https://mgps.co.za/",
+    "phone": "031 261 1401",
+    "email": null,
+    "language": null,
+    "emis": "500197210",
+    "country": "ZA",
+    "quintile": 5,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-07",
+    "sources": [
+      "https://mgps.co.za/wp-content/uploads/2026/11/School-Fee-Commitment-2027.pdf",
+      "https://mgps.co.za/wp-content/uploads/2026/11/Aftercare-Prospectus-2027.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 41420,
+      "monthly": 4142,
+      "instalments": 10,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-paying public school, 2027 fees approved at the annual budget meeting on 29 October 2026. Grade R R43,880 a year; Grade 1-7 R41,420 a year. Pay monthly over 10 months (31 January to 31 October 2027), or in full: 5% off before 31 January 2027 (Gr R R41,800; Gr 1-7 R39,340) or 4% off before 28 February 2027 (Gr R R42,220; Gr 1-7 R39,760). The discounts drop by R500 for card and R1,000 for cash payments. Parents can apply to the school for fee exemption. Pupil insurance is not included. Aftercare is offered from January to November 2027; the school's aftercare prospectus did not give amounts we could read, so ask the school.",
+      "sourceKind": "the school's 2027 school fee letter",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": 43880,
+          "monthly": 4388,
+          "instalments": 10
+        },
+        {
+          "grade": "Gr 1-7",
+          "yearly": 41420,
+          "monthly": 4142,
+          "instalments": 10
+        }
+      ]
+    },
+    "hiddenCosts": []
   }
 ]

@@ -10,7 +10,7 @@
       "short": "Eastern Cape",
       "file": "schools/za-ec.json",
       "rules": null,
-      "schoolCount": 17,
+      "schoolCount": 18,
       "updated": "2026-12",
       "ids": [
         "clarendon-park-primary-school",
@@ -29,7 +29,8 @@
         "transkei-primary-school",
         "victoria-park-high-school",
         "westering-primary-school",
-        "jeffreys-bay-primary-school"
+        "jeffreys-bay-primary-school",
+        "merrifield-preparatory-school-and-college"
       ],
       "bounds": [
         -34.0513,
@@ -45,7 +46,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 146,
+      "schoolCount": 148,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -193,7 +194,9 @@
         "saxonwold-primary-school",
         "ashton-international-college",
         "aster-academy",
-        "arrow-academy"
+        "arrow-academy",
+        "midstream-ridge-college-primary-school",
+        "charter-independent-college"
       ],
       "bounds": [
         -26.7360185101,
@@ -209,7 +212,7 @@
       "short": "KZN",
       "file": "schools/za-kzn.json",
       "rules": "rules/za-kzn.json",
-      "schoolCount": 75,
+      "schoolCount": 76,
       "updated": "2026-12",
       "ids": [
         "waterfall-preparatory",
@@ -286,7 +289,8 @@
         "pietermaritzburg-girls-high-school",
         "hilton-college",
         "inanda-seminary-secondary-school",
-        "kainon-primary-school"
+        "kainon-primary-school",
+        "manor-gardens-primary-school"
       ],
       "bounds": [
         -30.8726,
@@ -302,16 +306,17 @@
       "short": "Limpopo",
       "file": "schools/za-lp.json",
       "rules": null,
-      "schoolCount": 1,
+      "schoolCount": 2,
       "updated": "2026-12",
       "ids": [
-        "cradle-academy"
+        "cradle-academy",
+        "lord-milner-school"
       ],
       "bounds": [
-        -24.7131,
+        -24.9552,
         28.4126,
         -24.7131,
-        28.4126
+        28.537
       ]
     },
     {

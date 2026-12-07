@@ -1294,5 +1294,175 @@
       ]
     },
     "hiddenCosts": []
+  },
+  {
+    "id": "merrifield-preparatory-school-and-college",
+    "name": "Merrifield Preparatory School and College",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr 000-12",
+    "area": "Beacon Bay",
+    "city": "East London",
+    "province": "Eastern Cape",
+    "postcode": "5212",
+    "address": "Cnr of N6 and Bonza Bay Road, Homeleigh, 5212",
+    "lat": -32.9489,
+    "lng": 27.9199,
+    "website": "https://mpsc.co.za/",
+    "phone": "043 748 6094",
+    "email": null,
+    "language": null,
+    "emis": "200201040",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-07",
+    "sources": [
+      "https://mpsc.co.za/wp-content/uploads/2026/09/School_Fee_structure_letter_2027_v2.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": null,
+      "monthly": 3200,
+      "instalments": null,
+      "registration": 800,
+      "deposit": 5000,
+      "notes": "Independent school, Grade 000 to 12, 2027 fees set by the Board of Governors. Monthly amounts are payable in advance; termly amounts are also printed (e.g. Gr 1 R25,380 a term). Paying the year in full before 31 December 2026 gives 5% off (e.g. Gr 1 R96,444; Gr 12 R154,128). From the third child, 10% off the monthly fee. On acceptance: a fully refundable debenture of R16,000 for Gr 1-12 (at most R24,000 per family); pre-primary pays a R5,000 deposit that later counts towards the debenture. Application fee R200 (pre-primary) or R500 (prep and college); enrolment fee R800 (pre-primary) or R500 (prep and college). Returned debit orders R200; cash deposits 3.5%.",
+      "sourceKind": "the school's 2027 fee structure letter",
+      "byGrade": [
+        {
+          "grade": "Gr 000",
+          "yearly": null,
+          "monthly": 3200,
+          "instalments": null,
+          "registration": 800
+        },
+        {
+          "grade": "Gr 00",
+          "yearly": null,
+          "monthly": 4200,
+          "instalments": null,
+          "registration": 800
+        },
+        {
+          "grade": "Gr R",
+          "yearly": null,
+          "monthly": 5050,
+          "instalments": null,
+          "registration": 800
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": null,
+          "monthly": 8460,
+          "instalments": null,
+          "registration": 500
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": null,
+          "monthly": 8600,
+          "instalments": null,
+          "registration": 500
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": null,
+          "monthly": 8770,
+          "instalments": null,
+          "registration": 500
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": null,
+          "monthly": 8980,
+          "instalments": null,
+          "registration": 500
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": null,
+          "monthly": 9310,
+          "instalments": null,
+          "registration": 500
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": null,
+          "monthly": 9830,
+          "instalments": null,
+          "registration": 500
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": null,
+          "monthly": 10130,
+          "instalments": null,
+          "registration": 500
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": null,
+          "monthly": 11710,
+          "instalments": null,
+          "registration": 500
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": null,
+          "monthly": 11950,
+          "instalments": null,
+          "registration": 500
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": null,
+          "monthly": 12280,
+          "instalments": null,
+          "registration": 500
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": null,
+          "monthly": 12580,
+          "instalments": null,
+          "registration": 500
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": null,
+          "monthly": 13520,
+          "instalments": null,
+          "registration": 500
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Application fee (pre-primary)",
+        "amount": 200,
+        "frequency": "once",
+        "note": "Non-refundable, paid with the application form",
+        "applies": "Gr 000-R",
+        "included": false
+      },
+      {
+        "item": "Application fee (prep and college)",
+        "amount": 500,
+        "frequency": "once",
+        "note": "Non-refundable, paid with the application form",
+        "applies": "Gr 1-12",
+        "included": false
+      }
+    ]
   }
 ]
