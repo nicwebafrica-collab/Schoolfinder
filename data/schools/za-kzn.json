@@ -8751,27 +8751,32 @@
         {
           "grade": "Gr 8",
           "yearly": 123600,
-          "monthly": 10300
+          "monthly": 10300,
+          "registration": 4200
         },
         {
           "grade": "Gr 9",
           "yearly": 125640,
-          "monthly": 10470
+          "monthly": 10470,
+          "registration": 4200
         },
         {
           "grade": "Gr 10",
           "yearly": 130320,
-          "monthly": 10860
+          "monthly": 10860,
+          "registration": 4200
         },
         {
           "grade": "Gr 11",
           "yearly": 135000,
-          "monthly": 11250
+          "monthly": 11250,
+          "registration": 4200
         },
         {
           "grade": "Gr 12",
           "yearly": 138480,
-          "monthly": 11540
+          "monthly": 11540,
+          "registration": 4200
         }
       ]
     },
