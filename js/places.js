@@ -46,6 +46,8 @@
     { name: "Hillary", region: "KZN", lat: -29.8880, lng: 30.9300, note: "Durban" },
     { name: "Chatsworth", region: "KZN", lat: -29.9120, lng: 30.8850, note: "Durban" },
     { name: "Ballito", region: "KZN", lat: -29.5390, lng: 31.2140 },
+    { name: "Richards Bay", region: "KZN", lat: -28.7807, lng: 32.0383 },
+    { name: "Empangeni", region: "KZN", lat: -28.7480, lng: 31.8930 },
     // South and North Coast towns (town centres, by hand: the long list put these 5-9 km inland, V74).
     { name: "Port Shepstone", region: "KZN", lat: -30.7410, lng: 30.4550 },
     { name: "Shelly Beach", region: "KZN", lat: -30.7960, lng: 30.4090 },
@@ -90,6 +92,7 @@
     { name: "Benoni", region: "Gauteng", lat: -26.1885, lng: 28.3208 },
     { name: "Kempton Park", region: "Gauteng", lat: -26.1000, lng: 28.2300, aliases: ["kemptonpark"] },
     { name: "Meyerton", region: "Gauteng", lat: -26.5582, lng: 28.0150 },
+    { name: "Savanna City", region: "Gauteng", lat: -26.4760, lng: 27.9090, note: "Vereeniging" },
     { name: "Ormonde", region: "Gauteng", lat: -26.2430, lng: 28.0000, note: "Johannesburg" },
     { name: "Ivory Park", region: "Gauteng", lat: -25.9850, lng: 28.2000, note: "Midrand" },
     { name: "Sharpeville", region: "Gauteng", lat: -26.6840, lng: 27.8720, note: "Vereeniging" },

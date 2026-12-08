@@ -13982,5 +13982,129 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "curro-savanna-city",
+    "name": "Curro Savanna City",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr R-12",
+    "area": "Savanna City",
+    "city": "Vereeniging",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "2 Central Boulevard, Savanna City, De Deur, Vereeniging",
+    "lat": -26.4754,
+    "lng": 27.9083,
+    "website": "https://www.curro.co.za/",
+    "phone": "087 087 7512",
+    "email": "info.savannacity@curro.co.za",
+    "language": null,
+    "emis": "700401081",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": true,
+      "monthly": 1550,
+      "note": "Return bus Savanna City to Vanderbijlpark"
+    },
+    "sports": [],
+    "lastChecked": "2026-12-08",
+    "sources": [
+      "https://www.curro.co.za/media/3etbuenl/curro-savanna-city-2027-primary-school-fee-letter-final-for-web.pdf",
+      "https://www.curro.co.za/media/ggsbse0x/curro-savanna-city-2027-high-school-fee-letter-final-for-web.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 39120,
+      "monthly": 3260,
+      "instalments": 12,
+      "registration": 3530,
+      "deposit": null,
+      "notes": "Independent Curro school, Grade R to Grade 12. 2027 school fees are paid over 12 months, January to December. Grade R is R3,260 a month (R39,120 for the year); Gr 1-2 R3,400; Gr 3 R3,500; Gr 4-7 R3,800; Gr 8 R4,120; Gr 9 R4,410; Gr 10-12 R4,580 a month. 'Registration' is the non-refundable enrolment fee, R3,530 for Grade R to 12, payable on approval of the application. 5% off school fees if paid for any 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Stationery, textbooks, uniforms and excursions are extra.",
+      "sourceKind": "the school's 2027 fee letters",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": 39120,
+          "monthly": 3260
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": 40800,
+          "monthly": 3400
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 40800,
+          "monthly": 3400
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 42000,
+          "monthly": 3500
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 45600,
+          "monthly": 3800
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 45600,
+          "monthly": 3800
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 45600,
+          "monthly": 3800
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 45600,
+          "monthly": 3800
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": 49440,
+          "monthly": 4120
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 52920,
+          "monthly": 4410
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 54960,
+          "monthly": 4580
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 54960,
+          "monthly": 4580
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 54960,
+          "monthly": 4580
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "PM YF extramural levy (compulsory)",
+        "amount": 130,
+        "frequency": "monthly",
+        "note": "Grade R to Grade 7 only; R1,560 for the year",
+        "applies": "Gr R-7",
+        "included": false
+      }
+    ]
   }
 ]

@@ -419,130 +419,114 @@
     "email": "admin.hca@curro.co.za",
     "language": "English",
     "fees": {
-      "year": 2026,
-      "yearly": 83040,
-      "monthly": 6920,
+      "year": 2027,
+      "yearly": 82080,
+      "monthly": 6840,
+      "instalments": 12,
       "registration": 5775,
       "deposit": null,
-      "notes": "Grade 1 shown; rises to R126,120/yr (R10,510/mo) in Gr 7. 12 monthly debit orders, 5% off for 12 months upfront, 2.5% for 6 months, up to 10% sibling discount from 3rd child. 3 months' written notice to leave. Coordinates are from the Curro Hillcrest high school page (same corner). Per-grade extras follow the fee letter, whose layout is messy; confirm with the school.",
+      "notes": "2027 fees, Grade 1 shown; Gr 2 R7,575, Gr 3 R8,415, Gr 4 R9,450, Gr 5 R9,845, Gr 6 R10,325, Gr 7 R11,035 a month (see the grade list). 12 monthly debit orders, January to December. 'Registration' is the R5,775 printed as 'Primary School Fee' under the non-refundable enrolment fee, payable on approval of the application. 5% off if paid for 12 months in advance, 2.5% for 6 months; up to 10% sibling saving from the third child. 3 months' written notice to leave. Stationery (Gr 1-3) and workbooks (Gr 4-7) are billed in February 2027; Gr 4-7 also pay for an Afrikaans or isiZulu workbook. Coordinates are from the Curro Hillcrest high school page (same corner).",
+      "sourceKind": "the school's 2027 fee letter",
       "byGrade": [
         {
           "grade": "Gr 1",
-          "yearly": 83040,
-          "monthly": 6920
+          "yearly": 82080,
+          "monthly": 6840
         },
         {
           "grade": "Gr 2",
-          "yearly": 90960,
-          "monthly": 7580
+          "yearly": 90900,
+          "monthly": 7575
         },
         {
           "grade": "Gr 3",
-          "yearly": 100920,
-          "monthly": 8410
+          "yearly": 100980,
+          "monthly": 8415
         },
         {
           "grade": "Gr 4",
-          "yearly": 110160,
-          "monthly": 9180
+          "yearly": 113400,
+          "monthly": 9450
         },
         {
           "grade": "Gr 5",
-          "yearly": 114000,
-          "monthly": 9500
+          "yearly": 118140,
+          "monthly": 9845
         },
         {
           "grade": "Gr 6",
-          "yearly": 118800,
-          "monthly": 9900
+          "yearly": 123900,
+          "monthly": 10325
         },
         {
           "grade": "Gr 7",
-          "yearly": 126120,
-          "monthly": 10510
+          "yearly": 132420,
+          "monthly": 11035
         }
-      ],
-      "instalments": 12,
-      "sourceKind": "the school's 2026 fee letter"
+      ]
     },
     "hiddenCosts": [
       {
-        "item": "Robotics licence",
-        "amount": 125,
+        "item": "Stationery pack and bags",
+        "amount": 1505,
         "frequency": "yearly",
-        "note": "",
-        "applies": "everyone",
-        "included": false
-      },
-      {
-        "item": "Academic, sports and cultural tours",
-        "amount": null,
-        "frequency": "yearly",
-        "note": "Not included in fees",
-        "applies": "everyone",
-        "included": false
-      },
-      {
-        "item": "Yearbook, photos and labels",
-        "amount": 550,
-        "frequency": "yearly",
-        "note": "",
+        "note": "Homework bag, PE kit bag, chair bag, pencil case; billed February 2027",
         "applies": "Gr 1",
         "included": false
       },
       {
-        "item": "Stationery pack and bags",
-        "amount": 1685,
+        "item": "Stationery",
+        "amount": 615,
         "frequency": "yearly",
-        "note": "",
+        "note": "Billed February 2027",
         "applies": "Gr 2",
         "included": false
       },
       {
-        "item": "Book covers and exercise books",
-        "amount": 585,
+        "item": "Stationery",
+        "amount": 405,
         "frequency": "yearly",
-        "note": "",
+        "note": "Billed February 2027",
         "applies": "Gr 3",
         "included": false
       },
       {
-        "item": "Book covers and exercise books",
-        "amount": 445,
+        "item": "Workbooks",
+        "amount": 410,
         "frequency": "yearly",
-        "note": "",
+        "note": "All learners; plus Afrikaans R120 or isiZulu R280 workbook; billed February 2027",
         "applies": "Gr 4",
         "included": false
       },
       {
         "item": "Workbooks",
-        "amount": 750,
+        "amount": 80,
         "frequency": "yearly",
-        "note": "All-learner R400 + Afrikaans R100 + isiZulu R250 (R240/R260)",
+        "note": "All learners; plus Afrikaans R160 or isiZulu R300 workbook; billed February 2027",
         "applies": "Gr 5",
         "included": false
       },
       {
         "item": "Workbooks",
-        "amount": 780,
+        "amount": 230,
         "frequency": "yearly",
-        "note": "R410 + R100 + R270",
+        "note": "All learners; plus Afrikaans R170 or isiZulu R310 workbook; billed February 2027",
         "applies": "Gr 6",
         "included": false
       },
       {
         "item": "Workbooks",
-        "amount": 620,
+        "amount": 230,
         "frequency": "yearly",
-        "note": "R220 + R110 + R290",
+        "note": "All learners; plus Afrikaans R130 or isiZulu R330 workbook; billed February 2027",
         "applies": "Gr 7",
         "included": false
       },
       {
         "item": "Morning bus",
-        "amount": 300,
+        "amount": 390,
         "frequency": "monthly",
-        "note": "Waterfall route; Hillcrest R370, Kloof R550, Pinetown R845",
+        "note": "Waterfall route; Hillcrest R480, Kloof R710, Pinetown R1,090",
         "applies": "optional",
         "included": false
       }
@@ -550,12 +534,13 @@
     "outings": [],
     "aftercare": {
       "available": true,
-      "monthly": 1480,
-      "note": "13:00-17:00. Half-day (13:00-15:00 or 15:00-17:00) R755/month"
+      "monthly": 1585,
+      "note": "13:00-17:00. Half-day (13:00-15:00 or 15:00-17:00) R810/month"
     },
     "transport": {
       "available": true,
-      "monthly": 300
+      "monthly": 390,
+      "note": "Morning bus from Waterfall; Hillcrest R480, Kloof R710, Pinetown R1,090"
     },
     "sports": [],
     "admissions": {
@@ -570,9 +555,9 @@
       "applyUrl": null,
       "source": null
     },
-    "lastChecked": "2026-10-27",
+    "lastChecked": "2026-12-08",
     "sources": [
-      "https://www.curro.co.za/media/2nsf30gw/curro-hillcrest-2026-primary-school-fee-letter-finalv3-for-web.pdf"
+      "https://www.curro.co.za/media/12uj3ryo/curro-hillcrest-2027-primary-school-fee-letter-finalv1-for-web.pdf"
     ],
     "country": "ZA",
     "emis": "500155363"
@@ -8674,5 +8659,304 @@
       ]
     },
     "hiddenCosts": []
+  },
+  {
+    "id": "curro-salt-rock",
+    "name": "Curro Salt Rock",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr R-12",
+    "area": "Salt Rock",
+    "city": "Ballito",
+    "province": "KwaZulu-Natal",
+    "postcode": null,
+    "address": "New Salt Rock City, 1 New Salt Rock Road, Salt Rock, Ballito",
+    "lat": -29.4983,
+    "lng": 31.2295,
+    "website": "https://www.curro.co.za/",
+    "phone": "087 285 1671",
+    "email": "info.saltrock@curro.co.za",
+    "language": null,
+    "emis": "500504125",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 2075,
+      "note": "Full day with lunch; half day R1,035 a month (Grade R to 7)"
+    },
+    "transport": {
+      "available": true,
+      "monthly": 2130,
+      "note": "Return bus to Ballito; Stanger R2,405 a month"
+    },
+    "sports": [],
+    "lastChecked": "2026-12-08",
+    "sources": [
+      "https://www.curro.co.za/media/u4qjs0zg/curro-salt-rock-2027-primary-school-fee-letter-final-for-web.pdf",
+      "https://www.curro.co.za/media/cgeh54cx/curro-salt-rock-2027-high-school-fee-letter-final-for-web.pdf",
+      "https://www.curro.co.za/media/o0kpv3be/curro-salt-rock-2027-preschool-fee-letter-final-for-web.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 64680,
+      "monthly": 5390,
+      "instalments": 12,
+      "registration": 3150,
+      "deposit": null,
+      "notes": "Independent Curro school, Grade R to Grade 12 (the preschool has its own 2027 fee letter). 2027 school fees are paid over 12 months, January to December. Grade R is R5,390 a month (R64,680 for the year), rising to R9,460 a month in Grade 7 and R11,540 a month in Grade 12 (see the grade list). 'Registration' is the non-refundable enrolment fee, payable on approval of the application: R3,150 for Grade R to 7 and R4,200 for Grade 8 to 12. 5% off school fees if paid for any 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Workbooks, stationery, uniforms and trips are extra; per-grade workbook amounts are on the fee letters. Aftercare and buses to Ballito and Stanger are offered at extra cost.",
+      "sourceKind": "the school's 2027 fee letters",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": 64680,
+          "monthly": 5390
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": 70200,
+          "monthly": 5850
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 78360,
+          "monthly": 6530
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 86400,
+          "monthly": 7200
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 93600,
+          "monthly": 7800
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 100800,
+          "monthly": 8400
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 107760,
+          "monthly": 8980
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 113520,
+          "monthly": 9460
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": 123600,
+          "monthly": 10300
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 125640,
+          "monthly": 10470
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 130320,
+          "monthly": 10860
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 135000,
+          "monthly": 11250
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 138480,
+          "monthly": 11540
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "House T-shirt (compulsory)",
+        "amount": 150,
+        "frequency": "yearly",
+        "note": "All grades",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Grade 7 farewell (compulsory)",
+        "amount": 250,
+        "frequency": "yearly",
+        "note": "Billed in September",
+        "applies": "Gr 7",
+        "included": false
+      },
+      {
+        "item": "IEB exam fee",
+        "amount": 10400,
+        "frequency": "yearly",
+        "note": "Grade 12: R1,040 a month over 10 months (February to November)",
+        "applies": "Gr 12",
+        "included": false
+      },
+      {
+        "item": "Extra subject (Curro Choice)",
+        "amount": 1065,
+        "frequency": "monthly",
+        "note": "Only if taken as an additional 8th, 9th or 10th subject; R12,780 for the year",
+        "applies": "optional",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "grantleigh-school",
+    "name": "Grantleigh School",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr R-12",
+    "area": "Mposa",
+    "city": "Richards Bay",
+    "province": "KwaZulu-Natal",
+    "postcode": null,
+    "address": "Propoul Farm, Mposa, near Richards Bay",
+    "lat": -28.6352,
+    "lng": 32.0544,
+    "website": "https://www.curro.co.za/",
+    "phone": "035 580 1581",
+    "email": "info.grantleigh@curro.co.za",
+    "language": null,
+    "emis": "500339068",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": true,
+      "monthly": null,
+      "note": "Bus routes priced per town on the fee letter"
+    },
+    "sports": [],
+    "lastChecked": "2026-12-08",
+    "sources": [
+      "https://www.curro.co.za/media/a25flkwc/grantleigh-2027-primary-school-fee-letter-final-for-web.pdf",
+      "https://www.curro.co.za/media/1wtlpldo/grantleigh-2027-high-school-fee-letter-final-for-web.pdf",
+      "https://www.curro.co.za/media/ej0af1ia/grantleigh-2027-preschool-fee-letter-final-for-web.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 66000,
+      "monthly": 5500,
+      "instalments": 12,
+      "registration": 3990,
+      "deposit": null,
+      "notes": "Independent Curro school with boarding, Grade R to Grade 12 (the preschool has its own 2027 fee letter). 2027 school fees are paid over 12 months, January to December. Grade R is R5,500 a month (R66,000 for the year), rising to R8,945 a month in Grade 6-7 and R11,910 a month in Grade 12 (see the grade list). 'Registration' is the non-refundable enrolment fee, R3,990 for Grade R to 12, payable on approval of the application. 5% off school fees if paid for any 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Once-off workbooks and licences per grade (about R140 to R710 each) are on the fee letters. Buses run from Richards Bay, Empangeni, Mtunzini, St Lucia and other towns at extra cost.",
+      "sourceKind": "the school's 2027 fee letters",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": 66000,
+          "monthly": 5500
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": 69600,
+          "monthly": 5800
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 74400,
+          "monthly": 6200
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 84660,
+          "monthly": 7055
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 93300,
+          "monthly": 7775
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 98340,
+          "monthly": 8195
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 107340,
+          "monthly": 8945
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 107340,
+          "monthly": 8945
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": 113880,
+          "monthly": 9490
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 123000,
+          "monthly": 10250
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 131880,
+          "monthly": 10990
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 141720,
+          "monthly": 11810
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 142920,
+          "monthly": 11910
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Weekly boarding",
+        "amount": 9805,
+        "frequency": "monthly",
+        "note": "Grade 8-12, R117,660 a year; Grade 4-7 R8,610 a month (R103,320 a year)",
+        "applies": "boarders",
+        "included": false
+      },
+      {
+        "item": "Termly boarding",
+        "amount": 10935,
+        "frequency": "monthly",
+        "note": "Grade 8-12, R131,220 a year; Grade 4-7 R9,735 a month (R116,820 a year)",
+        "applies": "boarders",
+        "included": false
+      },
+      {
+        "item": "IEB exam fee",
+        "amount": 10400,
+        "frequency": "yearly",
+        "note": "Grade 12: R1,040 a month over 10 months (February to November)",
+        "applies": "Gr 12",
+        "included": false
+      },
+      {
+        "item": "Extra subject (Curro Choice)",
+        "amount": 1065,
+        "frequency": "monthly",
+        "note": "Only if taken as an additional 8th, 9th or 10th subject; R12,780 for the year",
+        "applies": "optional",
+        "included": false
+      }
+    ]
   }
 ]

@@ -46,7 +46,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 148,
+      "schoolCount": 149,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -196,7 +196,8 @@
         "aster-academy",
         "arrow-academy",
         "midstream-ridge-college-primary-school",
-        "charter-independent-college"
+        "charter-independent-college",
+        "curro-savanna-city"
       ],
       "bounds": [
         -26.7360185101,
@@ -212,7 +213,7 @@
       "short": "KZN",
       "file": "schools/za-kzn.json",
       "rules": "rules/za-kzn.json",
-      "schoolCount": 76,
+      "schoolCount": 78,
       "updated": "2026-12",
       "ids": [
         "waterfall-preparatory",
@@ -290,7 +291,9 @@
         "hilton-college",
         "inanda-seminary-secondary-school",
         "kainon-primary-school",
-        "manor-gardens-primary-school"
+        "manor-gardens-primary-school",
+        "curro-salt-rock",
+        "grantleigh-school"
       ],
       "bounds": [
         -30.8726,
