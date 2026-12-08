@@ -526,7 +526,7 @@
         "item": "Morning bus",
         "amount": 390,
         "frequency": "monthly",
-        "note": "Waterfall route; Hillcrest R480, Kloof R710, Pinetown R1,090",
+        "note": "Mornings only. Waterfall route; Hillcrest R480, Kloof R710, Pinetown R1,090",
         "applies": "optional",
         "included": false
       }
@@ -540,7 +540,7 @@
     "transport": {
       "available": true,
       "monthly": 390,
-      "note": "Morning bus from Waterfall; Hillcrest R480, Kloof R710, Pinetown R1,090"
+      "note": "Mornings only. From Waterfall; Hillcrest R480, Kloof R710, Pinetown R1,090"
     },
     "sports": [],
     "admissions": {
@@ -8684,7 +8684,7 @@
     "aftercare": {
       "available": true,
       "monthly": 2075,
-      "note": "Full day with lunch; half day R1,035 a month (Grade R to 7)"
+      "note": "Full day with lunch; half day R1,035 a month"
     },
     "transport": {
       "available": true,
@@ -8705,7 +8705,7 @@
       "instalments": 12,
       "registration": 3150,
       "deposit": null,
-      "notes": "Independent Curro school, Grade R to Grade 12 (the preschool has its own 2027 fee letter). 2027 school fees are paid over 12 months, January to December. Grade R is R5,390 a month (R64,680 for the year), rising to R9,460 a month in Grade 7 and R11,540 a month in Grade 12 (see the grade list). 'Registration' is the non-refundable enrolment fee, payable on approval of the application: R3,150 for Grade R to 7 and R4,200 for Grade 8 to 12. 5% off school fees if paid for any 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Workbooks, stationery, uniforms and trips are extra; per-grade workbook amounts are on the fee letters. Aftercare and buses to Ballito and Stanger are offered at extra cost.",
+      "notes": "Independent Curro school, Grade R to Grade 12 (the preschool has its own 2027 fee letter). 2027 school fees are paid over 12 months, January to December. Grade R is R5,390 a month (R64,680 for the year), rising to R9,460 a month in Grade 7 and R11,540 a month in Grade 12 (see the grade list). 'Registration' is the non-refundable enrolment fee, payable on approval of the application: R3,150 for Grade R to 7 and R4,200 for Grade 8 to 12. 5% off school fees if paid for any 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Grade 1-3 workbooks (amount depends on the language medium), stationery, uniforms and trips are extra. Aftercare and buses to Ballito and Stanger are offered at extra cost.",
       "sourceKind": "the school's 2027 fee letters",
       "byGrade": [
         {
@@ -8793,6 +8793,38 @@
         "included": false
       },
       {
+        "item": "Workbooks (compulsory)",
+        "amount": 170,
+        "frequency": "yearly",
+        "note": "Grade R; billed February",
+        "applies": "Gr R",
+        "included": false
+      },
+      {
+        "item": "Coding and Robotics workbook (compulsory)",
+        "amount": 205,
+        "frequency": "yearly",
+        "note": "Grade 4-6; billed February",
+        "applies": "Gr 4-6",
+        "included": false
+      },
+      {
+        "item": "Art booklet (compulsory)",
+        "amount": 150,
+        "frequency": "yearly",
+        "note": "Grade 8-9; billed March",
+        "applies": "Gr 8-9",
+        "included": false
+      },
+      {
+        "item": "Life Orientation textbooks/workbooks (compulsory)",
+        "amount": null,
+        "frequency": "yearly",
+        "note": "Grade 8 R290, Grade 9 R300, Grade 10-11 R330, Grade 12 R210; billed March",
+        "applies": "Gr 8-12",
+        "included": false
+      },
+      {
         "item": "IEB exam fee",
         "amount": 10400,
         "frequency": "yearly",
@@ -8832,8 +8864,9 @@
     "quintile": null,
     "outings": [],
     "aftercare": {
-      "available": null,
-      "monthly": null
+      "available": true,
+      "monthly": 1205,
+      "note": "Grade R-3 only, 3 or more days a week; up to 2 days a week R625 a month"
     },
     "transport": {
       "available": true,
