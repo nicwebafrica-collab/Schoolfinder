@@ -120,6 +120,8 @@
     { name: "Lansdowne", region: "Western Cape", lat: -33.9833, lng: 18.5000, note: "Cape Town" },
     { name: "Plettenberg Bay", region: "Western Cape", lat: -34.0527, lng: 23.3716, aliases: ["plett", "plettenbergbaai"] },
     { name: "Vanrhynsdorp", region: "Western Cape", lat: -31.6089, lng: 18.7398 },
+    { name: "Hermanus", region: "Western Cape", lat: -34.4187, lng: 19.2345 },
+    { name: "Mossel Bay", region: "Western Cape", lat: -34.1831, lng: 22.1460, aliases: ["mosselbaai", "mosselbay"] },
     // Eastern Cape
     { name: "Gqeberha", region: "Eastern Cape", lat: -33.9608, lng: 25.6022, aliases: ["port elizabeth", "pe", "nelson mandela bay"] },
     { name: "East London", region: "Eastern Cape", lat: -33.0153, lng: 27.9116, aliases: ["buffalo city", "eastlondon"] },

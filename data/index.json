@@ -348,7 +348,7 @@
       "short": "Western Cape",
       "file": "schools/za-wc.json",
       "rules": null,
-      "schoolCount": 47,
+      "schoolCount": 54,
       "updated": "2026-12",
       "ids": [
         "bizweni-primary-school",
@@ -397,10 +397,17 @@
         "zwaanswyk-high-school",
         "groote-schuur-high-school",
         "peak-academy",
-        "edgemead-high-school"
+        "edgemead-high-school",
+        "curro-durbanville",
+        "curro-durbanville-high",
+        "curro-century-city",
+        "curro-somerset-west",
+        "curro-hermanus",
+        "curro-mossel-bay",
+        "meridian-pinehurst"
       ],
       "bounds": [
-        -34.172504,
+        -34.4129,
         18.3558,
         -31.6089,
         23.3572
