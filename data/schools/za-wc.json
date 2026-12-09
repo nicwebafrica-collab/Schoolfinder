@@ -4493,8 +4493,8 @@
     "outings": [],
     "aftercare": {
       "available": true,
-      "monthly": null,
-      "note": "Offered at extra cost (see the primary fee letter)"
+      "monthly": 2110,
+      "note": "Full day with lunch; half day R1,755 with lunch or R1,365 without"
     },
     "transport": {
       "available": true,
@@ -4514,7 +4514,7 @@
       "instalments": 12,
       "registration": 3150,
       "deposit": null,
-      "notes": "Independent Curro school, Grade R to Grade 12 (the preschool has its own fee letter). 2027 school fees are paid over 12 months, January to December. Grade R is R6,115 a month (R73,380 for the year), rising to R8,180 in Grade 7 and R10,470 a month in Grade 12. 'Registration' is the non-refundable enrolment fee, payable on approval of the application: R3,150 for Grade R to 3, R4,200 for Grade 4 to 7 and R5,250 for Grade 8 to 12. 5% off school fees if paid for any 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Grade 4-7 learners need an e-learning device bought by parents. Consumer Studies (Gr 10-12) and Visual Arts (Gr 11-12) are R285 a month each. Textbooks, uniforms and excursions are extra. Aftercare, buses, swimming, music and clubs cost extra.",
+      "notes": "Independent Curro school, Grade R to Grade 12 (the preschool has its own fee letter). 2027 school fees are paid over 12 months, January to December. Grade R is R6,115 a month (R73,380 for the year), rising to R8,180 in Grade 7 and R10,470 a month in Grade 12. 'Registration' is the non-refundable enrolment fee, payable on approval of the application: R3,150 for Grade R to 3, R4,200 for Grade 4 to 7 and R5,250 for Grade 8 to 12. 5% off school fees if paid for any 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Grade 4-12 learners need an e-learning device bought by parents. Consumer Studies (Gr 10-12) and Visual Arts (Gr 11-12) are R285 a month each. Textbooks, uniforms and excursions are extra. Aftercare, buses, swimming, music and clubs cost extra.",
       "sourceKind": "the school's 2027 fee letters",
       "byGrade": [
         {
@@ -4627,8 +4627,8 @@
     "outings": [],
     "aftercare": {
       "available": true,
-      "monthly": null,
-      "note": "Offered at extra cost (see the primary fee letter)"
+      "monthly": 1820,
+      "note": "Full day; day visitor R165 a day"
     },
     "transport": {
       "available": true,
@@ -4752,8 +4752,8 @@
     "outings": [],
     "aftercare": {
       "available": true,
-      "monthly": null,
-      "note": "Offered at extra cost (see the primary fee letter)"
+      "monthly": 2350,
+      "note": "Full day to 17:00; half day to 15:30 R1,755 a month; once-off enrichment fee R900 (Grade R) or R1,620 (Grade 1-7)"
     },
     "transport": {
       "available": true,
@@ -4773,7 +4773,7 @@
       "instalments": 12,
       "registration": 1715,
       "deposit": null,
-      "notes": "Independent Curro school in Sandbaai, Grade R to Grade 12 (the preschool has its own fee letter). 2027 school fees are paid over 12 months, January to December. Grade R is R4,100 a month (R49,200 for the year), rising to R6,775 in Grade 7 and R8,050 a month in Grade 12. 'Registration' is the non-refundable enrolment fee, payable on approval of the application: R1,715 for Grade R, R3,150 for Grade 1 to 7 and R4,200 for Grade 8 to 12. 5% off school fees if paid for any 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Technology is included; an e-learning device (Gr 6 up), textbooks, uniforms and excursions are extra. Some Grade 10-12 subjects carry a monthly subject fee. Aftercare (with a once-off enrichment fee), buses and an extra Curro Choice subject cost extra.",
+      "notes": "Independent Curro school in Sandbaai, Grade R to Grade 12 (the preschool has its own fee letter). 2027 school fees are paid over 12 months, January to December. Grade R is R4,100 a month (R49,200 for the year), rising to R6,775 in Grade 7 and R8,050 a month in Grade 12. 'Registration' is the non-refundable enrolment fee, payable on approval of the application: R1,715 for Grade R, R3,150 for Grade 1 to 7 and R4,200 for Grade 8 to 12. 5% off school fees if paid for any 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Technology is included; an e-learning device (Gr 6 up), textbooks, uniforms and excursions are extra. Some subjects carry a monthly subject fee. Aftercare (with a once-off enrichment fee), buses and an extra Curro Choice subject cost extra.",
       "sourceKind": "the school's 2027 fee letters",
       "byGrade": [
         {
@@ -4889,8 +4889,8 @@
     "outings": [],
     "aftercare": {
       "available": true,
-      "monthly": null,
-      "note": "Offered at extra cost (see the primary fee letter)"
+      "monthly": 1420,
+      "note": "Full day"
     },
     "transport": {
       "available": true,
@@ -5019,8 +5019,8 @@
     "outings": [],
     "aftercare": {
       "available": true,
-      "monthly": null,
-      "note": "Offered at extra cost (see the fee letters)"
+      "monthly": 1700,
+      "note": "Grade R to 7, and Grade 8 to 10 (high school letter)"
     },
     "transport": {
       "available": true,
@@ -5040,7 +5040,7 @@
       "instalments": 12,
       "registration": 2820,
       "deposit": null,
-      "notes": "Meridian Pinehurst is part of the Curro group, Grade R to Grade 12 (the preschool has its own fee letter). 2027 school fees are paid over 12 months, January to December. Grade R is R3,970 a month (R47,640 for the year), Grade 1-5 R4,120, rising to R4,380 in Grade 7 and R5,400 a month in Grade 12. 'Registration' is the non-refundable enrolment fee, R2,820 for Grade R to 12, payable on approval of the application. 5% off school fees if paid for any 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Grade R-7 pay a compulsory PM YF levy of R140 a month. Textbooks, uniforms and excursions are extra. Aftercare, buses, music, some subject fees and an extra Curro Choice subject cost extra.",
+      "notes": "Meridian Pinehurst is part of the Curro group, Grade R to Grade 12 (the preschool has its own fee letter). 2027 school fees are paid over 12 months, January to December. Grade R is R3,970 a month (R47,640 for the year), Grade 1-5 R4,120, rising to R4,380 in Grade 7 and R5,400 a month in Grade 12. 'Registration' is the non-refundable enrolment fee, R2,820 for Grade R to 12, payable on approval of the application. 5% off school fees if paid for any 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Grade R-7 pay a compulsory PM YF (PMSS) fee of R140 a month. Textbooks, uniforms and excursions are extra. Aftercare, buses, music, some subject fees and an extra Curro Choice subject cost extra.",
       "sourceKind": "the school's 2027 fee letters",
       "byGrade": [
         {
@@ -5112,7 +5112,7 @@
     },
     "hiddenCosts": [
       {
-        "item": "PM YF levy (compulsory)",
+        "item": "PM YF (PMSS) fee (compulsory)",
         "amount": 140,
         "frequency": "monthly",
         "note": "Grade R to Grade 7 only; R1,680 for the year",
