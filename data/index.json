@@ -46,7 +46,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 149,
+      "schoolCount": 154,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -197,7 +197,12 @@
         "arrow-academy",
         "midstream-ridge-college-primary-school",
         "charter-independent-college",
-        "curro-savanna-city"
+        "curro-savanna-city",
+        "curro-aurora",
+        "curro-waterfall",
+        "curro-wilgeheuwel",
+        "curro-serengeti",
+        "curro-rivonia"
       ],
       "bounds": [
         -26.7360185101,
