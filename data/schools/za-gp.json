@@ -14751,5 +14751,770 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "curro-edenvale",
+    "name": "Curro Edenvale",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr R-12",
+    "area": "Highway Gardens",
+    "city": "Edenvale",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "21 Beukes Avenue, Highway Gardens, Edenvale",
+    "lat": -26.1428,
+    "lng": 28.1764,
+    "website": "https://www.curro.co.za/",
+    "phone": "087 087 7551",
+    "email": null,
+    "language": null,
+    "emis": "700401105",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 2115,
+      "note": "Full day; half day R1,185 a month; day visitor R160 a day"
+    },
+    "transport": {
+      "available": true,
+      "monthly": 1700,
+      "note": "Return bus, Grade 4-12; one-way R1,155 a month; bus fees subject to change"
+    },
+    "sports": [],
+    "lastChecked": "2026-12-11",
+    "sources": [
+      "https://www.curro.co.za/media/na0p5nzn/curro-edenvale-2027-primary-school-fee-letter-final-for-web.pdf",
+      "https://www.curro.co.za/media/1fsm5anl/curro-edenvale-2027-high-school-fee-letter-final-for-web.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 69600,
+      "monthly": 5800,
+      "instalments": 12,
+      "registration": 3500,
+      "deposit": null,
+      "notes": "Independent Curro school in Edenvale, Grade R to Grade 12. 2027 school fees are paid over 12 months, January to December. Grade R is R5,800 a month (R69,600 for the year), rising to R8,100 in Grade 5-7 and R9,800 a month in Grade 10-12. 'Registration' is the non-refundable enrolment fee: R3,500 for Grade R-3, R4,905 for Grade 4-7, R4,500 for Grade 8-10 and R4,905 for Grade 11-12, payable on approval of the application. 5% off school fees if paid for 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. E-learning devices are not included in the fees. Workbooks, textbooks, stationery and excursions are billed separately. Curro Aquatics (R430-R910 a month) and an extra Curro Choice subject (R1,065 a month, high school) cost extra.",
+      "sourceKind": "the school's 2027 fee letters",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": 69600,
+          "monthly": 5800
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": 79080,
+          "monthly": 6590
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 86160,
+          "monthly": 7180
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 87600,
+          "monthly": 7300
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 91200,
+          "monthly": 7600,
+          "registration": 4905
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 97200,
+          "monthly": 8100,
+          "registration": 4905
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 97200,
+          "monthly": 8100,
+          "registration": 4905
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 97200,
+          "monthly": 8100,
+          "registration": 4905
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": 103200,
+          "monthly": 8600,
+          "registration": 4500
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 109200,
+          "monthly": 9100,
+          "registration": 4500
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 117600,
+          "monthly": 9800,
+          "registration": 4500
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 117600,
+          "monthly": 9800,
+          "registration": 4905
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 117600,
+          "monthly": 9800,
+          "registration": 4905
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "IEB exam fee",
+        "amount": 10400,
+        "frequency": "yearly",
+        "note": "Grade 12: R1,040 a month over 10 months (February to November)",
+        "applies": "Gr 12",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "curro-midrand-sagewood",
+    "name": "Curro Midrand (Sagewood campus)",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr 1-12",
+    "area": "Noordwyk",
+    "city": "Midrand",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "1 Sagewood Avenue, Noordwyk, Midrand",
+    "lat": -25.9567,
+    "lng": 28.1087,
+    "website": "https://www.curro.co.za/",
+    "phone": "087 723 3130",
+    "email": null,
+    "language": null,
+    "emis": "700151464",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 1210,
+      "note": "Grade 1-7, excluding meals"
+    },
+    "transport": {
+      "available": true,
+      "monthly": 2790,
+      "note": "Return bus; one-way R1,950 a month; bus fees subject to change"
+    },
+    "sports": [],
+    "lastChecked": "2026-12-11",
+    "sources": [
+      "https://www.curro.co.za/media/qsojpq0c/curro-midrand-2027-primary-school-fee-letter-final-for-web.pdf",
+      "https://www.curro.co.za/media/ropls533/curro-midrand-2027-high-school-fee-letter-final-for-web.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 69840,
+      "monthly": 5820,
+      "instalments": 12,
+      "registration": 5790,
+      "deposit": null,
+      "notes": "Curro Midrand, the Sagewood campus in Noordwyk, Midrand (the school's page and letters say 'Curro Midrand'). Grade 1 to Grade 12; the 2027 letters list no Grade R. 2027 school fees are paid over 12 months, January to December. Grade 1 is R5,820 a month (R69,840 for the year), rising to R7,860 in Grade 6-7 and R9,880 a month in Grade 11-12. 'Registration' is the non-refundable enrolment fee: R5,790 for Grade 1-7 and R6,195 for Grade 8-12, payable on approval of the application. 5% off school fees if paid for 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Learners use e-learning devices from Grade 5 (bought by parents). Workbooks, textbooks, stationery and excursions are billed separately. An extra Curro Choice subject (R1,065 a month) costs extra.",
+      "sourceKind": "the school's 2027 fee letters",
+      "byGrade": [
+        {
+          "grade": "Gr 1",
+          "yearly": 69840,
+          "monthly": 5820
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 76200,
+          "monthly": 6350
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 76200,
+          "monthly": 6350
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 84480,
+          "monthly": 7040
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 88680,
+          "monthly": 7390
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 94320,
+          "monthly": 7860
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 94320,
+          "monthly": 7860
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": 102600,
+          "monthly": 8550,
+          "registration": 6195
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 104160,
+          "monthly": 8680,
+          "registration": 6195
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 111600,
+          "monthly": 9300,
+          "registration": 6195
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 118560,
+          "monthly": 9880,
+          "registration": 6195
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 118560,
+          "monthly": 9880,
+          "registration": 6195
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "IEB exam fee",
+        "amount": 10400,
+        "frequency": "yearly",
+        "note": "Grade 12: R1,040 a month over 10 months (February to November)",
+        "applies": "Gr 12",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "curro-vanderbijlpark",
+    "name": "Curro Vanderbijlpark",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr 1-12",
+    "area": "Vanderbijlpark",
+    "city": "Vanderbijlpark",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "Cnr Hendrik van Eck Boulevard and Cathedral Street, Vanderbijlpark",
+    "lat": -26.7213,
+    "lng": 27.8801,
+    "website": "https://www.curro.co.za/",
+    "phone": "087 087 7533",
+    "email": null,
+    "language": null,
+    "emis": "700401023",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 2250,
+      "note": "From Grade 1; day visitor R235 a day, holiday visitor R255 a day"
+    },
+    "transport": {
+      "available": true,
+      "monthly": 1415,
+      "note": "Bus Grade 4-12, January to October: Vanderbijlpark routes R1,415 a month, Vereeniging/Three Rivers and Sasolburg/Vaalpark R1,840; subject to change"
+    },
+    "sports": [],
+    "lastChecked": "2026-12-11",
+    "sources": [
+      "https://www.curro.co.za/media/wnhacoo0/curro-vanderbijlpark-2027-primary-school-fee-letter-finalv1-for-web.pdf",
+      "https://www.curro.co.za/media/pndpsehi/curro-vanderbijlpark-2027-high-school-fee-letter-final-for-web.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 63000,
+      "monthly": 5250,
+      "instalments": 12,
+      "registration": 4000,
+      "deposit": null,
+      "notes": "Independent Curro school in Vanderbijlpark, Grade 1 to Grade 12; the 2027 letters list no Grade R. 2027 school fees are paid over 12 months, January to December. Grade 1 is R5,250 a month (R63,000 for the year), rising to R7,140 in Grade 5-7 and R8,710 a month in Grade 10-12. 'Registration' is the non-refundable enrolment fee: R4,000 for Grade 1-7 and R5,000 for Grade 8-12, payable on approval of the application. 5% off school fees if paid for 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Parents buy an e-learning device from Grade 4. High school: school diary R130 once-off, locker R70 a month, extra Curro Choice subject R1,065 a month. Workbooks, textbooks, stationery and excursions are billed separately.",
+      "sourceKind": "the school's 2027 fee letters",
+      "byGrade": [
+        {
+          "grade": "Gr 1",
+          "yearly": 63000,
+          "monthly": 5250
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 66960,
+          "monthly": 5580
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 73200,
+          "monthly": 6100
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 80400,
+          "monthly": 6700
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 85680,
+          "monthly": 7140
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 85680,
+          "monthly": 7140
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 85680,
+          "monthly": 7140
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": 92160,
+          "monthly": 7680,
+          "registration": 5000
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 97080,
+          "monthly": 8090,
+          "registration": 5000
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 104520,
+          "monthly": 8710,
+          "registration": 5000
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 104520,
+          "monthly": 8710,
+          "registration": 5000
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 104520,
+          "monthly": 8710,
+          "registration": 5000
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "IEB exam fee",
+        "amount": 10400,
+        "frequency": "yearly",
+        "note": "Grade 12 (seven-subject package): R1,040 a month over 10 months (February to November)",
+        "applies": "Gr 12",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "curro-roodeplaat",
+    "name": "Curro Roodeplaat",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr R-12",
+    "area": "Kameelsdrift",
+    "city": "Pretoria",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "1 Kameelfontein Road, Kameelsdrift, Pretoria",
+    "lat": -25.63,
+    "lng": 28.3917,
+    "website": "https://www.curro.co.za/",
+    "phone": "087 287 2568",
+    "email": null,
+    "language": null,
+    "emis": "700400360",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 2280,
+      "note": "Half day, includes a meal; day visitor R225 a day, holiday visitor R375 a day"
+    },
+    "transport": {
+      "available": true,
+      "monthly": null,
+      "note": "Bus by route: one-way R1,237 to R1,622 a month, return R2,256 to R2,761; subject to change"
+    },
+    "sports": [],
+    "lastChecked": "2026-12-11",
+    "sources": [
+      "https://www.curro.co.za/media/mp2bz4af/curro-roodeplaat-2027-primary-school-fee-letter-final-for-web.pdf",
+      "https://www.curro.co.za/media/fhtjjiwv/curro-roodeplaat-2027-high-school-fee-letter-final-for-web.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 62160,
+      "monthly": 5180,
+      "instalments": 12,
+      "registration": 3150,
+      "deposit": null,
+      "notes": "Independent Curro school at Kameelsdrift, north-east of Pretoria, Grade R to Grade 12. 2027 school fees are paid over 12 months, January to December. Grade R is R5,180 a month (R62,160 for the year), rising to R7,550 in Grade 7 and R9,550 a month in Grade 11-12. 'Registration' is the non-refundable enrolment fee: R3,150 for Grade R-7 and R4,200 for Grade 8-12, payable on approval of the application. 5% off school fees if paid for 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Parents buy an e-learning device from Grade 4. High school subject fees: Visual Arts R305 and Consumer Studies R440 a month; extra Curro Choice subject R1,065 a month. Workbooks, textbooks, stationery and excursions are billed separately. Phones: primary 087 287 2568, high 087 086 4544.",
+      "sourceKind": "the school's 2027 fee letters",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": 62160,
+          "monthly": 5180
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": 63600,
+          "monthly": 5300
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 66960,
+          "monthly": 5580
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 72960,
+          "monthly": 6080
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 77400,
+          "monthly": 6450
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 81480,
+          "monthly": 6790
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 85800,
+          "monthly": 7150
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 90600,
+          "monthly": 7550
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": 98400,
+          "monthly": 8200,
+          "registration": 4200
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 103800,
+          "monthly": 8650,
+          "registration": 4200
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 106800,
+          "monthly": 8900,
+          "registration": 4200
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 114600,
+          "monthly": 9550,
+          "registration": 4200
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 114600,
+          "monthly": 9550,
+          "registration": 4200
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "IEB exam fee",
+        "amount": 10400,
+        "frequency": "yearly",
+        "note": "Grade 12: R1,040 a month over 10 months (February to November)",
+        "applies": "Gr 12",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "curro-hazeldean-primary",
+    "name": "Curro Hazeldean Primary School",
+    "type": "Private",
+    "phase": "Primary",
+    "grades": "Gr 1-7",
+    "area": "Silver Lakes",
+    "city": "Pretoria",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "1 Silverlakes Avenue, Pretoria East",
+    "lat": -25.7757,
+    "lng": 28.3781,
+    "website": "https://www.curro.co.za/",
+    "phone": "087 287 9380",
+    "email": null,
+    "language": null,
+    "emis": "700400284",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 2510,
+      "note": "Grade 1-7, half day with lunch; day visitor R220 a day"
+    },
+    "transport": {
+      "available": true,
+      "monthly": null,
+      "note": "Bus by route, monthly; prices differ per route; subject to change"
+    },
+    "sports": [],
+    "lastChecked": "2026-12-11",
+    "sources": [
+      "https://www.curro.co.za/media/0mflwpny/curro-hazeldean-2027-primary-school-fee-letter.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 76740,
+      "monthly": 6395,
+      "instalments": 12,
+      "registration": 5670,
+      "deposit": null,
+      "notes": "Curro Hazeldean primary school, Silver Lakes, Pretoria East, Grade 1 to Grade 7; the 2027 letter lists no Grade R. 2027 school fees are paid over 12 months, January to December. Grade 1 is R6,395 a month (R76,740 for the year), rising to R9,010 a month in Grade 7. 'Registration' is the non-refundable enrolment fee, R5,670, payable on approval of the application. 5% off school fees if paid for 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Learners use e-learning devices from Grade 4 (bought by parents), plus some textbooks or e-books. Lockers R65-R70 a month. Workbooks, stationery and excursions are billed separately.",
+      "sourceKind": "the school's 2027 fee letters",
+      "byGrade": [
+        {
+          "grade": "Gr 1",
+          "yearly": 76740,
+          "monthly": 6395
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 84000,
+          "monthly": 7000
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 89400,
+          "monthly": 7450
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 93720,
+          "monthly": 7810
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 98760,
+          "monthly": 8230
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 102360,
+          "monthly": 8530
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 108120,
+          "monthly": 9010
+        }
+      ]
+    },
+    "hiddenCosts": []
+  },
+  {
+    "id": "curro-hazeldean-high",
+    "name": "Curro Hazeldean High School",
+    "type": "Private",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "area": "Hazeldean",
+    "city": "Pretoria",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "Silver Lakes Street, Hazeldean, Pretoria",
+    "lat": -25.7807,
+    "lng": 28.3873,
+    "website": "https://www.curro.co.za/",
+    "phone": "087 287 9381",
+    "email": null,
+    "language": null,
+    "emis": "700400435",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": true,
+      "monthly": null,
+      "note": "Bus by route, monthly; prices differ per route; subject to change"
+    },
+    "sports": [],
+    "lastChecked": "2026-12-11",
+    "sources": [
+      "https://www.curro.co.za/media/1efhmodd/curro-hazeldean-2027-high-school-fee-letter.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 120600,
+      "monthly": 10050,
+      "instalments": 12,
+      "registration": 5670,
+      "deposit": null,
+      "notes": "Curro Hazeldean high school, Hazeldean, Pretoria East, Grade 8 to Grade 12. 2027 school fees are paid over 12 months, January to December. Grade 8-10 is R10,050 a month (R120,600 for the year), Grade 11 R10,540 and Grade 12 R11,300 a month. 'Registration' is the non-refundable enrolment fee, R5,670, payable on approval of the application. 5% off school fees if paid for 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. All high school learners need an e-learning device bought by parents. Grade 12 extras where they apply: 8th IEB subject R1,800, Further Studies Mathematics R1,536, Further Studies English R1,535 (once-off). Workbooks, textbooks, stationery and excursions are billed separately.",
+      "sourceKind": "the school's 2027 fee letters",
+      "byGrade": [
+        {
+          "grade": "Gr 8",
+          "yearly": 120600,
+          "monthly": 10050
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 120600,
+          "monthly": 10050
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 120600,
+          "monthly": 10050
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 126480,
+          "monthly": 10540
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 135600,
+          "monthly": 11300
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "IEB exam fee",
+        "amount": 10400,
+        "frequency": "yearly",
+        "note": "Grade 12 (seven subjects): R1,040 a month over 10 months (February to November)",
+        "applies": "Gr 12",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "curro-krugersdorp-high",
+    "name": "Curro Krugersdorp High School",
+    "type": "Private",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "area": "Noordheuwel",
+    "city": "Krugersdorp",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "Robert Broom Drive, Noordheuwel, Krugersdorp",
+    "lat": -26.084,
+    "lng": 27.8087,
+    "website": "https://www.curro.co.za/",
+    "phone": "087 287 9485",
+    "email": null,
+    "language": null,
+    "emis": "700401136",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": true,
+      "monthly": 3178,
+      "note": "Return; one-way R1,932 a month; subject to change"
+    },
+    "sports": [],
+    "lastChecked": "2026-12-11",
+    "sources": [
+      "https://www.curro.co.za/media/hbtmftn0/curro-krugersdorp-2027-high-school-fee-letter-final-for-web.pdf"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 101580,
+      "monthly": 8465,
+      "instalments": 12,
+      "registration": 5230,
+      "deposit": null,
+      "notes": "Curro Krugersdorp high school, Noordheuwel, Grade 8 to Grade 12. 2027 school fees are paid over 12 months, January to December. Grade 8 is R8,465 a month (R101,580 for the year), rising to R9,930 a month in Grade 12. 'Registration' is the non-refundable enrolment fee, R5,230, payable on approval of the application. 5% off school fees if paid for 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. An e-learning device is compulsory from Grade 8 (bought by parents). Consumer Studies (Grade 10-12) R1,255 once-off; Advanced Programme Mathematics R695-R770 a month; extra Curro Choice subject R1,065 a month; extra IEB subjects R1,800 each. Workbooks, textbooks, stationery and excursions are billed separately.",
+      "sourceKind": "the school's 2027 fee letters",
+      "byGrade": [
+        {
+          "grade": "Gr 8",
+          "yearly": 101580,
+          "monthly": 8465
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 104460,
+          "monthly": 8705
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 113400,
+          "monthly": 9450
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 117600,
+          "monthly": 9800
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 119160,
+          "monthly": 9930
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "IEB exam fee",
+        "amount": 10400,
+        "frequency": "yearly",
+        "note": "Grade 12 (seven subjects): once-off, payable by the end of February 2027",
+        "applies": "Gr 12",
+        "included": false
+      }
+    ]
   }
 ]

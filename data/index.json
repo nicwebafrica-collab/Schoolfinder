@@ -46,7 +46,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 154,
+      "schoolCount": 161,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -202,7 +202,14 @@
         "curro-waterfall",
         "curro-wilgeheuwel",
         "curro-serengeti",
-        "curro-rivonia"
+        "curro-rivonia",
+        "curro-edenvale",
+        "curro-midrand-sagewood",
+        "curro-vanderbijlpark",
+        "curro-roodeplaat",
+        "curro-hazeldean-primary",
+        "curro-hazeldean-high",
+        "curro-krugersdorp-high"
       ],
       "bounds": [
         -26.7360185101,
