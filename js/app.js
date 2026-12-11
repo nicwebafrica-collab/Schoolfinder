@@ -1462,6 +1462,9 @@
     if (b) state.compareB = b;
     if (state.compareA && state.compareA === state.compareB) state.compareB = "";
     var A = findSchool(state.compareA), B = findSchool(state.compareB);
+    // A grade picked on Compare belongs to that pair of schools only.
+    var pair = state.compareA + "|" + state.compareB;
+    if (state.comparePair !== pair) { state.comparePair = pair; state.compareGrade = undefined; }
 
     // Each picker is a search box: type part of a school's name or its area to find it, from every
     // province (not only the one searched on the home screen). It leaves out the school chosen in the other picker.
@@ -1528,18 +1531,39 @@
 
     var body;
     if (A && B) {
-      var ga = gradeFor(A), gb = gradeFor(B);
+      // One grade for both schools when they share it (V75-14): the grade picked here, else a grade remembered on
+      // either school's page if the other teaches it too, else each school's own remembered (or entry) grade.
+      // The grade each total is for is always shown, and the verdict says so when the two differ.
+      var shared = gradeOptions(A).filter(function (g) { return gradeOptions(B).indexOf(g) !== -1; });
+      var pickedHere = state.compareGrade !== undefined && (state.compareGrade === "" || shared.indexOf(state.compareGrade) !== -1);
+      var common = pickedHere ? state.compareGrade : [gradeFor(A), gradeFor(B)].filter(function (g) { return g && shared.indexOf(g) !== -1; })[0] || "";
+      var ga = common, gb = common;
+      if (!pickedHere && !common) { ga = gradeFor(A); gb = gradeFor(B); }
+      var la = L.costGrade(A, ga) || "Entry grade", lb = L.costGrade(B, gb) || "Entry grade";
+      var sameGrade = la === lb;
       var ta = L.trueYearlyCost(A, ga), tb = L.trueYearlyCost(B, gb);
       var verdict = L.isNum(ta) && L.isNum(tb)
-        ? (ta === tb ? "They cost the same per year." : (ta < tb ? A.name : B.name) + " costs " + L.formatRand(Math.abs(ta - tb)) + " less a year.")
+        ? (ta === tb ? "They cost the same per year" : (ta < tb ? A.name : B.name) + " costs " + L.formatRand(Math.abs(ta - tb)) + " less a year")
+          + (sameGrade ? (la !== "Entry grade" ? " in " + la + "." : ".") : ", but these totals are for different grades (" + la + " and " + lb + ").")
         : "We can't compare totals until we've found both schools' fees.";
+      var gradeRow = null;
+      if (shared.length) {
+        gradeRow = el("div", { className: "chips grade-chips", role: "group", aria: { label: "Compare both schools at grade" } });
+        [""].concat(shared).forEach(function (g) {
+          var c = el("button", { type: "button", className: "chip" }, g || "Each school's entry grade");
+          c.setAttribute("aria-pressed", g === common);
+          c.addEventListener("click", function () { state.compareGrade = g; renderCompare(); });
+          gradeRow.appendChild(c);
+        });
+      }
       body = [
         el("section", { className: "compare-total" },
           el("div", { className: "label on-dark" }, "True cost per year"),
           el("div", { className: "two" },
-            el("div", {}, el("div", { className: "sub" }, A.name), el("strong", {}, L.isNum(ta) ? L.formatRand(ta) : L.unknownFor(A))),
-            el("div", {}, el("div", { className: "sub" }, B.name), el("strong", {}, L.isNum(tb) ? L.formatRand(tb) : L.unknownFor(B)))),
+            el("div", {}, el("div", { className: "sub" }, A.name), el("strong", {}, L.isNum(ta) ? L.formatRand(ta) : L.unknownFor(A)), L.isNum(ta) ? el("div", { className: "sub" }, la) : null),
+            el("div", {}, el("div", { className: "sub" }, B.name), el("strong", {}, L.isNum(tb) ? L.formatRand(tb) : L.unknownFor(B)), L.isNum(tb) ? el("div", { className: "sub" }, lb) : null)),
           el("div", { className: "verdict" }, verdict)),
+        gradeRow,
         el("section", { className: "panel compare-table" },
           el("div", { className: "crow chead", aria: { hidden: "true" } }, el("div", { className: "label" }, ""),
             el("div", { className: "two" }, el("span", {}, A.name), el("span", {}, B.name))),
