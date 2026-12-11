@@ -15055,7 +15055,7 @@
       "instalments": 12,
       "registration": 4000,
       "deposit": null,
-      "notes": "Independent Curro school in Vanderbijlpark, Grade 1 to Grade 12; the 2027 letters list no Grade R. 2027 school fees are paid over 12 months, January to December. Grade 1 is R5,250 a month (R63,000 for the year), rising to R7,140 in Grade 5-7 and R8,710 a month in Grade 10-12. 'Registration' is the non-refundable enrolment fee: R4,000 for Grade 1-7 and R5,000 for Grade 8-12, payable on approval of the application. 5% off school fees if paid for 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Parents buy an e-learning device from Grade 4. High school: school diary R130 once-off, locker R70 a month, extra Curro Choice subject R1,065 a month. Workbooks, textbooks, stationery and excursions are billed separately.",
+      "notes": "Independent Curro school in Vanderbijlpark, Grade 1 to Grade 12; the 2027 letters list no Grade R. 2027 school fees are paid over 12 months, January to December. Grade 1 is R5,250 a month (R63,000 for the year), rising to R7,140 in Grade 5-7 and R8,710 a month in Grade 10-12. 'Registration' is the non-refundable enrolment fee: R4,000 for Grade 1-7 and R5,000 for Grade 8-12, payable on approval of the application. 5% off school fees if paid for 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Parents buy an e-learning device from Grade 4. School diary R130 once-off (from Grade 4), locker R70 a month, extra Curro Choice subject R1,065 a month (high school). Workbooks, textbooks, stationery and excursions are billed separately.",
       "sourceKind": "the school's 2027 fee letters",
       "byGrade": [
         {
@@ -15365,7 +15365,7 @@
     "lat": -25.7807,
     "lng": 28.3873,
     "website": "https://www.curro.co.za/",
-    "phone": "087 287 9381",
+    "phone": "087 287 9380",
     "email": null,
     "language": null,
     "emis": "700400435",
@@ -15393,7 +15393,7 @@
       "instalments": 12,
       "registration": 5670,
       "deposit": null,
-      "notes": "Curro Hazeldean high school, Hazeldean, Pretoria East, Grade 8 to Grade 12. 2027 school fees are paid over 12 months, January to December. Grade 8-10 is R10,050 a month (R120,600 for the year), Grade 11 R10,540 and Grade 12 R11,300 a month. 'Registration' is the non-refundable enrolment fee, R5,670, payable on approval of the application. 5% off school fees if paid for 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. All high school learners need an e-learning device bought by parents. Grade 12 extras where they apply: 8th IEB subject R1,800, Further Studies Mathematics R1,536, Further Studies English R1,535 (once-off). Workbooks, textbooks, stationery and excursions are billed separately.",
+      "notes": "Curro high school in Hazeldean, Pretoria East, Grade 8-12. 2027 school fees are paid over 12 months, January to December. Grade 8-10 is R10,050 a month (R120,600 for the year), Grade 11 R10,540 and Grade 12 R11,300 a month. 'Registration' is the non-refundable enrolment fee, R5,670, payable on approval of the application. 5% off if paid 12 months in advance, 2.5% for 6 months, up to 10% for siblings from the third child. Boarding is offered for Grade 8-12. All learners need an e-learning device bought by parents. Subject fees: Consumer Studies R315 and Visual Arts R390 a month (Grade 10-12); Accounting R430 once-off in each of Grade 10-12; Business Studies R430 once-off (Grade 12). Grade 12 extras where they apply: 8th IEB subject R1,800, Further Studies Maths R1,536, Further Studies English R1,535 (once-off). Workbooks, textbooks, stationery and excursions are billed separately.",
       "sourceKind": "the school's 2027 fee letters",
       "byGrade": [
         {
@@ -15430,6 +15430,22 @@
         "frequency": "yearly",
         "note": "Grade 12 (seven subjects): R1,040 a month over 10 months (February to November)",
         "applies": "Gr 12",
+        "included": false
+      },
+      {
+        "item": "Boarding fee",
+        "amount": 8590,
+        "frequency": "monthly",
+        "note": "Grade 8-12; R103,080 for the year; weekend stay-in R410 a weekend",
+        "applies": "boarders",
+        "included": false
+      },
+      {
+        "item": "Boarding enrolment fee",
+        "amount": 3405,
+        "frequency": "once",
+        "note": "Once-off",
+        "applies": "boarders",
         "included": false
       }
     ]
