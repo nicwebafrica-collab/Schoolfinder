@@ -16033,8 +16033,7 @@
         {
           "grade": "Gr 2-7",
           "yearly": 47200,
-          "monthly": 4720,
-          "instalments": 10
+          "monthly": null
         }
       ]
     },

@@ -5164,7 +5164,7 @@
       "instalments": 12,
       "registration": 5500,
       "deposit": null,
-      "notes": "Independent school, Grade 000 to Grade 12, 2027 fees. Basic tuition can be paid monthly (12 payments), quarterly (4 payments) or once a year; paying the year in full by 31 January 2027 gives 5% off tuition and aftercare (for example Grade 000-0 R68,058 instead of R71,640). Grade 12 is R123,310 a year, billed over 11 monthly payments of R11,210. A compulsory student enrichment fee is charged on top, from R600 a year (Grade 000-0) to R6,600 (Grade 12). New learners pay a R450 application fee and a R5,500 registration fee, both non-refundable. Sibling rebates on tuition: 5% for the 2nd child, 7.5% for the 3rd, 10% for the 4th. iPads, textbooks and stationery, therapists and elective extramurals are extra (no amounts printed). Three full calendar months' written notice is needed to withdraw.",
+      "notes": "Independent school, Grade 000 to Grade 12, 2027 fees. Basic tuition can be paid monthly (12 payments), quarterly (4 payments) or once a year; paying the year in full by 31 January 2027 gives 5% off tuition and aftercare (for example Grade 000-0 R68,058 instead of R71,640). Grade 12 is R123,310 a year, billed over 11 monthly payments of R11,210. A student enrichment fee is charged on top, from R600 a year (Grade 000-0) to R6,600 (Grade 12). New learners pay a R450 application fee and a R5,500 registration fee, both non-refundable. Sibling rebates on tuition: 5% for the 2nd child, 7.5% for the 3rd, 10% for the 4th. iPads, textbooks and stationery, therapists and elective extramurals are extra (no amounts printed). Three full calendar months' written notice is needed to withdraw.",
       "byGrade": [
         {
           "grade": "Gr 000-0",
@@ -5219,7 +5219,7 @@
         "item": "Student enrichment fee, Gr 000-0",
         "amount": 600,
         "frequency": "yearly",
-        "note": "Compulsory; can also be paid monthly or quarterly; no annual discount",
+        "note": "Charged per learner; can also be paid monthly or quarterly; no 5% or sibling discount",
         "applies": "Gr 000-0",
         "included": false
       },
@@ -5227,7 +5227,7 @@
         "item": "Student enrichment fee, Gr 1-4",
         "amount": 1440,
         "frequency": "yearly",
-        "note": "Compulsory; can also be paid monthly or quarterly; no annual discount",
+        "note": "Charged per learner; can also be paid monthly or quarterly; no 5% or sibling discount",
         "applies": "Gr 1-4",
         "included": false
       },
@@ -5235,7 +5235,7 @@
         "item": "Student enrichment fee, Gr 5-7",
         "amount": 4800,
         "frequency": "yearly",
-        "note": "Compulsory; can also be paid monthly or quarterly; no annual discount",
+        "note": "Charged per learner; can also be paid monthly or quarterly; no 5% or sibling discount",
         "applies": "Gr 5-7",
         "included": false
       },
@@ -5243,7 +5243,7 @@
         "item": "Student enrichment fee, Gr 8-11",
         "amount": 5400,
         "frequency": "yearly",
-        "note": "Compulsory; can also be paid monthly or quarterly; no annual discount",
+        "note": "Charged per learner; can also be paid monthly or quarterly; no 5% or sibling discount",
         "applies": "Gr 8-11",
         "included": false
       },
@@ -5251,7 +5251,7 @@
         "item": "Student enrichment fee, Gr 12",
         "amount": 6600,
         "frequency": "yearly",
-        "note": "Compulsory; can also be paid monthly or quarterly; no annual discount",
+        "note": "Charged per learner; can also be paid monthly or quarterly; no 5% or sibling discount",
         "applies": "Gr 12",
         "included": false
       },
