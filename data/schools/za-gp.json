@@ -15532,5 +15532,512 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "edenglen-primary-school",
+    "name": "Edenglen Primary School",
+    "type": "Public",
+    "phase": "Primary",
+    "grades": "Gr 1-7",
+    "area": "Edenglen",
+    "city": "Edenvale",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "69 Wagenaar Road, Edenglen, Edenvale",
+    "lat": -26.1326,
+    "lng": 28.1768,
+    "website": "https://www.edenglenprimary.co.za/",
+    "phone": "011 609 5206",
+    "email": null,
+    "language": null,
+    "emis": "700160408",
+    "country": "ZA",
+    "quintile": 5,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-12",
+    "sources": [
+      "https://www.edenglenprimary.co.za/_files/ugd/1550ac_d4bcad418b7f4a228626ee23f645c507.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 school fee letter",
+      "year": 2027,
+      "yearly": 31509.5,
+      "monthly": 2864.5,
+      "instalments": 11,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-charging public primary school, Grade 1 to Grade 7, Edenvale. 2027 school fees, approved at the governing body AGM on 5 November 2026: R31,509.50 per learner a year, paid as 11 equal instalments of R2,864.50 (January to November 2027). Paying the full year by 31 January 2027 gives a 10% early settlement discount (R28,358.55). New learners pay one month's school fees upfront (part of the year's fees, not an extra fee). Fee exemption applications open 1 February 2027 and close 26 February 2027.",
+      "byGrade": [
+        {
+          "grade": "Gr 1-7",
+          "yearly": 31509.5,
+          "monthly": 2864.5
+        }
+      ]
+    },
+    "hiddenCosts": []
+  },
+  {
+    "id": "benhale-academy",
+    "name": "Benhale Academy",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr RRR-12",
+    "area": "Parkhaven",
+    "city": "Boksburg",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "1095 Silver Wings Road and Atlas Road, Parkhaven, Boksburg",
+    "lat": -26.1338,
+    "lng": 28.2691,
+    "website": "https://www.benhaleacademy.com/",
+    "phone": "087 163 4444",
+    "email": null,
+    "language": null,
+    "emis": "700400991",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 1000,
+      "note": "Grade R-6, 12 monthly payments; R2,925 a term or R11,400 a year"
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-12",
+    "sources": [
+      "https://www.benhaleacademy.com/_files/ugd/6cb019_4ee5472b5c72477ca62f8b481776bfcd.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee structure",
+      "year": 2027,
+      "yearly": null,
+      "monthly": 4154,
+      "instalments": null,
+      "registration": 3850,
+      "deposit": null,
+      "notes": "Independent school, Grade RRR to Grade 12, Boksburg. 2027 tuition is R4,154 a month for Grade RRR to R (12 monthly payments), rising to R6,315 a month in Grade 12. Paying termly (4 payments) gives 2.5% off and paying the year by 1 January 2027 gives 5% off: Grade RRR-R R12,150 a term or R47,356 for the year, Grade 12 R18,471 a term or R71,991 for the year. Sibling rebates: 5% 2nd child, 7.5% 3rd, 10% 4th. Registration R3,850, non-refundable, payable on acceptance. Aftercare (Grade R-6) R1,000 a month. Exam board fees: Grade 10-11 R3,195 (by 31 Jan 2027), Grade 12 R9,585 (by 31 Mar 2027). An ad hoc application (including concessions) is R1,000. A device, textbooks, stationery, excursions, camps, extramurals and the matric jacket (paid in Grade 11) are extra; no amounts printed.",
+      "byGrade": [
+        {
+          "grade": "Gr RRR-R",
+          "yearly": null,
+          "monthly": 4154
+        },
+        {
+          "grade": "Gr 1-3",
+          "yearly": null,
+          "monthly": 4324
+        },
+        {
+          "grade": "Gr 4-6",
+          "yearly": null,
+          "monthly": 4440
+        },
+        {
+          "grade": "Gr 7-9",
+          "yearly": null,
+          "monthly": 5165
+        },
+        {
+          "grade": "Gr 10-11",
+          "yearly": null,
+          "monthly": 5336
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": null,
+          "monthly": 6315
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "PT levy",
+        "amount": 80,
+        "frequency": "monthly",
+        "note": "Printed as 'PT', per child per month",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Examination board fee, Gr 10-11",
+        "amount": 3195,
+        "frequency": "yearly",
+        "note": null,
+        "applies": "Gr 10-11",
+        "included": false
+      },
+      {
+        "item": "Examination board fee, Gr 12",
+        "amount": 9585,
+        "frequency": "yearly",
+        "note": null,
+        "applies": "Gr 12",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "elturion-independent-christian-school",
+    "name": "Elturion Independent Christian School",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Babies-Gr 10",
+    "area": "Hennopspark",
+    "city": "Centurion",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "256 Tipperary Road, Hennopspark, Centurion",
+    "lat": -25.8535,
+    "lng": 28.1644,
+    "website": "https://elturion.co.za/",
+    "phone": "012 654 6818",
+    "email": null,
+    "language": null,
+    "emis": "700400303",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": null,
+      "note": "Grade 1-9 listed at R1,000 (January to November); the sheet doesn't say per month for own learners; R150 full day, R100 half day"
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-12",
+    "sources": [
+      "https://elturion.co.za/wp-content/uploads/2026/11/School-Fees-2027.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee sheet",
+      "year": 2027,
+      "yearly": null,
+      "monthly": 4300,
+      "instalments": null,
+      "registration": 3000,
+      "deposit": null,
+      "notes": "Independent Christian school, babies to Grade 10, Hennopspark, Centurion. 2027 fees are paid monthly over 11 months: pre-school (babies to Grade RR) R4,300 including meals, primary school (Grade R-7) R5,760, Grade 8-9 R5,980, Grade 10 R6,240. Registration for new learners is R3,000, non-refundable. Educational levies apply per grade, but the sheet gives no amounts: ask the school. Aftercare for Grade 1-9 (January to November) is listed at R1,000 and for learners from other schools R1,200 x 11 months; daily aftercare R150 full day, R100 half day.",
+      "byGrade": [
+        {
+          "grade": "Babies-Gr RR",
+          "yearly": null,
+          "monthly": 4300
+        },
+        {
+          "grade": "Gr R-7",
+          "yearly": null,
+          "monthly": 5760
+        },
+        {
+          "grade": "Gr 8-9",
+          "yearly": null,
+          "monthly": 5980
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": null,
+          "monthly": 6240
+        }
+      ]
+    },
+    "hiddenCosts": []
+  },
+  {
+    "id": "assumption-convent",
+    "name": "Assumption Convent",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr 1-12",
+    "area": "Malvern East",
+    "city": "Germiston",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "Cnr Mullins Road and Pandora Road, Malvern East, Germiston",
+    "lat": -26.1988,
+    "lng": 28.122,
+    "website": "https://assumptionconvent.co.za/",
+    "phone": "011 616 5053",
+    "email": null,
+    "language": null,
+    "emis": "700160135",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-12",
+    "sources": [
+      "https://assumptionconvent.co.za/Portals/0/Documents/ASC-Fee-Structure-2027-V2.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee structure",
+      "year": 2027,
+      "yearly": 82300,
+      "monthly": 8230,
+      "instalments": 10,
+      "registration": 9000,
+      "deposit": null,
+      "notes": "Independent Catholic school, Grade 1 to Grade 12, Germiston (Baby Steps 2 Assumption pre-school has its own fees). 2027 school fees are paid over 10 months, January to October: Grade 1 R8,230 a month (R82,300 a year), rising to R14,640 a month (R146,400) in Grade 12. On top of fees: a capital levy of R4,510 per family (by end of March 2027), a security levy of R2,300 per family (by end of April 2027) and a per-learner education levy of R3,050 to R4,500 by grade (by end of January); the school's own total including levies is R92,985 for Grade 1. 'Registration' is the non-refundable enrolment fee of R9,000, payable on written acceptance. Discounts on fees only (not levies): 5% if paid in full by end of January 2027, 7.5% if paid in full by end of December 2026; 10% for a 2nd child and 50% for a 3rd child at the school at the same time.",
+      "byGrade": [
+        {
+          "grade": "Gr 1",
+          "yearly": 82300,
+          "monthly": 8230
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 84800,
+          "monthly": 8480
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 87100,
+          "monthly": 8710
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 89500,
+          "monthly": 8950
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 92200,
+          "monthly": 9220
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 94350,
+          "monthly": 9435
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 128900,
+          "monthly": 12890
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": 132600,
+          "monthly": 13260
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 135800,
+          "monthly": 13580
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 139400,
+          "monthly": 13940
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 143100,
+          "monthly": 14310
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 146400,
+          "monthly": 14640
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Capital levy",
+        "amount": 4510,
+        "frequency": "yearly",
+        "note": "Per family, not per child",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Security levy",
+        "amount": 2300,
+        "frequency": "yearly",
+        "note": "Per family, not per child",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Education levy, Gr 1",
+        "amount": 3875,
+        "frequency": "yearly",
+        "note": "Per learner",
+        "applies": "Gr 1",
+        "included": false
+      },
+      {
+        "item": "Education levy, Gr 2",
+        "amount": 3875,
+        "frequency": "yearly",
+        "note": "Per learner",
+        "applies": "Gr 2",
+        "included": false
+      },
+      {
+        "item": "Education levy, Gr 3",
+        "amount": 3765,
+        "frequency": "yearly",
+        "note": "Per learner",
+        "applies": "Gr 3",
+        "included": false
+      },
+      {
+        "item": "Education levy, Gr 4",
+        "amount": 3625,
+        "frequency": "yearly",
+        "note": "Per learner",
+        "applies": "Gr 4",
+        "included": false
+      },
+      {
+        "item": "Education levy, Gr 5",
+        "amount": 3560,
+        "frequency": "yearly",
+        "note": "Per learner",
+        "applies": "Gr 5",
+        "included": false
+      },
+      {
+        "item": "Education levy, Gr 6",
+        "amount": 3560,
+        "frequency": "yearly",
+        "note": "Per learner",
+        "applies": "Gr 6",
+        "included": false
+      },
+      {
+        "item": "Education levy, Gr 7",
+        "amount": 3560,
+        "frequency": "yearly",
+        "note": "Per learner",
+        "applies": "Gr 7",
+        "included": false
+      },
+      {
+        "item": "Education levy, Gr 8",
+        "amount": 3280,
+        "frequency": "yearly",
+        "note": "Per learner",
+        "applies": "Gr 8",
+        "included": false
+      },
+      {
+        "item": "Education levy, Gr 9",
+        "amount": 4500,
+        "frequency": "yearly",
+        "note": "Per learner",
+        "applies": "Gr 9",
+        "included": false
+      },
+      {
+        "item": "Education levy, Gr 10",
+        "amount": 3560,
+        "frequency": "yearly",
+        "note": "Per learner",
+        "applies": "Gr 10",
+        "included": false
+      },
+      {
+        "item": "Education levy, Gr 11",
+        "amount": 3535,
+        "frequency": "yearly",
+        "note": "Per learner",
+        "applies": "Gr 11",
+        "included": false
+      },
+      {
+        "item": "Education levy, Gr 12",
+        "amount": 3050,
+        "frequency": "yearly",
+        "note": "Per learner",
+        "applies": "Gr 12",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "bryandale-primary-school",
+    "name": "Bryandale Primary School",
+    "type": "Public",
+    "phase": "Primary",
+    "grades": "Gr 1-7",
+    "area": "Bryanston",
+    "city": "Johannesburg",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "191 Cumberland Avenue, Bryanston, Sandton",
+    "lat": -26.0507,
+    "lng": 28.0058,
+    "website": "https://bryandale.co.za/",
+    "phone": "011 706 6087",
+    "email": null,
+    "language": null,
+    "emis": "700150185",
+    "country": "ZA",
+    "quintile": 5,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-12",
+    "sources": [
+      "https://bryandale.co.za/wp-content/uploads/2026/11/2027-SCHOOL-FEES.pdf",
+      "https://bryandale.co.za/wp-content/uploads/2026/11/2027-fees-letter-for-website-SGB.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee schedule and fees letter",
+      "year": 2027,
+      "yearly": 47200,
+      "monthly": null,
+      "instalments": null,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-charging public primary school, Grade 1 to Grade 7, Bryanston. 2027 school fees are R47,200 per learner for all grades (approved at the AGM and budget meeting on 22 October 2026). Grade 1 learners and new Grade 2-7 learners pay R6,400 on acceptance (taken off the year's fee), then R40,800: either R38,400 in one discounted payment by 31 January 2027 or 10 monthly payments of R4,080 (January to October). Returning Grade 2-7 learners pay R44,800 in one discounted payment by 31 January 2027 or 10 monthly payments of R4,720. No levies or registration fee are listed.",
+      "byGrade": [
+        {
+          "grade": "Gr 1",
+          "yearly": 47200,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 2-7",
+          "yearly": 47200,
+          "monthly": 4720,
+          "instalments": 10
+        }
+      ]
+    },
+    "hiddenCosts": []
   }
 ]

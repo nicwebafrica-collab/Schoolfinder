@@ -10,7 +10,7 @@
       "short": "Eastern Cape",
       "file": "schools/za-ec.json",
       "rules": null,
-      "schoolCount": 18,
+      "schoolCount": 19,
       "updated": "2026-12",
       "ids": [
         "clarendon-park-primary-school",
@@ -30,7 +30,8 @@
         "victoria-park-high-school",
         "westering-primary-school",
         "jeffreys-bay-primary-school",
-        "merrifield-preparatory-school-and-college"
+        "merrifield-preparatory-school-and-college",
+        "queens-college-boys-high-school"
       ],
       "bounds": [
         -34.0513,
@@ -46,7 +47,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 161,
+      "schoolCount": 166,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -209,7 +210,12 @@
         "curro-roodeplaat",
         "curro-hazeldean-primary",
         "curro-hazeldean-high",
-        "curro-krugersdorp-high"
+        "curro-krugersdorp-high",
+        "edenglen-primary-school",
+        "benhale-academy",
+        "elturion-independent-christian-school",
+        "assumption-convent",
+        "bryandale-primary-school"
       ],
       "bounds": [
         -26.7360185101,
@@ -360,7 +366,7 @@
       "short": "Western Cape",
       "file": "schools/za-wc.json",
       "rules": null,
-      "schoolCount": 54,
+      "schoolCount": 57,
       "updated": "2026-12",
       "ids": [
         "bizweni-primary-school",
@@ -416,7 +422,10 @@
         "curro-somerset-west",
         "curro-hermanus",
         "curro-mossel-bay",
-        "meridian-pinehurst"
+        "meridian-pinehurst",
+        "rallim-preparatory",
+        "bellpark-primary-school",
+        "bishops"
       ],
       "bounds": [
         -34.4129,

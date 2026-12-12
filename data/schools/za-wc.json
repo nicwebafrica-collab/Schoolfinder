@@ -5120,5 +5120,293 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "rallim-preparatory",
+    "name": "Rallim Preparatory",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr 000-12",
+    "area": "Sunningdale",
+    "city": "Cape Town",
+    "province": "Western Cape",
+    "postcode": null,
+    "address": "9 Deerhurst Drive, Sunningdale",
+    "lat": -33.785,
+    "lng": 18.4867,
+    "website": "https://www.rallim.org.za/",
+    "phone": "021 001 9999",
+    "email": null,
+    "language": null,
+    "emis": "100000676",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 1200,
+      "note": "Grade 000-3, full day 12:30-18:00, 10 payments Feb-Nov; half day to 15:30 R700 a month; ad hoc R180 full day, R100 half day"
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-12",
+    "sources": [
+      "https://www.rallim.org.za/api/media/file/Rallim%20Fee%20Structure%202027.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee structure",
+      "year": 2027,
+      "yearly": 71640,
+      "monthly": 5970,
+      "instalments": 12,
+      "registration": 5500,
+      "deposit": null,
+      "notes": "Independent school, Grade 000 to Grade 12, 2027 fees. Basic tuition can be paid monthly (12 payments), quarterly (4 payments) or once a year; paying the year in full by 31 January 2027 gives 5% off tuition and aftercare (for example Grade 000-0 R68,058 instead of R71,640). Grade 12 is R123,310 a year, billed over 11 monthly payments of R11,210. A compulsory student enrichment fee is charged on top, from R600 a year (Grade 000-0) to R6,600 (Grade 12). New learners pay a R450 application fee and a R5,500 registration fee, both non-refundable. Sibling rebates on tuition: 5% for the 2nd child, 7.5% for the 3rd, 10% for the 4th. iPads, textbooks and stationery, therapists and elective extramurals are extra (no amounts printed). Three full calendar months' written notice is needed to withdraw.",
+      "byGrade": [
+        {
+          "grade": "Gr 000-0",
+          "yearly": 71640,
+          "monthly": 5970
+        },
+        {
+          "grade": "Gr 1-2",
+          "yearly": 88920,
+          "monthly": 7410
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 97680,
+          "monthly": 8140
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 102960,
+          "monthly": 8580
+        },
+        {
+          "grade": "Gr 5-6",
+          "yearly": 102960,
+          "monthly": 8580
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 103440,
+          "monthly": 8620
+        },
+        {
+          "grade": "Gr 8-9",
+          "yearly": 112560,
+          "monthly": 9380
+        },
+        {
+          "grade": "Gr 10-11",
+          "yearly": 123360,
+          "monthly": 10280
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 123310,
+          "monthly": 11210,
+          "instalments": 11
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Student enrichment fee, Gr 000-0",
+        "amount": 600,
+        "frequency": "yearly",
+        "note": "Compulsory; can also be paid monthly or quarterly; no annual discount",
+        "applies": "Gr 000-0",
+        "included": false
+      },
+      {
+        "item": "Student enrichment fee, Gr 1-4",
+        "amount": 1440,
+        "frequency": "yearly",
+        "note": "Compulsory; can also be paid monthly or quarterly; no annual discount",
+        "applies": "Gr 1-4",
+        "included": false
+      },
+      {
+        "item": "Student enrichment fee, Gr 5-7",
+        "amount": 4800,
+        "frequency": "yearly",
+        "note": "Compulsory; can also be paid monthly or quarterly; no annual discount",
+        "applies": "Gr 5-7",
+        "included": false
+      },
+      {
+        "item": "Student enrichment fee, Gr 8-11",
+        "amount": 5400,
+        "frequency": "yearly",
+        "note": "Compulsory; can also be paid monthly or quarterly; no annual discount",
+        "applies": "Gr 8-11",
+        "included": false
+      },
+      {
+        "item": "Student enrichment fee, Gr 12",
+        "amount": 6600,
+        "frequency": "yearly",
+        "note": "Compulsory; can also be paid monthly or quarterly; no annual discount",
+        "applies": "Gr 12",
+        "included": false
+      },
+      {
+        "item": "Application fee",
+        "amount": 450,
+        "frequency": "once",
+        "note": "Non-refundable",
+        "applies": "everyone",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "bellpark-primary-school",
+    "name": "Bellpark Primary School",
+    "type": "Public",
+    "phase": "Primary",
+    "grades": "Gr R-7",
+    "area": "Bellville",
+    "city": "Cape Town",
+    "province": "Western Cape",
+    "postcode": null,
+    "address": "Sandford Street, Bellville",
+    "lat": -33.8862,
+    "lng": 18.6412,
+    "website": "https://bellpark.co.za/",
+    "phone": "021 919 0002",
+    "email": null,
+    "language": null,
+    "emis": "101309206",
+    "country": "ZA",
+    "quintile": 5,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 1785,
+      "note": "Grade R R1,785 a month, Grade 1-7 R1,550 a month (10 payments); early care R380 a month"
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-12",
+    "sources": [
+      "https://bellpark.co.za/wp-content/uploads/2026/12/NEW-SPECIAL-CIRCULAR-FINANCE-SCHOOL-FEES-2027.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee circular",
+      "year": 2027,
+      "yearly": 18690,
+      "monthly": 1869,
+      "instalments": 10,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-charging public primary school, Grade R to Grade 7, Bellville. 2027 school fees per learner: Grade R R18,690 a year or R1,869 a month over 10 months; Grade 1-7 R16,630 a year or R1,663 a month over 10 months. Paying the year once-off before 10 February gives a lower amount: Grade R R17,755.50, Grade 1-7 R15,798.50. Aftercare 2027 (10 monthly payments): Grade R R1,785, Grade 1-7 R1,550, early care R380 a month. Fee exemption applications go to the school's finance office. No registration fee or levies are listed.",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": 18690,
+          "monthly": 1869
+        },
+        {
+          "grade": "Gr 1-7",
+          "yearly": 16630,
+          "monthly": 1663
+        }
+      ]
+    },
+    "hiddenCosts": []
+  },
+  {
+    "id": "bishops",
+    "name": "Bishops",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr N-12",
+    "area": "Rondebosch",
+    "city": "Cape Town",
+    "province": "Western Cape",
+    "postcode": null,
+    "address": "65 Camp Ground Road, Rondebosch",
+    "lat": -33.9639,
+    "lng": 18.4811,
+    "website": "https://www.bishops.org.za/",
+    "phone": "021 659 1000",
+    "email": null,
+    "language": null,
+    "emis": "105000876",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-12",
+    "sources": [
+      "https://bishopsdev.blob.core.windows.net/public-static-files/Admissions/documents/2027/FeeStructure2027.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee structure",
+      "year": 2027,
+      "yearly": 104800,
+      "monthly": null,
+      "instalments": null,
+      "registration": null,
+      "deposit": null,
+      "notes": "Independent school, Rondebosch: Pre-Preparatory (Grade N-2), Preparatory (Grade 3-7) and College (Grade 8-12, day and boarding). 2027 tuition per year: Grade N-2 R104,800, Grade 3-7 R184,500, Grade 8-12 R243,600, paid per term (Grade 8-11 R60,900; Grade 12 over 3 terms, R81,200) or by monthly debit order (the debit order amounts include a 2.6% surcharge, e.g. Grade N-2 R10,755; the sheet doesn't say how many payments except Grade 12, 7 instalments). Settling the year in advance gives a 3.5% rebate (e.g. R3,670 for Grade N-2, R8,525 for the College). College boarding is R175,800 a year extra. A voluntary capital levy of R6,000 a year (one per family, tax receipt given) and an Old Diocesan Union life membership fee per grade (no amount printed) are also listed.",
+      "byGrade": [
+        {
+          "grade": "Gr N-2",
+          "yearly": 104800,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 3-7",
+          "yearly": 184500,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 8-11",
+          "yearly": 243600,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 243600,
+          "monthly": null
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Boarding (College)",
+        "amount": 175800,
+        "frequency": "yearly",
+        "note": "Grade 8-12 boarders",
+        "applies": "boarders",
+        "included": false
+      },
+      {
+        "item": "Capital levy",
+        "amount": 6000,
+        "frequency": "yearly",
+        "note": "Voluntary, one per family",
+        "applies": "optional",
+        "included": false
+      }
+    ]
   }
 ]

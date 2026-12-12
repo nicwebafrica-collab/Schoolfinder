@@ -1479,5 +1479,67 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "queens-college-boys-high-school",
+    "name": "Queen's College Boys High School",
+    "type": "Public",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "area": "Top Town",
+    "city": "Queenstown",
+    "province": "Eastern Cape",
+    "postcode": null,
+    "address": "16 Berry Street, Top Town, Queenstown (Komani)",
+    "lat": -31.89,
+    "lng": 26.8762,
+    "website": "https://www.queenscollege.co.za/",
+    "phone": "045 839 4188",
+    "email": null,
+    "language": null,
+    "emis": "200600691",
+    "country": "ZA",
+    "quintile": 5,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-12",
+    "sources": [
+      "https://www.queenscollege.co.za/_files/ugd/272e3d_e158d7dfa13b4df1b72ff781db8176b1.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee schedule",
+      "year": 2027,
+      "yearly": 59000,
+      "monthly": 5900,
+      "instalments": 10,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-charging public boys' high school in Queenstown (Komani), with a hostel. 2027 school fees: R59,000 a year paid before the end of January, or R14,750 a term (first week of each term), or R5,900 a month for 10 months (January to October), or R5,364 a month for 11 months (January to November). Hostel fees 2027: R80,475 a year, R20,120 a term, R8,048 a month (10 months) or R7,316 (11 months). New boys pay a deposit on acceptance of R2,500 plus R14,750 by 30 September 2027 (day scholars, R17,250 in all) or R2,500 plus R35,470 (boarders, R37,970, also covering laundry bags); the sheet doesn't say whether this counts towards the year's fees, so ask the school. A full term's notice is needed to leave the hostel.",
+      "byGrade": [
+        {
+          "grade": "Gr 8-12",
+          "yearly": 59000,
+          "monthly": 5900
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Hostel (boarding)",
+        "amount": 80475,
+        "frequency": "yearly",
+        "note": "Or R20,120 a term, R8,048 a month (10) or R7,316 (11)",
+        "applies": "boarders",
+        "included": false
+      }
+    ]
   }
 ]
