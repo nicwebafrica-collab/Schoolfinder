@@ -47,7 +47,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 166,
+      "schoolCount": 169,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -215,7 +215,10 @@
         "benhale-academy",
         "elturion-independent-christian-school",
         "assumption-convent",
-        "bryandale-primary-school"
+        "bryandale-primary-school",
+        "kingsmead-college",
+        "maranatha-christian-school",
+        "alberview-primary-school"
       ],
       "bounds": [
         -26.7360185101,
@@ -231,7 +234,7 @@
       "short": "KZN",
       "file": "schools/za-kzn.json",
       "rules": "rules/za-kzn.json",
-      "schoolCount": 78,
+      "schoolCount": 80,
       "updated": "2026-12",
       "ids": [
         "waterfall-preparatory",
@@ -311,7 +314,9 @@
         "kainon-primary-school",
         "manor-gardens-primary-school",
         "curro-salt-rock",
-        "grantleigh-school"
+        "grantleigh-school",
+        "southcity-christian-schools",
+        "st-annes-college"
       ],
       "bounds": [
         -30.8726,
@@ -327,17 +332,18 @@
       "short": "Limpopo",
       "file": "schools/za-lp.json",
       "rules": null,
-      "schoolCount": 2,
+      "schoolCount": 3,
       "updated": "2026-12",
       "ids": [
         "cradle-academy",
-        "lord-milner-school"
+        "lord-milner-school",
+        "southern-cross-schools"
       ],
       "bounds": [
         -24.9552,
         28.4126,
-        -24.7131,
-        28.537
+        -24.3602,
+        30.9475
       ]
     },
     {
@@ -366,7 +372,7 @@
       "short": "Western Cape",
       "file": "schools/za-wc.json",
       "rules": null,
-      "schoolCount": 57,
+      "schoolCount": 59,
       "updated": "2026-12",
       "ids": [
         "bizweni-primary-school",
@@ -425,7 +431,9 @@
         "meridian-pinehurst",
         "rallim-preparatory",
         "bellpark-primary-school",
-        "bishops"
+        "bishops",
+        "simon-s-town-school",
+        "somerset-house-preparatory"
       ],
       "bounds": [
         -34.4129,

@@ -5408,5 +5408,180 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "simon-s-town-school",
+    "name": "Simon's Town School",
+    "type": "Public",
+    "phase": "Combined",
+    "grades": "Gr R-12",
+    "area": "Simon's Town",
+    "city": "Cape Town",
+    "province": "Western Cape",
+    "postcode": null,
+    "address": "Harrington Road, Simon's Town",
+    "lat": -34.1969,
+    "lng": 18.4457,
+    "website": "https://simonstownschool.co.za/",
+    "phone": "021 786 1056",
+    "email": null,
+    "language": null,
+    "emis": "104312245",
+    "country": "ZA",
+    "quintile": 5,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://simonstownschool.co.za/wp-content/uploads/2026/12/Simons-Town-School-Fees-2027.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 school fees notice",
+      "year": 2027,
+      "yearly": 12000,
+      "monthly": 1200,
+      "instalments": 10,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-charging public school, Grade R to Grade 12, Simon's Town. 2027 school fees per year by phase: Foundation Phase (Grade R-3) R12,000, Intersen Phase (Grade 4-6) R14,000, GET Phase (Grade 7-9) R16,000, FET Phase (Grade 10-12) R18,000. Pay monthly over 10 months (February to November), per term in advance (February, April, July, October) or once a year. Paying the year in full before 31 December 2026 gives 12.5% off; before the end of February 2027, 10% off. No levies, registration or other fees are listed on the notice.",
+      "byGrade": [
+        {
+          "grade": "Gr R-3",
+          "yearly": 12000,
+          "monthly": 1200
+        },
+        {
+          "grade": "Gr 4-6",
+          "yearly": 14000,
+          "monthly": 1400
+        },
+        {
+          "grade": "Gr 7-9",
+          "yearly": 16000,
+          "monthly": 1600
+        },
+        {
+          "grade": "Gr 10-12",
+          "yearly": 18000,
+          "monthly": 1800
+        }
+      ]
+    },
+    "hiddenCosts": []
+  },
+  {
+    "id": "somerset-house-preparatory",
+    "name": "Somerset House Preparatory",
+    "type": "Private",
+    "phase": "Primary",
+    "grades": "Gr 000-7",
+    "area": "Somerset West",
+    "city": "Somerset West",
+    "province": "Western Cape",
+    "postcode": null,
+    "address": "Drama Street, Somerset West",
+    "lat": -34.0787,
+    "lng": 18.8578,
+    "website": "https://www.somersethouse.co.za/",
+    "phone": "021 851 7164",
+    "email": null,
+    "language": null,
+    "emis": "110000841",
+    "country": "ZA",
+    "quintile": 5,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://www.somersethouse.co.za/pdfs/Long-Term%20Documents/2026%20Files/Somerset%20House%20Fee%20Schedule%202027.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee schedule",
+      "year": 2027,
+      "yearly": 74120,
+      "monthly": 7412,
+      "instalments": 10,
+      "registration": 8000,
+      "deposit": null,
+      "notes": "Independent preparatory school, Grade 000 to Grade 7, Somerset West. 2027 total annual fee from R74,120 (Grade 000) to R137,930 (Grade 7), paid by debit order in 10 equal monthly instalments, or in full by 31 January 2027 for a 3.5% rebate (e.g. Grade 000 R71,526). The schedule says the total annual fee covers academic tuition and sport, grade-specific camps and outings, and refreshments and lunch. It also prints aftercare until 18:00 and a R1,000 annual registration fee, but the layout doesn't show clearly which grades these apply to, so they are not added here. New pupils pay a R500 application fee and a non-refundable placement fee of R8,000 per child once a place is offered. Not included: private music lessons, learning support, grade-specific stationery, printing, online subscriptions, text and workbooks. 10% off for the youngest of three siblings.",
+      "byGrade": [
+        {
+          "grade": "Gr 000",
+          "yearly": 74120,
+          "monthly": 7412
+        },
+        {
+          "grade": "Gr 00",
+          "yearly": 75790,
+          "monthly": 7579
+        },
+        {
+          "grade": "Gr R",
+          "yearly": 77570,
+          "monthly": 7757
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": 108810,
+          "monthly": 10881
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 108860,
+          "monthly": 10886
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 131040,
+          "monthly": 13104
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 133090,
+          "monthly": 13309
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 134790,
+          "monthly": 13479
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 134870,
+          "monthly": 13487
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 137930,
+          "monthly": 13793
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Application fee",
+        "amount": 500,
+        "frequency": "once",
+        "note": "Paid with the application",
+        "applies": "everyone",
+        "included": false
+      }
+    ]
   }
 ]

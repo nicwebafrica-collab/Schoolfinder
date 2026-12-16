@@ -127,5 +127,149 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "southern-cross-schools",
+    "name": "Southern Cross Schools",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Earth Tots-Gr 12",
+    "area": "Hoedspruit",
+    "city": "Hoedspruit",
+    "province": "Limpopo",
+    "postcode": null,
+    "address": "Raptors View Wildlife Estate, Hoedspruit",
+    "lat": -24.3602,
+    "lng": 30.9475,
+    "website": "https://thescschools.com/",
+    "phone": "015 793 0590",
+    "email": null,
+    "language": null,
+    "emis": "994402203",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": null,
+      "note": "Pre-school and Grade 1-4: R30 an hour"
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://thescschools.com/wp-content/uploads/2026/11/SCS-Tuition-and-Boarding-Fees-2027.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 tuition and boarding fees",
+      "year": 2027,
+      "yearly": 55661,
+      "monthly": 4638,
+      "instalments": 12,
+      "registration": 4000,
+      "deposit": null,
+      "notes": "Independent school, Earth Tots (pre-school) to Grade 12, with boarding, Raptor's View near Hoedspruit. 2027 tuition per year from R55,661 (Earth Tots) to R108,504 (Grade 12), paid over 12 months (Grade 12: 10 months, January to October) or once a year: 5% off if paid by 31 December 2026, 4% off by 31 January 2027. The school's monthly amounts are rounded, so 12 payments can differ from the yearly fee by a few rand. New pupils pay a R750 registration fee with the application and an enrolment fee on acceptance (R4,000 pre-school and Grade R, R6,000 Grade 1-3, R8,000 Grade 4-7, R10,000 Grade 8-11). Grade 12 IEB exam fee R6,410 extra. Not in the fees: stationery, workbooks, textbooks, aftercare (R30 an hour), field trips, outings, IBT and Olympiad fees.",
+      "byGrade": [
+        {
+          "grade": "Earth Tots",
+          "yearly": 55661,
+          "monthly": 4638,
+          "registration": 4000
+        },
+        {
+          "grade": "Gr 000-00",
+          "yearly": 64778,
+          "monthly": 5398,
+          "registration": 4000
+        },
+        {
+          "grade": "Gr R",
+          "yearly": 72482,
+          "monthly": 6040,
+          "registration": 4000
+        },
+        {
+          "grade": "Gr 1-3",
+          "yearly": 84808,
+          "monthly": 7067,
+          "registration": 6000
+        },
+        {
+          "grade": "Gr 4-5",
+          "yearly": 95722,
+          "monthly": 7977,
+          "registration": 8000
+        },
+        {
+          "grade": "Gr 6-7",
+          "yearly": 102463,
+          "monthly": 8539,
+          "registration": 8000
+        },
+        {
+          "grade": "Gr 8-9",
+          "yearly": 104040,
+          "monthly": 8670,
+          "registration": 10000
+        },
+        {
+          "grade": "Gr 10-11",
+          "yearly": 107813,
+          "monthly": 8984,
+          "registration": 10000
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 108504,
+          "monthly": 10850,
+          "instalments": 10
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Registration fee (with the application)",
+        "amount": 750,
+        "frequency": "once",
+        "note": "Paid when the application forms are handed in",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "IEB NSC exam fee (Grade 12)",
+        "amount": 6410,
+        "frequency": "yearly",
+        "note": "Not in the tuition; R641 is added to each of the 10 monthly payments",
+        "applies": "Gr 12",
+        "included": false
+      },
+      {
+        "item": "Boarding, full (Grade 6-12)",
+        "amount": 134132,
+        "frequency": "yearly",
+        "note": "Monthly R11,178 x 12 (Grade 12: R13,413 x 10); weekly boarding R95,808 a year; R10,000 bed fee on acceptance into boarding",
+        "applies": "boarders",
+        "included": false
+      },
+      {
+        "item": "Boarding bed fee",
+        "amount": 10000,
+        "frequency": "once",
+        "note": "Paid on acceptance into boarding",
+        "applies": "boarders",
+        "included": false
+      },
+      {
+        "item": "Special Day Fund (pre-school)",
+        "amount": 275,
+        "frequency": "once",
+        "note": "Pre-school",
+        "applies": "some",
+        "included": false
+      }
+    ]
   }
 ]

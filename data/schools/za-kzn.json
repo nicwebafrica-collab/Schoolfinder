@@ -8996,5 +8996,180 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "southcity-christian-schools",
+    "name": "Southcity Christian Schools",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr 000-12",
+    "area": "Izotsha",
+    "city": "Port Shepstone",
+    "province": "KwaZulu-Natal",
+    "postcode": null,
+    "address": "Izotsha, Hibiscus Coast",
+    "lat": -30.785,
+    "lng": 30.3896,
+    "website": "https://school.southcity.org.za/",
+    "phone": "039 314 9470",
+    "email": null,
+    "language": null,
+    "emis": "500142635",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://school.southcity.org.za/wp-content/uploads/2026/11/Fee-Agreement-2027-Website.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee agreement",
+      "year": 2027,
+      "yearly": 49020,
+      "monthly": 4085,
+      "instalments": 12,
+      "registration": 1000,
+      "deposit": null,
+      "notes": "Independent Christian school, Grade 000 to Grade 12, Izotsha near Port Shepstone. 2027 fees per year from R49,020 (Grade 000/00) to R98,200 (Grade 12). Fees are paid monthly by debit order over 12 months (Grade 12 over 10 months), quarterly in advance (2.5% off the term's fees) or in full: 8% off if paid before 7 January, 4% off before 31 January. New pupils pay a R500 application fee and a R1,000 registration fee on acceptance, both non-refundable. Not in the fees (no amounts printed): outings and camps, reader fees and photocopied notes, textbooks, workbooks and stationery, IEB levies (Grade 12 exams; benchmark tests in Grade 3, 6, 9, 10 and 11), cookie days and Olympiads, and an entertainment and/or capital development levy.",
+      "byGrade": [
+        {
+          "grade": "Gr 000/00",
+          "yearly": 49020,
+          "monthly": 4085
+        },
+        {
+          "grade": "Gr 0-3",
+          "yearly": 64320,
+          "monthly": 5360
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 66000,
+          "monthly": 5500
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 66240,
+          "monthly": 5520
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 68880,
+          "monthly": 5740
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 69240,
+          "monthly": 5770
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": 85020,
+          "monthly": 7085
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 95640,
+          "monthly": 7970
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 97560,
+          "monthly": 8130
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 98100,
+          "monthly": 8175
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 98200,
+          "monthly": 9820,
+          "instalments": 10
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Application fee",
+        "amount": 500,
+        "frequency": "once",
+        "note": "Non-refundable, per pupil, paid with the application",
+        "applies": "everyone",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "st-annes-college",
+    "name": "St Anne's College",
+    "type": "Private",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "area": "Hilton",
+    "city": "Hilton",
+    "province": "KwaZulu-Natal",
+    "postcode": null,
+    "address": "Hilton Avenue, Hilton",
+    "lat": -29.5591,
+    "lng": 30.2993,
+    "website": "https://stannes.co.za/",
+    "phone": "033 343 6100",
+    "email": null,
+    "language": null,
+    "emis": "500274947",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://stannes.co.za/wp-content/uploads/2026/11/2027-Fee-Schedule.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee schedule",
+      "year": 2027,
+      "yearly": 191880,
+      "monthly": null,
+      "instalments": null,
+      "registration": 47970,
+      "deposit": null,
+      "notes": "Independent girls' boarding and day school, Grade 8 to Grade 12, Hilton. 2027 day-scholar tuition is R191,880 a year (R47,970 a term); boarding and tuition together are R355,820 a year (R88,955 a term). Fees cover all compulsory curriculum activities and the Grade 12 IEB fee; the school says it charges no extra levies. Pay monthly by debit order over 11 months (amount not printed), per term, or once a year (2.5% off if paid by 8 January 2027). A once-off, non-refundable enrolment fee equal to one term's fees is paid on acceptance: R47,970 for day scholars, R88,955 for boarders. Not in the fees: books, uniforms, stationery, textbooks, personal printing, music lessons (from R263 for 30 minutes), private coaching, doctor's fees and medicines, and Grade 10-12 balls and dances. Non-resident parents pay a refundable one-term deposit.",
+      "byGrade": [
+        {
+          "grade": "Gr 8-12",
+          "yearly": 191880,
+          "monthly": null
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Boarding (on top of tuition)",
+        "amount": 163940,
+        "frequency": "yearly",
+        "note": "The sheet prints boarding and tuition together: R355,820 a year (R88,955 a term); minus day tuition R191,880 = R163,940. Boarders' enrolment fee is R88,955",
+        "applies": "boarders",
+        "included": false
+      }
+    ]
   }
 ]

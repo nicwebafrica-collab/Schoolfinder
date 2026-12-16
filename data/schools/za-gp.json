@@ -16038,5 +16038,262 @@
       ]
     },
     "hiddenCosts": []
+  },
+  {
+    "id": "kingsmead-college",
+    "name": "Kingsmead College",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr 000-12",
+    "area": "Melrose",
+    "city": "Johannesburg",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "132 Oxford Road, Melrose",
+    "lat": -26.1453,
+    "lng": 28.0448,
+    "website": "https://kingsmead.co.za/",
+    "phone": "011 731 7300",
+    "email": null,
+    "language": null,
+    "emis": "700150748",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://kingsmead.co.za/wp-content/uploads/2026/10/2027-Fee-Schedule-Oct-2026.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 schedule of fees (7 October 2026)",
+      "year": 2027,
+      "yearly": 97260,
+      "monthly": null,
+      "instalments": null,
+      "registration": 10000,
+      "deposit": null,
+      "notes": "Independent girls' school, Grade 000 to Grade 12, Melrose, Johannesburg. 2027 tuition per year from R97,260 (Grade 000) to R221,025 (Grade 10-12), due on the first day of each term (3 terms). Paying the year in advance costs less, e.g. Grade 000 R91,425 before 31 December 2026 or R92,395 before 31 January 2027. Monthly payment is only considered on application. On top: a development levy of R9,560 per student and a PTA levy of R370, both charged in Term 1. New pupils pay a R570 application fee and a non-refundable securing fee on acceptance: R10,000 for Grade 000 and 00 (no increase when moving to Grade 0), R25,000 for Grade 0 and up. Not in the fees: IEB exam fees (Grade 12), stationery, textbooks and private music lessons. A sibling discount applies to the third sibling.",
+      "byGrade": [
+        {
+          "grade": "Gr 000",
+          "yearly": 97260,
+          "monthly": null,
+          "registration": 10000
+        },
+        {
+          "grade": "Gr 00",
+          "yearly": 104460,
+          "monthly": null,
+          "registration": 10000
+        },
+        {
+          "grade": "Gr 0-2",
+          "yearly": 128445,
+          "monthly": null,
+          "registration": 25000
+        },
+        {
+          "grade": "Gr 3-4",
+          "yearly": 150135,
+          "monthly": null,
+          "registration": 25000
+        },
+        {
+          "grade": "Gr 5-7",
+          "yearly": 180240,
+          "monthly": null,
+          "registration": 25000
+        },
+        {
+          "grade": "Gr 8-9",
+          "yearly": 197385,
+          "monthly": null,
+          "registration": 25000
+        },
+        {
+          "grade": "Gr 10-12",
+          "yearly": 221025,
+          "monthly": null,
+          "registration": 25000
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Development levy",
+        "amount": 9560,
+        "frequency": "yearly",
+        "note": "Per student, charged in Term 1",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "PTA levy",
+        "amount": 370,
+        "frequency": "yearly",
+        "note": "Charged in Term 1",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Application fee",
+        "amount": 570,
+        "frequency": "once",
+        "note": "Non-refundable, all new applications",
+        "applies": "everyone",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "maranatha-christian-school",
+    "name": "Maranatha Christian School",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr RRR-12",
+    "area": "Kempton Park",
+    "city": "Kempton Park",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "Corner Dann Street and Veld Street, Kempton Park",
+    "lat": -26.071,
+    "lng": 28.2462,
+    "website": "https://maranathaschool.co.za/",
+    "phone": "011 972 2920",
+    "email": null,
+    "language": null,
+    "emis": "700261727",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://maranathaschool.co.za/wp-content/uploads/2026/09/School-fees-2027-NEW.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee schedule",
+      "year": 2027,
+      "yearly": null,
+      "monthly": 3500,
+      "instalments": null,
+      "registration": 4000,
+      "deposit": null,
+      "notes": "Independent Christian school, Grade RRR to Grade 12, Kempton Park. 2027 fees can be paid over 12 months (January to December), e.g. Grade RRR & RR R3,500 a month up to Grade 10-11 R7,500, or over 11 months (January to November) at a higher monthly amount (Grade RRR & RR R3,818 up to Grade 12 R8,435). Grade 12 is shown only on the 11-month plan. Paying the year up front gives 5% off: R39,900 (Grade RRR & RR) to R88,146 (Grade 12). Siblings: the first sibling pays 5% less and the 2nd and 3rd siblings 10% less. New learners pay a once-off, non-refundable registration fee of R4,000. No levies are listed on the schedule.",
+      "byGrade": [
+        {
+          "grade": "Gr RRR-RR",
+          "yearly": null,
+          "monthly": 3500
+        },
+        {
+          "grade": "Gr R",
+          "yearly": null,
+          "monthly": 4500
+        },
+        {
+          "grade": "Gr 1-3",
+          "yearly": null,
+          "monthly": 5900
+        },
+        {
+          "grade": "Gr 4-7",
+          "yearly": null,
+          "monthly": 6000
+        },
+        {
+          "grade": "Gr 8-9",
+          "yearly": null,
+          "monthly": 7300
+        },
+        {
+          "grade": "Gr 10-11",
+          "yearly": null,
+          "monthly": 7500
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": null,
+          "monthly": 8435,
+          "instalments": 11
+        }
+      ]
+    },
+    "hiddenCosts": []
+  },
+  {
+    "id": "alberview-primary-school",
+    "name": "Alberview Primary School",
+    "type": "Public",
+    "phase": "Primary",
+    "grades": "Gr R-7",
+    "area": "Randhart",
+    "city": "Alberton",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "1 Phantom Street, Randhart, Alberton",
+    "lat": -26.2824,
+    "lng": 28.1143,
+    "website": "https://alberview.co.za/",
+    "phone": "011 907 2639",
+    "email": null,
+    "language": null,
+    "emis": "700340117",
+    "country": "ZA",
+    "quintile": 5,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-16",
+    "sources": [
+      "https://alberview.co.za/wp-content/uploads/2026/11/06112026-2027-SCHOOL-FEES.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 school fees letter (6 November 2026)",
+      "year": 2027,
+      "yearly": 36098.78,
+      "monthly": 3008.23,
+      "instalments": 12,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-charging public primary school, Grade R to Grade 7, Randhart, Alberton. 2027 school fees for Grade 1-7 are R22,198.16 per learner a year (approved at the AGM on 5 November 2026), paid as 12 monthly payments of R1,849.85 (January to December). Paying in full gives a discount: 10% by 31 December 2026 (R19,978.35), 8% by 31 January 2027 (R20,422.31), 5% by 28 February 2027 (R21,088.26). Parents can apply for a fee exemption under the national regulations. Grade R is run by the school's non-profit organisation: R36,098.78 a year, or 12 monthly payments of R3,008.23; no exemptions or subsidies for Grade R.",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": 36098.78,
+          "monthly": 3008.23
+        },
+        {
+          "grade": "Gr 1-7",
+          "yearly": 22198.16,
+          "monthly": 1849.85
+        }
+      ]
+    },
+    "hiddenCosts": []
   }
 ]
