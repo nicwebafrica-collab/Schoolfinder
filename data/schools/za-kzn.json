@@ -9164,9 +9164,9 @@
     "hiddenCosts": [
       {
         "item": "Boarding (on top of tuition)",
-        "amount": 163940,
+        "amount": null,
         "frequency": "yearly",
-        "note": "The sheet prints boarding and tuition together: R355,820 a year (R88,955 a term); minus day tuition R191,880 = R163,940. Boarders' enrolment fee is R88,955",
+        "note": "The school prints boarding and tuition together: R355,820 a year (R88,955 a term), against day tuition of R191,880. Boarders' enrolment fee is R88,955.",
         "applies": "boarders",
         "included": false
       }
