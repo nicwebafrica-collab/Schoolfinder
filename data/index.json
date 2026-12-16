@@ -332,18 +332,17 @@
       "short": "Limpopo",
       "file": "schools/za-lp.json",
       "rules": null,
-      "schoolCount": 3,
+      "schoolCount": 2,
       "updated": "2026-12",
       "ids": [
         "cradle-academy",
-        "lord-milner-school",
-        "southern-cross-schools"
+        "lord-milner-school"
       ],
       "bounds": [
         -24.9552,
         28.4126,
-        -24.3602,
-        30.9475
+        -24.7131,
+        28.537
       ]
     },
     {
