@@ -47,7 +47,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 170,
+      "schoolCount": 169,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -218,8 +218,7 @@
         "bryandale-primary-school",
         "kingsmead-college",
         "maranatha-christian-school",
-        "alberview-primary-school",
-        "poplar-academy"
+        "alberview-primary-school"
       ],
       "bounds": [
         -26.7360185101,
