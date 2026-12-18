@@ -11935,7 +11935,7 @@
       "instalments": null,
       "registration": 76370,
       "deposit": null,
-      "notes": "Independent boys' high school (Forms 1-5, Grades 8-12) with boarding. 2027 tuition R229,110 a year (includes morning tea and lunch for day scholars); R217,655 if paid in full by 18 December 2026 or R223,382 by 15 January 2027. Or pay termly (R76,370 a term) or by debit order: R23,369 x 10 months, or for matrics R29,212 x 8 months; debit orders include a 2% fee, so the monthly total is more than R229,110. Boarding and tuition R402,941 a year (R41,100 x 10 months, matrics R51,375 x 8). New boys pay a non-refundable enrolment levy of R76,370 (day) or R109,640 (boarders), and a R850 application fee. A compulsory term levy applies by Form (see extra costs). House levy: amount not printed in the text we read.",
+      "notes": "Independent boys' high school (Forms 1-5, Grades 8-12) with boarding. 2027 tuition R229,110 a year (includes morning tea and lunch for day scholars); R217,655 if paid in full by 18 December 2026 or R223,382 by 15 January 2027. Or pay termly (R76,370 a term) or by debit order: R23,369 x 10 months, or for matrics R29,212 x 8 months; debit orders include a 2% fee, so the monthly total is more than R229,110. Boarding and tuition R402,941 a year (R41,100 x 10 months, matrics R51,375 x 8). New boys pay a non-refundable enrolment levy of R76,370 (day) or R109,640 (boarders), and a R850 application fee. A compulsory term levy applies by Form (see extra costs). A compulsory House levy is charged termly (amount not printed).",
       "byGrade": [
         {
           "grade": "Gr 8-11",
@@ -12002,7 +12002,7 @@
         "item": "Academic computer support levy (Form 1-3)",
         "amount": 1050,
         "frequency": "yearly",
-        "note": "Applies to some learners; the text we read is cut off before saying which",
+        "note": "Only learners who receive computer-based academic support",
         "applies": "some",
         "included": false
       },
@@ -12010,7 +12010,7 @@
         "item": "Academic computer support levy (Form 4-5)",
         "amount": 1550,
         "frequency": "yearly",
-        "note": "Applies to some learners; the text we read is cut off before saying which",
+        "note": "Only learners who receive computer-based academic support",
         "applies": "some",
         "included": false
       },
@@ -12021,6 +12021,14 @@
         "note": "Only learners taking Information Technology or CAT",
         "applies": "some",
         "included": false
+      },
+      {
+        "item": "House levy",
+        "amount": null,
+        "frequency": "per term",
+        "applies": "everyone",
+        "included": false,
+        "note": "Compulsory, charged termly by each House; amount not printed on the fee schedule"
       }
     ]
   },
@@ -16390,7 +16398,7 @@
     "city": "Kempton Park",
     "province": "Gauteng",
     "postcode": null,
-    "address": "30, Fiskaal Street, Glen Marais, Kempton Park, Kempton Park",
+    "address": "30 Fiskaal Street, Glen Marais, Kempton Park",
     "lat": -26.0762,
     "lng": 28.2445,
     "website": "https://www.futurewings.co.za/",
@@ -16460,6 +16468,14 @@
         "note": "Learners already at the school",
         "applies": "some",
         "included": false
+      },
+      {
+        "item": "Curriculum fee (Gr 1-3)",
+        "amount": null,
+        "frequency": "yearly",
+        "applies": "Gr 1-3",
+        "included": false,
+        "note": "R1,000 printed; the sheet doesn't say how often it is charged"
       }
     ]
   },
@@ -16473,7 +16489,7 @@
     "city": "Pretoria",
     "province": "Gauteng",
     "postcode": null,
-    "address": "242, Calvyn Street, Silverton, Pretoria, Pretoria",
+    "address": "242 Calvyn Street, Silverton, Pretoria",
     "lat": -25.7303,
     "lng": 28.3033,
     "website": "https://limelightacademy.co.za/",
@@ -16505,7 +16521,7 @@
       "instalments": 11,
       "registration": 2500,
       "deposit": null,
-      "notes": "Independent combined school, Silverton, Pretoria. 2027 tuition by phase: Gr R-3 R2,520 a month (R27,720 a year), Gr 4-6 R2,640 (R29,040), Gr 7-9 R2,820 (R31,020), Gr 10-11 R3,200 (R35,200), all paid over 11 months (Jan-Nov) on or before the 3rd of each month. Gr 12 pays R3,520 a month over 10 months (Jan-Oct) for R35,200. A lower yearly amount is printed for payment on or before the 31st (R26,334 Gr R-3 up to R33,440 Gr 10-12); the month is cut off in the text we read so we do not state the date. A registration/re-registration fee of R2,500 applies (non-refundable on approval of the application). No levies are printed. ATM cash deposits cost R65 handling.",
+      "notes": "Independent combined school, Silverton, Pretoria. 2027 tuition by phase: Gr R-3 R2,520 a month (R27,720 a year), Gr 4-6 R2,640 (R29,040), Gr 7-9 R2,820 (R31,020), Gr 10-11 R3,200 (R35,200), all paid over 11 months (Jan-Nov) on or before the 3rd of each month. Gr 12 pays R3,520 a month over 10 months (Jan-Oct) for R35,200. A lower yearly amount is printed for payment on or before the 31st (R26,334 Gr R-3 up to R33,440 Gr 10-12); the sheet prints 'on or before the 31st 2027' without a month: ask the school. A registration/re-registration fee of R2,500 applies (non-refundable on approval of the application). No levies are printed. ATM cash deposits cost R65 handling.",
       "byGrade": [
         {
           "grade": "Gr R-3",

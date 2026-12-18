@@ -5668,12 +5668,12 @@
     "name": "Milnerton Primary School",
     "type": "Public",
     "phase": "Primary",
-    "grades": null,
+    "grades": "Gr 1-7",
     "area": "Milnerton",
     "city": "Cape Town",
     "province": "Western Cape",
     "postcode": null,
-    "address": "Zastron Road Milnerton 7441",
+    "address": "Zastron Road, Milnerton 7441",
     "lat": -33.8739,
     "lng": 18.4988,
     "website": "https://milnertonprimary.co.za/",
@@ -5706,10 +5706,10 @@
       "instalments": 10,
       "registration": null,
       "deposit": null,
-      "notes": "Public (fee-charging) primary school, Milnerton. The sheet prints one fee per learner and does not list grades. 2027 school fees R31,400 a year, payable in full on the first day of school, or R3,140 a month over 10 months (1 Feb to 1 Nov) for parents who cannot pay up front. The sheet also prints early-payment discounts (R2,512 off, pay R28,888; R1,570 off, pay R29,830) but their dates are printed as 2025 and 2026, so we do not state them. Optional aftercare is R9,500 a year (R950 x 10 months) and music R9,000 a year (R900 x 10 months). Parents who cannot pay in full may apply for a partial exemption. No registration fee or levies are printed.",
+      "notes": "Public (fee-charging) primary school, Milnerton. Grade 1 to Grade 7 (no Grade R class). One fee per learner. 2027 school fees R31,400 a year, payable in full on the first day of school, or R3,140 a month over 10 months (1 Feb to 1 Nov) for parents who cannot pay up front. The sheet also prints early-payment discounts (R2,512 off, pay R28,888; R1,570 off, pay R29,830) but on this 2027 sheet their dates are printed as 31 Dec 2025 and 31 Jan 2026: ask the school. Optional aftercare is R9,500 a year (R950 x 10 months) and music R9,000 a year (R900 x 10 months). Parents who cannot pay in full may apply for a partial exemption. No registration fee or levies are printed.",
       "byGrade": [
         {
-          "grade": "All grades",
+          "grade": "Gr 1-7",
           "yearly": 31400,
           "monthly": 3140
         }
@@ -5768,7 +5768,7 @@
       "instalments": null,
       "registration": null,
       "deposit": null,
-      "notes": "Independent school, Little Oaks to Gr 12, Knysna. The sheet prints a monthly fee (11 months), a termly fee and an 'annual discounted fee', but no full annual fee, so we show monthly only. Gr 000: R4,850 a month (R13,337 a term); discounted annual R50,949 (our sum 11 x R4,850 = R53,350). Gr 12: R15,620 a month; discounted annual R164,088. Tuition includes aftercare, afternoon co-curriculars and compulsory outings and camps (not the Gr 10 Odyssey). Placement fee on acceptance, once-off, per family, set by the oldest child: Little Oaks R5,000, Prep R7,500, College R15,000; the sheet text does not tie these to grades, so no registration is shown. Sibling rebate on tuition: 5% second child, 15% third. Interest of 2% a month is charged on overdue accounts.",
+      "notes": "Independent school, Little Oaks to Gr 12, Knysna. The sheet prints a monthly fee (11 months), a termly fee and an 'annual discounted fee', but no full annual fee, so only the monthly fee is shown. Gr 000: R4,850 a month (R13,337 a term); discounted annual R50,949. Gr 12: R15,620 a month; discounted annual R164,088. Tuition includes aftercare, afternoon co-curriculars and compulsory outings and camps (not the Gr 10 Odyssey). Placement fee on acceptance, once-off, per family, set by the oldest child: Little Oaks R5,000, Prep R7,500, College R15,000; set by the phase of the oldest child on entry. Sibling rebate on tuition: 5% second child, 15% third, 30% for additional children. Interest of 2% a month is charged on overdue accounts.",
       "byGrade": [
         {
           "grade": "Gr 000",
@@ -5891,15 +5891,15 @@
         "item": "School bus (Keurbooms)",
         "amount": 1740,
         "frequency": "monthly",
-        "note": "Return trip; also R4,785 a term, or R18,279 a year if paid before 1 Jan 2027",
+        "note": "Return trip; also R4,785 a term, or R18,279 a year if paid before 1 Jan 2027. One-way: the fee is revised accordingly",
         "applies": "some",
         "included": false
       },
       {
-        "item": "School bus (route ending 'Community Hall')",
+        "item": "School bus (Plettenberg Bay)",
         "amount": 1625,
         "frequency": "monthly",
-        "note": "Route name is cut off in the text we read; also R4,468 a term",
+        "note": "Return trip; also R4,468 a term, or R17,071 a year if paid before 1 Jan 2027. One-way: the fee is revised accordingly",
         "applies": "some",
         "included": false
       },
@@ -5907,7 +5907,7 @@
         "item": "School bus (Harkerville)",
         "amount": 1290,
         "frequency": "monthly",
-        "note": "Return trip; also R3,547 a term",
+        "note": "Return trip; also R3,547 a term. One-way: the fee is revised accordingly",
         "applies": "some",
         "included": false
       }
@@ -5955,7 +5955,7 @@
       "instalments": null,
       "registration": 3950,
       "deposit": null,
-      "notes": "Independent college for Gr 10-12, Rosebank, Cape Town. 2027 fees: Gr 10 R83,000, Gr 11 R88,000, Gr 12 R93,000. The text we read does not label these 'per year'; we treat them as the yearly fee because local students pay in 10 monthly instalments (the monthly amount is not printed) and foreign students in 3 instalments (on registration, 1 March, 1 July). New students pay a R3,950 registration fee; returning students do not. Part-time matric is charged per subject (e.g. R19,000 English Home Language, R21,000 Mathematics, R17,000 other subjects), and part-time Gr 11 R15,000 per subject. Visual Art is R400 a month extra.",
+      "notes": "Independent college for Gr 10-12, Rosebank, Cape Town. 2027 fees: Gr 10 R83,000, Gr 11 R88,000, Gr 12 R93,000. Local students pay these in 10 monthly instalments (the monthly amount is not printed) and foreign students in 3 instalments (on registration, 1 March, 1 July). New students pay a R3,950 registration fee; returning students do not. Part-time matric is charged per subject (e.g. R19,000 English Home Language, R21,000 Mathematics, R17,000 other subjects), and part-time Gr 11 R15,000 per subject. Visual Art is R400 a month extra.",
       "byGrade": [
         {
           "grade": "Gr 10",
