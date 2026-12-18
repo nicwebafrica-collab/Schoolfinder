@@ -214,43 +214,58 @@
       "monthly": null
     },
     "sports": [],
-    "lastChecked": "2026-11-12",
+    "lastChecked": "2026-12-18",
     "sources": [
-      "https://www.collegiatehigh.co.za/uploads/files/School-Fee-Structure-2026-with-EFT-details.pdf"
+      "https://www.collegiatehigh.co.za/uploads/files/School-Fee-Structure-2027-with-EFT-details.pdf"
     ],
     "fees": {
-      "year": 2026,
-      "yearly": 57156,
-      "monthly": 5196,
+      "sourceKind": "the school's 2027 fee structure",
+      "year": 2027,
+      "yearly": 61271,
+      "monthly": 5570,
+      "instalments": 11,
       "registration": 5000,
       "deposit": null,
-      "instalments": 11,
-      "notes": "Public girls' high school with a hostel. 2026 school fees R57,156 a year, or R5,196 a month for 11 months (January to November, debit order). Pay the year before 28 February 2026 and the fee is R51,440. New learners pay a R50 application administration fee and a R5,000 admission orientation registration fee. Hostel is extra: R87,000 a year for Grades 8-11 (R78,300 if paid before 28 February 2026) or R21,750 a term; Grade 12 R87,000 (R78,300) or R29,000 before each of the first 3 terms. Hostel leavers in Grades 8-11 who don't give the required notice pay a penalty equal to three months' fees (no rand amount printed). Music (instrument hire or practical music) is R480 a month for 10 months, R1,200 a term or R4,800 a year. Hospitality/Consumer Studies (Food) R550 a year.",
-      "sourceKind": "the school's 2026 fee schedule"
+      "notes": "Public girls' high school with a hostel. 2027 school fees R61,271 a year, or R5,570 a month for 11 months. Pay the year before 28 February 2027 and the fee is R55,144. New learners pay a R50 application administration fee and a R5,000 admission orientation registration fee. Hostel is extra: R93,960 a year for Grades 8-11 (R84,564 if paid before 28 February 2027) or R23,490 before each term; Grade 12 R93,960 (R84,564) or R31,320 before each of the first 3 terms. Hostel leavers in Grades 8-11 who don't give three months' notice pay a penalty equal to three months' fees. Music (instrument hire or practical music) is R510 a month for 10 months, R1,275 a term or R5,100 a year. Hospitality/Consumer Studies (Food) R600 a year, due by 28 February 2027.",
+      "byGrade": [
+        {
+          "grade": "Gr 8-12",
+          "yearly": 61271,
+          "monthly": 5570
+        }
+      ]
     },
     "hiddenCosts": [
       {
         "item": "Hostel fees",
-        "amount": 87000,
+        "amount": 93960,
         "frequency": "yearly",
-        "note": "Grades 8-11 and Grade 12; also R21,750 a term (Gr 8-11) or R29,000 for 3 terms (Gr 12); R78,300 if paid before 28 February 2026",
+        "note": "Grades 8-11 and Grade 12; also R23,490 before each term (Gr 8-11) or R31,320 before each of the first 3 terms (Gr 12); R84,564 if paid before 28 February 2027",
         "applies": "boarders",
         "included": false
       },
       {
         "item": "Music instrument hire or practical music",
-        "amount": 4800,
+        "amount": 5100,
         "frequency": "yearly",
-        "note": "Only for learners taking music; also R1,200 a term or R480 a month for 10 months",
+        "note": "Only for learners taking music; also R1,275 a term or R510 a month for 10 months",
         "applies": "some",
         "included": false
       },
       {
         "item": "Hospitality/Consumer Studies (Food) subject fee",
-        "amount": 550,
+        "amount": 600,
         "frequency": "yearly",
-        "note": "Only for learners taking the subject; due by 28 February 2026",
+        "note": "Only for learners taking the subject; due by 28 February 2027",
         "applies": "some",
+        "included": false
+      },
+      {
+        "item": "Application administration fee",
+        "amount": 50,
+        "frequency": "once",
+        "note": "New learners, paid when applying",
+        "applies": "everyone",
         "included": false
       }
     ]

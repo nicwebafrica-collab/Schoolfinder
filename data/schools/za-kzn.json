@@ -3841,136 +3841,137 @@
     "aftercare": {
       "available": true,
       "monthly": null,
-      "note": "Gr RRR to Gr 7: R42 a day, at most R1,900 a term"
+      "note": "Prep (incl. Eppies): R44 a day, at most R2,000 a term"
     },
     "transport": {
       "available": null,
       "monthly": null
     },
     "sports": [],
-    "lastChecked": "2026-11-04",
+    "lastChecked": "2026-12-18",
     "sources": [
-      "https://epworth.co.za/wp-content/uploads/2025/09/Epworth-Fee-Structure-2026.pdf"
+      "https://epworth.co.za/wp-content/uploads/2026/09/Epworth-Prep-School-Fees-and-Financial-Information-2027.pdf",
+      "https://epworth.co.za/wp-content/uploads/2026/09/Epworth-High-School-Fees-and-Financial-Information-2027.pdf"
     ],
     "fees": {
-      "year": 2026,
-      "yearly": 62689,
-      "monthly": 5699,
-      "registration": 800,
-      "deposit": 5280,
+      "sourceKind": "the school's 2027 Prep and High School fee documents",
+      "year": 2027,
+      "yearly": 66836,
+      "monthly": 6076,
       "instalments": 11,
-      "notes": "Independent school from Gr RRR to Gr 12. Yearly totals include tuition, a general-purpose levy (per pupil) and a R8,140 development levy that is charged per family, not per child, so a second child costs less than the table total. Gr RRR shown; Gr 8 is R174,240 a year (R15,840 x 11). Paid by debit order monthly over 11 months. 'Registration' is the non-refundable R800 application fee. 'Deposit' is the non-refundable acceptance fee of 10% of the annual tuition (R5,280 for Gr RRR, R15,180 for Gr 8; boarders also pay 10% of the boarding fee). Pupils from outside South Africa pay a R2,500 yearly surcharge and a deposit of two terms' fees. Discounts: 6.5% if paid in full before 30 Nov 2025, 3.5% before 31 Dec 2025; 10% off tuition for the second and later siblings in Gr 1-12. Uniform, transport, Parents' Association levies and extras like music are not priced.",
+      "registration": null,
+      "deposit": null,
+      "notes": "Independent school, Gr RRR to Gr 12 (Prep and High documents). Yearly figures are the printed totals including tuition and all levies (tuition + general-purpose levy + R8,745 development levy), paid as 11 monthly debit orders or termly. Gr RRR shown; Gr 8 is R186,527 (R16,957 x 11). Boarding (Prep from Gr 5, and High) is extra: R154,800 a year. Application fee R900 once. The once-off acceptance fee differs: Prep 10% of annual tuition (our sum Gr RRR R5,623), High day girls R32,000, boarders R47,500, Prep pupils moving up R16,000 (includes a laptop), so no single registration is shown. Discounts: 6.5% if paid in full before 30 Nov 2026, 3.5% before 31 Dec 2026; 10% off tuition for 2nd and later siblings (Gr 1-12). Non-SA residents pay R2,500 a year plus a refundable deposit of two terms' fees. Uniform, transport and extras are not priced.",
       "byGrade": [
         {
           "grade": "Gr RRR",
-          "yearly": 62689,
-          "monthly": 5699
+          "yearly": 66836,
+          "monthly": 6076
         },
         {
           "grade": "Gr RR",
-          "yearly": 62689,
-          "monthly": 5699
+          "yearly": 66836,
+          "monthly": 6076
         },
         {
           "grade": "Gr R",
-          "yearly": 67870,
-          "monthly": 6170
+          "yearly": 72325,
+          "monthly": 6575
         },
         {
           "grade": "Gr 1-2",
-          "yearly": 102520,
-          "monthly": 9320
+          "yearly": 109252,
+          "monthly": 9932
         },
         {
           "grade": "Gr 3-4",
-          "yearly": 121880,
-          "monthly": 11080
+          "yearly": 129833,
+          "monthly": 11803
         },
         {
           "grade": "Gr 5",
-          "yearly": 124080,
-          "monthly": 11280
+          "yearly": 132165,
+          "monthly": 12015
         },
         {
           "grade": "Gr 6",
-          "yearly": 147730,
-          "monthly": 13430
+          "yearly": 157355,
+          "monthly": 14305
         },
         {
           "grade": "Gr 7",
-          "yearly": 149600,
-          "monthly": 13600
+          "yearly": 159346,
+          "monthly": 14486
         },
         {
           "grade": "Gr 8",
-          "yearly": 174240,
-          "monthly": 15840
+          "yearly": 186527,
+          "monthly": 16957
         },
         {
           "grade": "Gr 9",
-          "yearly": 181500,
-          "monthly": 16500
+          "yearly": 193259,
+          "monthly": 17569
         },
         {
           "grade": "Gr 10",
-          "yearly": 174240,
-          "monthly": 15840
+          "yearly": 185570,
+          "monthly": 16870
         },
         {
           "grade": "Gr 11-12",
-          "yearly": 176440,
-          "monthly": 16040
+          "yearly": 187902,
+          "monthly": 17082
         }
-      ],
-      "sourceKind": "the school's own 2026 fee structure"
+      ]
     },
     "hiddenCosts": [
       {
-        "item": "General-purpose levy",
-        "amount": null,
+        "item": "Application fee",
+        "amount": 900,
+        "frequency": "once",
+        "note": "Payable once when applying",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Development levy",
+        "amount": 8745,
         "frequency": "yearly",
-        "note": "Already inside the yearly totals. Covers accident insurance, IEB exams, Prep stationery, some textbooks, grade outings and overnight tours, Gr 10 Vogue Ball and Matric Dance",
+        "note": "Already inside the yearly totals",
         "applies": "everyone",
         "included": true
       },
       {
-        "item": "Boarding (Gr 6-12)",
-        "amount": 144000,
+        "item": "General-purpose levy",
+        "amount": null,
         "frequency": "yearly",
-        "note": "On top of the day fee; total boarder fee e.g. R318,240 for Gr 8 (R28,931 x 11)",
+        "note": "Already inside the yearly totals; amount differs by grade (R1,859 to R22,847). Covers items such as grade outings and tours, sporting transport and, in High, Wi-Fi, the Grade 10 Vogue Ball and Matric Dance",
+        "applies": "everyone",
+        "included": true
+      },
+      {
+        "item": "Boarding",
+        "amount": 154800,
+        "frequency": "yearly",
+        "note": "On top of the day fee; Prep boarding from Gr 5 (R14,073 a month over 11 months); High boarders pay e.g. R31,030 a month in Gr 8",
         "applies": "boarders",
         "included": false
       },
       {
-        "item": "Lunch (Gr 1-7)",
-        "amount": 1900,
-        "frequency": "per term",
-        "note": "Ordered per term",
-        "applies": "some",
-        "included": false
-      },
-      {
-        "item": "Non-resident surcharge",
+        "item": "Non-South African resident / foreign currency surcharge",
         "amount": 2500,
         "frequency": "yearly",
-        "note": "Only pupils living outside South Africa, or local parents paying in foreign currency",
+        "note": "Only pupils from outside South Africa (see the school's wording); a refundable deposit of two terms' fees is also required",
         "applies": "some",
         "included": false
       },
       {
-        "item": "Grade 8 laptop",
-        "amount": null,
-        "frequency": "once",
-        "note": "Compulsory from 2027; amount to be announced in August of the year before",
-        "applies": "Gr 8",
-        "included": false
-      },
-      {
-        "item": "Uniform, transport, Parents' Association levy, music and other extras",
-        "amount": null,
+        "item": "Admin fee for accounts not on debit order",
+        "amount": 6000,
         "frequency": "yearly",
-        "note": "Not priced in the fee document",
-        "applies": "everyone",
+        "note": "Only if the account is not on debit order",
+        "applies": "some",
         "included": false
       }
     ]
@@ -4187,43 +4188,43 @@
       "monthly": null
     },
     "sports": [],
-    "lastChecked": "2026-11-10",
+    "lastChecked": "2026-12-18",
     "sources": [
-      "https://bwprep.co.za/files/14/uploads/files/2026-fee-summary.pdf"
+      "https://bwprep.co.za/files/14/uploads/files/2027-fee-summary.pdf"
     ],
     "fees": {
-      "year": 2026,
-      "yearly": 32000,
-      "monthly": 2900,
+      "sourceKind": "the school's 2027 fee summary",
+      "year": 2027,
+      "yearly": 33900,
+      "monthly": 3090,
+      "instalments": null,
       "registration": null,
       "deposit": null,
-      "instalments": 10,
-      "notes": "Fee-paying public school, Grade RR to Grade 3. Includes a R3,000 registration fee paid each year; the rest is 4 x R7,250 a term or 10 x R2,900 a month (Gr R: R8,000 / R3,200). R27,800 (Gr R R30,800) if paid in full by 27 February, after the registration fee. Uniform, stationery and outings are not priced on the fee summary.",
+      "notes": "Fee-paying public school, Grade RR to Grade 3. 2027 annual fee R33,900 (Gr R R36,900), which includes a R3,000 confirmation fee shown on every grade row. After that fee the balance is paid as 4 x R7,725 a term or monthly at R3,090 (Gr R: R8,475 a term / R3,390 a month); our sum: R33,900 - R3,000 = R30,900 = 10 x R3,090. The sheet also prints R29,700 (Gr R R32,700) as the amount 'after discount & conf. fee' (the discount date is not in the text we read). Uniform, stationery and outings are not priced on the fee summary.",
       "byGrade": [
         {
           "grade": "Gr RR",
-          "yearly": 32000,
-          "monthly": 2900
+          "yearly": 33900,
+          "monthly": 3090
         },
         {
           "grade": "Gr R",
-          "yearly": 35000,
-          "monthly": 3200
+          "yearly": 36900,
+          "monthly": 3390
         },
         {
           "grade": "Gr 1-3",
-          "yearly": 32000,
-          "monthly": 2900
+          "yearly": 33900,
+          "monthly": 3090
         }
-      ],
-      "sourceKind": "the school's 2026 fee summary"
+      ]
     },
     "hiddenCosts": [
       {
-        "item": "Registration fee (inside the yearly fee)",
+        "item": "Confirmation fee (inside the yearly fee)",
         "amount": 3000,
         "frequency": "yearly",
-        "note": "Every child pays it every year; already part of the R32,000 / R35,000",
+        "note": "Shown on every grade row; already part of the R33,900 / R36,900",
         "applies": "everyone",
         "included": true
       },

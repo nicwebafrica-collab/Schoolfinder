@@ -11923,21 +11923,106 @@
       "monthly": null
     },
     "sports": [],
-    "lastChecked": "2026-11-15",
+    "lastChecked": "2026-12-18",
     "sources": [
-      "https://stalbanscollege.com/wp-content/uploads/2026-School-fees-Schedule.pdf"
+      "https://stalbanscollege.com/wp-content/uploads/2027-Fee-Schedule-FINAL.docx-1-1.pdf"
     ],
     "fees": {
-      "year": 2026,
-      "yearly": 214120,
-      "monthly": 21840,
-      "registration": 71375,
-      "deposit": null,
+      "sourceKind": "the school's 2027 fee schedule (28 October 2026)",
+      "year": 2027,
+      "yearly": 229110,
+      "monthly": 23369,
       "instalments": null,
-      "notes": "Independent boys' high school (Forms 1-5, Grades 8-12) with boarding. 2026 tuition R214,120 a year (includes morning tea and lunch for day scholars); 4% off if paid in full by 19 December 2025 (R205,560) or 2.5% off by 16 January 2026 (R208,770). Or pay termly (R71,375 a term) or by debit order: R21,840 x 10 months, or for matrics R27,300 x 8 months. Boarding and tuition R376,580 a year. New boys pay a non-refundable enrolment levy of R71,375 (day) or R109,640 (boarders), less for later entry, and a R800 application fee. These are 2026 fees; the 2027 schedule is not out yet.",
-      "sourceKind": "the school's 2026 fee schedule (read from the page picture; the PDF's own text scrambles the table)"
+      "registration": 76370,
+      "deposit": null,
+      "notes": "Independent boys' high school (Forms 1-5, Grades 8-12) with boarding. 2027 tuition R229,110 a year (includes morning tea and lunch for day scholars); R217,655 if paid in full by 18 December 2026 or R223,382 by 15 January 2027. Or pay termly (R76,370 a term) or by debit order: R23,369 x 10 months, or for matrics R29,212 x 8 months; debit orders include a 2% fee, so the monthly total is more than R229,110. Boarding and tuition R402,941 a year (R41,100 x 10 months, matrics R51,375 x 8). New boys pay a non-refundable enrolment levy of R76,370 (day) or R109,640 (boarders), and a R850 application fee. A compulsory term levy applies by Form (see extra costs). House levy: amount not printed in the text we read.",
+      "byGrade": [
+        {
+          "grade": "Gr 8-11",
+          "yearly": 229110,
+          "monthly": 23369
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 229110,
+          "monthly": 29212
+        }
+      ]
     },
-    "hiddenCosts": []
+    "hiddenCosts": [
+      {
+        "item": "Application fee",
+        "amount": 850,
+        "frequency": "once",
+        "note": "Non-refundable, all applicants",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Term levy (Form 1 / Gr 8)",
+        "amount": 2290,
+        "frequency": "per term",
+        "note": "Compulsory, ancillary costs; set by Form",
+        "applies": "Gr 8",
+        "included": false
+      },
+      {
+        "item": "Term levy (Form 2-4 / Gr 9-11)",
+        "amount": 1795,
+        "frequency": "per term",
+        "note": "Compulsory, set by Form",
+        "applies": "Gr 9-11",
+        "included": false
+      },
+      {
+        "item": "Term levy (Form 5 / Gr 12)",
+        "amount": 1885,
+        "frequency": "per term",
+        "note": "Compulsory, set by Form",
+        "applies": "Gr 12",
+        "included": false
+      },
+      {
+        "item": "Drama levy",
+        "amount": 600,
+        "frequency": "yearly",
+        "note": "Compulsory for learners taking Drama (theatre visits)",
+        "applies": "some",
+        "included": false
+      },
+      {
+        "item": "Academic support levy",
+        "amount": 320,
+        "frequency": "per term",
+        "note": "Only learners receiving academic support",
+        "applies": "some",
+        "included": false
+      },
+      {
+        "item": "Academic computer support levy (Form 1-3)",
+        "amount": 1050,
+        "frequency": "yearly",
+        "note": "Applies to some learners; the text we read is cut off before saying which",
+        "applies": "some",
+        "included": false
+      },
+      {
+        "item": "Academic computer support levy (Form 4-5)",
+        "amount": 1550,
+        "frequency": "yearly",
+        "note": "Applies to some learners; the text we read is cut off before saying which",
+        "applies": "some",
+        "included": false
+      },
+      {
+        "item": "IT and CAT levy",
+        "amount": 1452,
+        "frequency": "yearly",
+        "note": "Only learners taking Information Technology or CAT",
+        "applies": "some",
+        "included": false
+      }
+    ]
   },
   {
     "type": "Private",
@@ -16290,6 +16375,167 @@
           "grade": "Gr 1-7",
           "yearly": 22198.16,
           "monthly": 1849.85
+        }
+      ]
+    },
+    "hiddenCosts": []
+  },
+  {
+    "id": "future-wings-academy",
+    "name": "Future Wings Academy",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr R-10",
+    "area": "Kempton Park",
+    "city": "Kempton Park",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "30, Fiskaal Street, Glen Marais, Kempton Park, Kempton Park",
+    "lat": -26.0762,
+    "lng": 28.2445,
+    "website": "https://www.futurewings.co.za/",
+    "phone": null,
+    "email": null,
+    "language": null,
+    "emis": "700401244",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": null,
+      "note": "R1,600 'over 12 months'; the sheet does not say if this is monthly or a total"
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://www.futurewings.co.za/wp-content/themes/futurewings/assets/docs/Future-Wings-Fees-2027.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 financial structure (14 October 2026)",
+      "year": 2027,
+      "yearly": null,
+      "monthly": 4455,
+      "instalments": null,
+      "registration": 4800,
+      "deposit": null,
+      "notes": "Independent school for learners with special educational needs, Gr R to Gr 10, Kempton Park. 2027 school fees are monthly over 12 months: Gr R R4,455, Gr 1-2 R5,430, Gr 3 R5,580, Gr 4-6 R5,640, Gr 7-10 R5,877. New learners pay a non-refundable enrolment fee of R4,800 when enrolling; learners already at the school pay a R900 re-enrolment fee. Discounts: 5% off if paid before 31 January 2027; 2.5% if paid in two 50% instalments (before 31 Jan and 30 June 2027); 2.5% sibling discount on the monthly fee. Gr 1-3 pay a R1,000 curriculum fee (how often is not printed); Gr 4-11 parents buy textbooks. Aftercare is printed as R1,600 'over 12 months' (not clear if per month or in total).",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": null,
+          "monthly": 4455
+        },
+        {
+          "grade": "Gr 1-2",
+          "yearly": null,
+          "monthly": 5430
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": null,
+          "monthly": 5580
+        },
+        {
+          "grade": "Gr 4-6",
+          "yearly": null,
+          "monthly": 5640
+        },
+        {
+          "grade": "Gr 7-10",
+          "yearly": null,
+          "monthly": 5877
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Re-enrolment fee",
+        "amount": 900,
+        "frequency": "yearly",
+        "note": "Learners already at the school",
+        "applies": "some",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "limelight-academy",
+    "name": "Limelight Academy",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr R-12",
+    "area": "Pretoria",
+    "city": "Pretoria",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "242, Calvyn Street, Silverton, Pretoria, Pretoria",
+    "lat": -25.7303,
+    "lng": 28.3033,
+    "website": "https://limelightacademy.co.za/",
+    "phone": null,
+    "email": null,
+    "language": null,
+    "emis": "700401333",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-18",
+    "sources": [
+      "https://limelightacademy.co.za/documents/limelight-school-fees-2027.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee structure",
+      "year": 2027,
+      "yearly": 27720,
+      "monthly": 2520,
+      "instalments": 11,
+      "registration": 2500,
+      "deposit": null,
+      "notes": "Independent combined school, Silverton, Pretoria. 2027 tuition by phase: Gr R-3 R2,520 a month (R27,720 a year), Gr 4-6 R2,640 (R29,040), Gr 7-9 R2,820 (R31,020), Gr 10-11 R3,200 (R35,200), all paid over 11 months (Jan-Nov) on or before the 3rd of each month. Gr 12 pays R3,520 a month over 10 months (Jan-Oct) for R35,200. A lower yearly amount is printed for payment on or before the 31st (R26,334 Gr R-3 up to R33,440 Gr 10-12); the month is cut off in the text we read so we do not state the date. A registration/re-registration fee of R2,500 applies (non-refundable on approval of the application). No levies are printed. ATM cash deposits cost R65 handling.",
+      "byGrade": [
+        {
+          "grade": "Gr R-3",
+          "yearly": 27720,
+          "monthly": 2520,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 4-6",
+          "yearly": 29040,
+          "monthly": 2640,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 7-9",
+          "yearly": 31020,
+          "monthly": 2820,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 10-11",
+          "yearly": 35200,
+          "monthly": 3200,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 35200,
+          "monthly": 3520,
+          "instalments": 10
         }
       ]
     },
