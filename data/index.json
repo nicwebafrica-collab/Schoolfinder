@@ -47,7 +47,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 171,
+      "schoolCount": 172,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -220,7 +220,8 @@
         "maranatha-christian-school",
         "alberview-primary-school",
         "future-wings-academy",
-        "limelight-academy"
+        "limelight-academy",
+        "st-andrews-school-for-girls"
       ],
       "bounds": [
         -26.7360185101,
@@ -373,7 +374,7 @@
       "short": "Western Cape",
       "file": "schools/za-wc.json",
       "rules": null,
-      "schoolCount": 63,
+      "schoolCount": 64,
       "updated": "2026-12",
       "ids": [
         "bizweni-primary-school",
@@ -438,7 +439,8 @@
         "llandudno-primary-school",
         "milnerton-primary-school",
         "oakhill-school",
-        "rosebank-progress-college"
+        "rosebank-progress-college",
+        "sun-valley-primary-school"
       ],
       "bounds": [
         -34.4129,

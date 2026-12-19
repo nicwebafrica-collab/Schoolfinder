@@ -5984,5 +5984,64 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "sun-valley-primary-school",
+    "name": "Sun Valley Primary School",
+    "type": "Public",
+    "phase": "Primary",
+    "grades": "Gr R-7",
+    "area": "Sun Valley",
+    "city": "Cape Town",
+    "province": "Western Cape",
+    "postcode": null,
+    "address": "Brigantine Avenue Sun Valley 7975",
+    "lat": -34.1215,
+    "lng": 18.398,
+    "website": "https://www.sunvalleyprimary.co.za/",
+    "phone": "021 785 2722",
+    "email": null,
+    "language": null,
+    "emis": "104309347",
+    "country": "ZA",
+    "quintile": 5,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 700,
+      "note": "Homebase 2pm-4pm R700 a month (R8,400 a year); 2pm-6pm R1,500 a month (R18,000 a year); 12 months"
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-19",
+    "sources": [
+      "https://www.sunvalleyprimary.co.za/wp-content/uploads/2026/12/Fee-Structure-2027.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee structure",
+      "year": 2027,
+      "yearly": 40480,
+      "monthly": 3680,
+      "instalments": 11,
+      "registration": null,
+      "deposit": null,
+      "notes": "Public (fee-charging) primary school, Sun Valley, Cape Town. 2027 school fees are the same for Grade R (Sunbird Pre-Primary) and Grades 1-7: R40,480 a year, R10,120 a term, or R3,680 a month over 11 months. Paying the full year early gets a discount: 7% (R37,646.40) if paid on or before December 2026, 5% (R38,456) if paid on or before January 2027. No sibling discount. Pre-Grade R (Sunbirdies) is R41,800 a year (R3,800 x 11). Optional Homebase aftercare: 2pm to 4pm R700 a month (R8,400 a year), 2pm to 6pm R1,500 a month (R18,000 a year), over 12 months.",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": 40480,
+          "monthly": 3680
+        },
+        {
+          "grade": "Gr 1-7",
+          "yearly": 40480,
+          "monthly": 3680
+        }
+      ]
+    },
+    "hiddenCosts": []
   }
 ]

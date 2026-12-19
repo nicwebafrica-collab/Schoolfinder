@@ -4722,69 +4722,53 @@
       "monthly": null
     },
     "sports": [],
-    "lastChecked": "2026-11-12",
+    "lastChecked": "2026-12-19",
     "sources": [
-      "https://glenoaks.org.za/wp-content/uploads/2025/10/Glenoaks-School-Fee-Structure-2026.pdf"
+      "https://glenoaks.org.za/wp-content/uploads/2026/11/Glenoaks-School-Fee-Structure-2027.pdf"
     ],
     "fees": {
-      "year": 2026,
-      "yearly": 225600,
+      "year": 2027,
+      "yearly": 246000,
       "monthly": null,
       "instalments": null,
       "registration": 17500,
       "deposit": null,
-      "notes": "Independent school for learners with special needs. Fees are set by class, not grade: Remedial (Grade 1-7) R225,600 a year (R18,800 a month); ACORN R230,400 (R19,200); SVP R228,000 (R19,000); GOAL R228,000 (R19,000); Academy PVP Year 2 R225,600 (R18,800); Academy Year 3-5 R228,000 (R19,000). The yearly figure shown is the Remedial class. Once-off registration R17,500 per family on enrolment. Everyone also pays a capital development levy and a sport levy. Pay by 31 January, termly (3 payments), or over 11 or 12 months; the monthly amounts differ by option, so no single monthly is shown (see the sheet). Siblings get 10% off school fees. Compulsory stationery is listed with no amount. Aftercare is optional, per day: homework club without lunch R50, with lunch R70, full aftercare R90, ad-hoc emergency attendance R120; late pick-up R50 per 30 minutes.",
-      "sourceKind": "the school's 2026 fee schedule",
+      "notes": "Independent school for learners with special needs. Fees are set by class, not grade: Remedial (Grade 1-7) R246,000 a year (R20,500 a month); ACORN R251,400 (R20,950); SVP R249,000 (R20,750); GOAL R249,000 (R20,750); Academy PVP Year 2 R246,000 (R20,500); Academy Year 3-5 R249,000 (R20,750). The yearly figure shown is the Remedial class. A capital development levy of R6,000 a year (R500 a month) is included in these fees. Once-off registration R17,500 per family on enrolment. Pay by 31 January with 5% off (Remedial R233,700), termly (3 x R82,000), or over 11 months (R22,363) or 12 months (R20,500); so no single monthly is shown. Siblings get 10% off school fees. Compulsory stationery varies by grade, no amount printed. Aftercare per day: homework club R55 (R75 with lunch), full aftercare R95, ad-hoc R120; late pick-up R75 per 30 minutes.",
+      "sourceKind": "the school's 2027 fee schedule",
       "byGrade": [
         {
           "grade": "Remedial (Grade 1-7)",
-          "yearly": 225600,
-          "monthly": 18800
+          "yearly": 246000,
+          "monthly": 20500
         },
         {
           "grade": "ACORN Class",
-          "yearly": 230400,
-          "monthly": 19200
+          "yearly": 251400,
+          "monthly": 20950
         },
         {
           "grade": "SVP Class",
-          "yearly": 228000,
-          "monthly": 19000
+          "yearly": 249000,
+          "monthly": 20750
         },
         {
           "grade": "GOAL Stream",
-          "yearly": 228000,
-          "monthly": 19000
+          "yearly": 249000,
+          "monthly": 20750
         },
         {
           "grade": "Academy (PVP – Year 2)",
-          "yearly": 225600,
-          "monthly": 18800
+          "yearly": 246000,
+          "monthly": 20500
         },
         {
           "grade": "Academy (Year 3-5)",
-          "yearly": 228000,
-          "monthly": 19000
+          "yearly": 249000,
+          "monthly": 20750
         }
       ]
     },
     "hiddenCosts": [
-      {
-        "item": "Capital development levy",
-        "amount": 3600,
-        "frequency": "yearly",
-        "note": "R300 monthly for all learners",
-        "applies": "everyone",
-        "included": false
-      },
-      {
-        "item": "Sport levy",
-        "amount": 3000,
-        "frequency": "yearly",
-        "note": "R250 monthly for all learners",
-        "applies": "everyone",
-        "included": false
-      },
       {
         "item": "Assistance with toilet training",
         "amount": 24000,
@@ -10681,69 +10665,69 @@
       "monthly": null
     },
     "sports": [],
-    "lastChecked": "2026-11-14",
+    "lastChecked": "2026-12-19",
     "sources": [
-      "https://www.tomorrowspeople.co.za/wp-content/uploads/2025/12/Tomorrows-People-College-School-Schedule-of-Fees-2026.pdf"
+      "https://www.tomorrowspeople.co.za/wp-content/uploads/2026/12/Tomorrows-People-College-School-Schedule-of-Fees-2027.pdf"
     ],
     "fees": {
-      "year": 2026,
+      "year": 2027,
       "yearly": null,
-      "monthly": 5015,
+      "monthly": 5441,
       "registration": 2000,
       "deposit": null,
       "instalments": null,
-      "notes": "Independent school, pre-primary to Gr 12 with a special-needs section. 2026 fees are monthly only, paid in advance on the 2nd. Pre-primary is charged over 11 months; months for Gr 1-12 aren't printed. Angels (Gr RRR) full day R5,015 (half day R4,746); Love/Joy (Gr RR) R5,697 (half day R5,404); Hope/Peace (Gr R) R5,799; Gr 1-6 R7,124; Gr 7-9 R7,245; Gr 10-12 R7,523; special-needs groups R7,124 to R7,224. Non-refundable enrolment fee: pre-primary R2,000 (shown as registration), Gr 1-12 R7,500. School packs (Gr 1-9 R5,908 to R8,066) and extras (tours, camps, therapy, a tablet from Gr 4) are charged to the account. Gr 1-7 aftercare R1,465 a month. Special-needs groups pay extra per term for life skills (R300-R500) and, for some, transport (R350). Sibling discount 5% for the 2nd to 4th child. Printed early-payment discounts (to 15 January 2026) have passed. No 2027 schedule found.",
-      "sourceKind": "the school's 2026 schedule of fees",
+      "notes": "Independent school, pre-primary to Gr 12 with a special-needs section. 2027 fees are monthly only, paid on the 2nd. Pre-primary is charged over 11 months; months for Gr 1-12 aren't printed. Angels (Gr RRR) full day R5,441 (half day R5,149); Love/Joy (Gr RR) R6,181 (half day R5,863); Hope/Peace (Gr R) R6,292; Gr 1-6 R7,730; Gr 7-9 R7,861; Gr 10-12 R8,300; special-needs R7,730 to R7,838. Non-refundable enrolment fee: pre-primary R2,000 (shown as registration), Gr 1-12 R7,500. Pre-primary school pack still to be confirmed. Gr 1-7 aftercare R1,590 a month (day tariff R243). Special-needs groups pay R300-R500 a term for life skills. The sheet also lists per-term amounts for Gr 10-11 (R300, R400 in term 4) and Gr 12 (R1,000, terms 1-3) without saying what they cover. Sibling discount 5% for the 2nd child. Full early payment of the year's fees: 2.5% off by 15 Jan 2027.",
+      "sourceKind": "the school's 2027 schedule of fees",
       "byGrade": [
         {
           "grade": "Gr RRR (Angels, full day)",
           "yearly": null,
-          "monthly": 5015
+          "monthly": 5441
         },
         {
           "grade": "Gr RR (Love/Joy, full day)",
           "yearly": null,
-          "monthly": 5697
+          "monthly": 6181
         },
         {
           "grade": "Gr R (Hope/Peace)",
           "yearly": null,
-          "monthly": 5799
+          "monthly": 6292
         },
         {
           "grade": "Gr 1-6",
           "yearly": null,
-          "monthly": 7124
+          "monthly": 7730
         },
         {
           "grade": "Gr 7",
           "yearly": null,
-          "monthly": 7245
+          "monthly": 7861
         },
         {
           "grade": "Gr 8-9",
           "yearly": null,
-          "monthly": 7245
+          "monthly": 7861
         },
         {
           "grade": "Gr 10-12",
           "yearly": null,
-          "monthly": 7523
+          "monthly": 8300
         },
         {
           "grade": "Special needs Ruby/Topaz (age 7-13)",
           "yearly": null,
-          "monthly": 7124
+          "monthly": 7730
         },
         {
           "grade": "Special needs Emerald/Opal (age 14-15)",
           "yearly": null,
-          "monthly": 7190
+          "monthly": 7801
         },
         {
           "grade": "Special needs Pearl/Zircon (age 16-19)",
           "yearly": null,
-          "monthly": 7224
+          "monthly": 7838
         }
       ]
     },
@@ -16556,5 +16540,178 @@
       ]
     },
     "hiddenCosts": []
+  },
+  {
+    "id": "st-andrews-school-for-girls",
+    "name": "St Andrew's School for Girls",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr R-12",
+    "area": "Bedfordview",
+    "city": "Johannesburg",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "1, St. Andrew's Avenue, Senderwood, Bedfordview, Johannesburg",
+    "lat": -26.1619,
+    "lng": 28.1263,
+    "website": "https://www.standrews.co.za/",
+    "phone": "011 453 9408",
+    "email": null,
+    "language": null,
+    "emis": "700161430",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 2350,
+      "note": "Junior School aftercare R25,850 a year, R8,620 a term or R2,350 a month; ad hoc R180 a day"
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-19",
+    "sources": [
+      "https://www.standrews.co.za/wp-content/uploads/2026/10/Fee_Structure_2027.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 schedule of fees",
+      "year": 2027,
+      "yearly": null,
+      "monthly": 11530,
+      "instalments": null,
+      "registration": null,
+      "deposit": null,
+      "notes": "Independent girls' school, Bedfordview, preschool (from 3 months) to Grade 12, with boarding. Fees shown are the printed totals of tuition plus the CAPEX and Development levy, paid monthly over 11 months (January to November). The school also prints a lower annual amount (payable by 31 January) and a termly amount, so no yearly total is shown: Gr R R114,885 a year or R39,700 a term; Gr 1-2 R133,320; Gr 8-9 R202,260; Gr 10-12 R220,105 a year (R76,045 a term). The Gr 10-12 consumable levy is not printed. Junior School aftercare R25,850 a year (R2,350 a month). Sibling rebate 5% for the second child, 7.5% for each further child. A refundable notice period loan is payable: Gr R-3 R49,000, Gr 4-7 R58,000, Gr 8-12 R75,500. Preschool (3 months to 5 years) fees are on the sheet but not shown here.",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": null,
+          "monthly": 11530
+        },
+        {
+          "grade": "Gr 1-2",
+          "yearly": null,
+          "monthly": 13375
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": null,
+          "monthly": 14915
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": null,
+          "monthly": 15505
+        },
+        {
+          "grade": "Gr 5-7",
+          "yearly": null,
+          "monthly": 17435
+        },
+        {
+          "grade": "Gr 8-9",
+          "yearly": null,
+          "monthly": 20295
+        },
+        {
+          "grade": "Gr 10-12",
+          "yearly": null,
+          "monthly": 22090
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Consumable levy (Gr R)",
+        "amount": 3950,
+        "frequency": "yearly",
+        "note": "Charged once a year; covers sundry costs for the year",
+        "applies": "Gr R",
+        "included": false
+      },
+      {
+        "item": "Consumable levy (Gr 1-2)",
+        "amount": 3670,
+        "frequency": "yearly",
+        "note": "Charged once a year; covers sundry costs for the year",
+        "applies": "Gr 1-2",
+        "included": false
+      },
+      {
+        "item": "Consumable levy (Gr 3)",
+        "amount": 3600,
+        "frequency": "yearly",
+        "note": "Charged once a year; covers sundry costs for the year",
+        "applies": "Gr 3",
+        "included": false
+      },
+      {
+        "item": "Consumable levy (Gr 4)",
+        "amount": 3930,
+        "frequency": "yearly",
+        "note": "Charged once a year; covers sundry costs for the year",
+        "applies": "Gr 4",
+        "included": false
+      },
+      {
+        "item": "Consumable levy (Gr 5-7)",
+        "amount": 3560,
+        "frequency": "yearly",
+        "note": "Charged once a year; covers sundry costs for the year",
+        "applies": "Gr 5-7",
+        "included": false
+      },
+      {
+        "item": "Consumable levy (Gr 8)",
+        "amount": 2750,
+        "frequency": "yearly",
+        "note": "Charged once a year; covers sundry costs for the year",
+        "applies": "Gr 8",
+        "included": false
+      },
+      {
+        "item": "Consumable levy (Gr 9)",
+        "amount": 2950,
+        "frequency": "yearly",
+        "note": "Charged once a year; covers sundry costs for the year",
+        "applies": "Gr 9",
+        "included": false
+      },
+      {
+        "item": "Parents' Association fee",
+        "amount": 415,
+        "frequency": "yearly",
+        "note": "Per family",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "IEB exam fee (Gr 12)",
+        "amount": 10298,
+        "frequency": "once",
+        "note": "Standard 7-subject package; not included in Grade 12 fees",
+        "applies": "Gr 12",
+        "included": false
+      },
+      {
+        "item": "Boarding (Junior School)",
+        "amount": 170400,
+        "frequency": "yearly",
+        "note": "Optional; R58,840 a term or R17,040 a month; boarding deposit R58,000 (Gr 6-12)",
+        "applies": "some",
+        "included": false
+      },
+      {
+        "item": "Boarding (Senior School)",
+        "amount": 178820,
+        "frequency": "yearly",
+        "note": "Optional; R61,775 a term or R17,935 a month; boarding deposit R58,000 (Gr 6-12)",
+        "applies": "some",
+        "included": false
+      }
+    ]
   }
 ]
