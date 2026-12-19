@@ -16614,7 +16614,12 @@
           "monthly": 17435
         },
         {
-          "grade": "Gr 8-9",
+          "grade": "Gr 8",
+          "yearly": null,
+          "monthly": 20295
+        },
+        {
+          "grade": "Gr 9",
           "yearly": null,
           "monthly": 20295
         },
@@ -16667,11 +16672,19 @@
         "included": false
       },
       {
-        "item": "Consumable levy (Gr 8-9)",
+        "item": "Consumable levy (Gr 8)",
         "amount": 2750,
         "frequency": "yearly",
-        "note": "Charged once a year; covers sundry costs for the year. Gr 8 R2,750, Gr 9 R2,950",
-        "applies": "Gr 8-9",
+        "note": "Charged once a year; covers sundry costs for the year",
+        "applies": "Gr 8",
+        "included": false
+      },
+      {
+        "item": "Consumable levy (Gr 9)",
+        "amount": 2950,
+        "frequency": "yearly",
+        "note": "Charged once a year; covers sundry costs for the year",
+        "applies": "Gr 9",
         "included": false
       },
       {
