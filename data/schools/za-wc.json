@@ -5995,7 +5995,7 @@
     "city": "Cape Town",
     "province": "Western Cape",
     "postcode": null,
-    "address": "Brigantine Avenue Sun Valley 7975",
+    "address": "Brigantine Avenue, Sun Valley 7975",
     "lat": -34.1215,
     "lng": 18.398,
     "website": "https://www.sunvalleyprimary.co.za/",
@@ -6009,7 +6009,7 @@
     "aftercare": {
       "available": true,
       "monthly": 700,
-      "note": "Homebase 2pm-4pm R700 a month (R8,400 a year); 2pm-6pm R1,500 a month (R18,000 a year); 12 months"
+      "note": "Homebase 2pm-4pm R700 a month (R8,400 a year); 2pm-6pm R1,500 a month (R18,000 a year); 12 months; 10-day bundle R550, paid upfront for the term"
     },
     "transport": {
       "available": null,
