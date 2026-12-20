@@ -47,7 +47,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 172,
+      "schoolCount": 173,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -221,7 +221,8 @@
         "alberview-primary-school",
         "future-wings-academy",
         "limelight-academy",
-        "st-andrews-school-for-girls"
+        "st-andrews-school-for-girls",
+        "st-aquinas-college-tshwane"
       ],
       "bounds": [
         -26.7360185101,
@@ -237,7 +238,7 @@
       "short": "KZN",
       "file": "schools/za-kzn.json",
       "rules": "rules/za-kzn.json",
-      "schoolCount": 80,
+      "schoolCount": 81,
       "updated": "2026-12",
       "ids": [
         "waterfall-preparatory",
@@ -319,7 +320,8 @@
         "curro-salt-rock",
         "grantleigh-school",
         "southcity-christian-schools",
-        "st-annes-college"
+        "st-annes-college",
+        "felixton-college"
       ],
       "bounds": [
         -30.8726,

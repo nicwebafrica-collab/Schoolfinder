@@ -16720,5 +16720,88 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "st-aquinas-college-tshwane",
+    "name": "St Aquinas College (Tshwane Campus)",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr R-12",
+    "area": "Pretoria Central",
+    "city": "Pretoria",
+    "province": "Gauteng",
+    "postcode": "0001",
+    "address": "172 Sophie de Bruyn Street, Pretoria Central, Pretoria",
+    "lat": -25.746,
+    "lng": 28.1836,
+    "website": "https://www.staquinasc.co.za/",
+    "phone": "012 770 1022",
+    "email": null,
+    "language": null,
+    "emis": "700400366",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-20",
+    "sources": [
+      "https://www.staquinasc.co.za/uploads/forms/2027/St Aquinas College Tshwane 2027 School Fees.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee sheet (Tshwane campus)",
+      "year": 2027,
+      "yearly": 18000,
+      "monthly": 1500,
+      "instalments": 12,
+      "registration": 1000,
+      "deposit": null,
+      "notes": "Independent school, Gr R-12, Pretoria Central (Tshwane campus of St Aquinas College). 2027 fees, Grade R shown: R18,000 a year or R1,500 a month over 12 months (paid by the 3rd). Full year paid on or before 31 Jan 2027: 15% off (Gr R-3 R15,300). Four termly payments: 10% off (Gr R-3 R4,050 a term). Gr 4-6 R20,400; Gr 7 R21,600; Gr 8-9 R23,400; Gr 10 R30,000; Gr 11 R32,400; Gr 12 R36,000 a year. Registration R1,000, once-off on application, separate from school fees. The sheet is headed 'New learners'; it does not say whether returning learners pay the same.",
+      "byGrade": [
+        {
+          "grade": "Gr R-3",
+          "yearly": 18000,
+          "monthly": 1500
+        },
+        {
+          "grade": "Gr 4-6",
+          "yearly": 20400,
+          "monthly": 1700
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 21600,
+          "monthly": 1800
+        },
+        {
+          "grade": "Gr 8-9",
+          "yearly": 23400,
+          "monthly": 1950
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 30000,
+          "monthly": 2500
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 32400,
+          "monthly": 2700
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 36000,
+          "monthly": 3000
+        }
+      ]
+    },
+    "hiddenCosts": []
   }
 ]

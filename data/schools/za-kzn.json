@@ -9164,5 +9164,129 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "felixton-college",
+    "name": "Felixton College",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr RRRR-12",
+    "area": "Felixton",
+    "city": "Empangeni",
+    "province": "KwaZulu-Natal",
+    "postcode": "3875",
+    "address": "1 Club Lane, Felixton, uMhlathuze",
+    "lat": -28.8286,
+    "lng": 31.8929,
+    "website": "https://www.felixtoncollege.co.za/",
+    "phone": "035 791 1267",
+    "email": null,
+    "language": null,
+    "emis": "500306619",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": true,
+      "monthly": null,
+      "note": "Optional school buses, 2027, over 11 months: Empangeni single R1,094 (R12,034 a year), Empangeni return R1,490 (R16,390), Richards Bay return R1,907 (R20,977), Mtunzini single R1,348 (R14,828), Mtunzini return R1,865 (R20,515), Esikhawini return R1,490 (R16,390). Bus fares may rise during the year (fuel prices). Refundable deposit of one month's cost."
+    },
+    "sports": [],
+    "lastChecked": "2026-12-20",
+    "sources": [
+      "https://www.felixtoncollege.co.za/wp-content/uploads/2026/11/FEE-STRUCTURE-2027.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee structure",
+      "year": 2027,
+      "yearly": 35387,
+      "monthly": 3217,
+      "instalments": 11,
+      "registration": 1500,
+      "deposit": null,
+      "notes": "Independent school, Gr RRRR to Gr 12, Felixton near Empangeni. 2027 tuition (approved by the College Council on 21 Sep 2026), paid over 11 months (Jan-Nov) by compulsory debit order: Gr RRRR R3,217 a month (R35,387 a year); Gr RRR and RR R4,262 (R46,882); Gr R R4,680 (R51,480); Gr 1 R7,357 (R80,927); Gr 2 R8,147 (R89,617); Gr 3 R8,523 (R93,753); Gr 4-7 R9,326 (R102,586); Gr 8-9 R11,394 (R125,334); Gr 10-12 R12,038 (R132,418). Paying tuition and development levy for the year in full: 7% off before 31 Dec 2026, 5% off before 31 Jan 2027. Third child (lowest grade): 30% off basic tuition. Application fee R500 (new applicants) and acceptance fee R1,500 (shown as registration), both non-refundable. A full term's notice is needed to leave.",
+      "byGrade": [
+        {
+          "grade": "Gr RRRR",
+          "yearly": 35387,
+          "monthly": 3217
+        },
+        {
+          "grade": "Gr RRR",
+          "yearly": 46882,
+          "monthly": 4262
+        },
+        {
+          "grade": "Gr RR",
+          "yearly": 46882,
+          "monthly": 4262
+        },
+        {
+          "grade": "Gr R",
+          "yearly": 51480,
+          "monthly": 4680
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": 80927,
+          "monthly": 7357
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 89617,
+          "monthly": 8147
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 93753,
+          "monthly": 8523
+        },
+        {
+          "grade": "Gr 4-7",
+          "yearly": 102586,
+          "monthly": 9326
+        },
+        {
+          "grade": "Gr 8-9",
+          "yearly": 125334,
+          "monthly": 11394
+        },
+        {
+          "grade": "Gr 10-12",
+          "yearly": 132418,
+          "monthly": 12038
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Development levy (Gr 1-12)",
+        "amount": 9372,
+        "frequency": "yearly",
+        "note": "Or R852 a month over 11 months (Jan-Nov 2027)",
+        "applies": "Gr 1-12",
+        "included": false
+      },
+      {
+        "item": "Equipment levy (pre-primary)",
+        "amount": 1284,
+        "frequency": "yearly",
+        "note": "Pre-primary learners; the sheet does not say which grades count as pre-primary",
+        "applies": "some",
+        "included": false
+      },
+      {
+        "item": "Application fee",
+        "amount": 500,
+        "frequency": "once",
+        "note": "Non-refundable, all new applicants",
+        "applies": "everyone",
+        "included": false
+      }
+    ]
   }
 ]
