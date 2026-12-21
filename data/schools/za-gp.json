@@ -16803,5 +16803,342 @@
       ]
     },
     "hiddenCosts": []
+  },
+  {
+    "id": "waterkloof-house-preparatory",
+    "name": "Waterkloof House Preparatory",
+    "type": "Private",
+    "phase": "Primary",
+    "grades": "Gr 0000-7",
+    "area": "Brooklyn",
+    "city": "Pretoria",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "535 Ruddell Street, Brooklyn, Pretoria (entrance off Nicolson Street)",
+    "lat": -25.7664,
+    "lng": 28.2306,
+    "website": "https://www.whpsschool.com/",
+    "phone": "012 460 5221",
+    "email": null,
+    "language": null,
+    "emis": "700231472",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": null,
+      "note": "After School Centre R80 per afternoon (2027)"
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-21",
+    "sources": [
+      "https://www.whpsschool.com/wp-content/uploads/WHPS-Fee-Information-2027.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee information",
+      "year": 2027,
+      "yearly": 63750,
+      "monthly": null,
+      "instalments": null,
+      "registration": null,
+      "deposit": null,
+      "notes": "Independent boys' preparatory school, Grade 0000 to Grade 7, with boarding, Brooklyn, Pretoria. 2027 tuition per year, paid termly in advance (3 terms): Gr 0000 R63,750; Gr 000 and 00 R84,780; Gr 0 and Gr 1 R136,580; Gr 2 R146,650; Gr 3 R158,790; Gr 4 R175,600; Gr 5 R181,550; Gr 6 and 7 R185,900. Paying the whole year's tuition by 13 January 2027: 4% off by EFT, 2% by credit card. New pupils: R745 registration fee with the application, then a non-refundable admission fee of R51,000 on acceptance for entry in Gr 0000 to Gr 3 (pre-prep entrants pay it in parts). Entry in Gr 4 to 7 pays a pro rata share plus a 20% premium (amount not printed). Boarding R113,080 a year plus a refundable R18,925 deposit. Parents' Association levy per term still to be set (R300 a term in 2026). Optional: lunch R4,085 a term, music, remedial.",
+      "byGrade": [
+        {
+          "grade": "Gr 0000",
+          "yearly": 63750,
+          "monthly": null,
+          "registration": 51000
+        },
+        {
+          "grade": "Gr 000 & 00",
+          "yearly": 84780,
+          "monthly": null,
+          "registration": 51000
+        },
+        {
+          "grade": "Gr 0",
+          "yearly": 136580,
+          "monthly": null,
+          "registration": 51000
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": 136580,
+          "monthly": null,
+          "registration": 51000
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 146650,
+          "monthly": null,
+          "registration": 51000
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 158790,
+          "monthly": null,
+          "registration": 51000
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 175600,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 181550,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 185900,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 185900,
+          "monthly": null
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Registration fee (application)",
+        "amount": 745,
+        "frequency": "once",
+        "note": "Non-refundable, paid with the application",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Boarding",
+        "amount": 113080,
+        "frequency": "yearly",
+        "note": "Boarders only; paid termly (R37,150 / R37,550 / R38,380); refundable boarding deposit R18,925",
+        "applies": "boarders",
+        "included": false
+      },
+      {
+        "item": "Magazine",
+        "amount": 372,
+        "frequency": "yearly",
+        "note": "",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Camp (Gr 3-6)",
+        "amount": 2500,
+        "frequency": "yearly",
+        "note": "One camp a year, estimated by the school",
+        "applies": "Gr 3-6",
+        "included": false
+      },
+      {
+        "item": "School diary (seniors)",
+        "amount": 185,
+        "frequency": "yearly",
+        "note": "Senior Prep (Gr 4-7) only",
+        "applies": "Gr 4-7",
+        "included": false
+      },
+      {
+        "item": "Makhanda Festival (Gr 7)",
+        "amount": 9500,
+        "frequency": "yearly",
+        "note": "Grade 7 only, estimated by the school",
+        "applies": "Gr 7",
+        "included": false
+      },
+      {
+        "item": "Leadership camp (Gr 7)",
+        "amount": 1625,
+        "frequency": "yearly",
+        "note": "Grade 7 only, estimated by the school",
+        "applies": "Gr 7",
+        "included": false
+      },
+      {
+        "item": "Leavers' dinner (Gr 7)",
+        "amount": 905,
+        "frequency": "yearly",
+        "note": "Grade 7 only, estimated by the school",
+        "applies": "Gr 7",
+        "included": false
+      },
+      {
+        "item": "Old Boys membership (Gr 7)",
+        "amount": 160,
+        "frequency": "once",
+        "note": "Grade 7 only; ties presented",
+        "applies": "Gr 7",
+        "included": false
+      },
+      {
+        "item": "Name labels",
+        "amount": null,
+        "frequency": "once",
+        "note": "R95; how often is not printed",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Parents' Association levy",
+        "amount": null,
+        "frequency": "per term",
+        "note": "Per term; 2027 amount still to be set (R300 a term in 2026)",
+        "applies": "everyone",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "woodlands-international-college",
+    "name": "Woodlands International College",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Pre-toddlers-Gr 12",
+    "area": "Bartlett",
+    "city": "Boksburg",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "157 Leith Road, cnr Trichardt Road, Bartlett AH, Boksburg",
+    "lat": -26.1693,
+    "lng": 28.2547,
+    "website": "https://woodlandscollege.co.za/",
+    "phone": "011 894 5161",
+    "email": null,
+    "language": null,
+    "emis": "700400157",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 1800,
+      "note": "Grades 000-7: R1,800 a month or R180 a day, includes lunch and an afternoon snack (2027)"
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-21",
+    "sources": [
+      "https://woodlandscollege.co.za/wp-content/uploads/2026/12/Woodlands-2027-School-Fees.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 schedule of fees",
+      "year": 2027,
+      "yearly": 38400,
+      "monthly": 3200,
+      "instalments": 12,
+      "registration": null,
+      "deposit": null,
+      "notes": "Independent school, pre-toddlers to Grade 12, Bartlett, Boksburg. 2027 fees, 12 monthly payments (January to December): pre-toddlers and toddlers R3,200 (full day; R38,400 a year); Gr 000 R2,600; Gr 00 R3,200; Gr 0 R3,800; Gr 1 R5,000; Gr 2 R6,000; Gr 3 R6,800; Gr 4-5 R7,800; Gr 6-7 R8,400; Gr 8-10 R9,506; Gr 11 R10,260. Grade 12 pays seven monthly payments of R17,590 (R123,130 a year). Development levy per child for Gr 000-7: R200 a month (R2,400 a year). Sundry fees: none for pre-toddlers to Gr 7; for Gr 8-12 the sheet says they are paid over 12 months but prints no amount. No registration or enrolment fee is printed on the sheet. Toddlers and pre-primary are on a separate campus at 73 Caravelle Street, Impala Park, Boksburg.",
+      "byGrade": [
+        {
+          "grade": "Pre-toddlers & Toddlers",
+          "yearly": 38400,
+          "monthly": 3200
+        },
+        {
+          "grade": "Gr 000",
+          "yearly": 31200,
+          "monthly": 2600
+        },
+        {
+          "grade": "Gr 00",
+          "yearly": 38400,
+          "monthly": 3200
+        },
+        {
+          "grade": "Gr 0",
+          "yearly": 45600,
+          "monthly": 3800
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": 60000,
+          "monthly": 5000
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 72000,
+          "monthly": 6000
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 81600,
+          "monthly": 6800
+        },
+        {
+          "grade": "Gr 4-5",
+          "yearly": 93600,
+          "monthly": 7800
+        },
+        {
+          "grade": "Gr 6-7",
+          "yearly": 100800,
+          "monthly": 8400
+        },
+        {
+          "grade": "Gr 8-10",
+          "yearly": 114072,
+          "monthly": 9506
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 123120,
+          "monthly": 10260
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 123130,
+          "monthly": 17590,
+          "instalments": 7
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Development levy (Gr 000)",
+        "amount": 2400,
+        "frequency": "yearly",
+        "note": "Per child; or R200 a month. The school charges it for Gr 000-7",
+        "applies": "Gr 000",
+        "included": false
+      },
+      {
+        "item": "Development levy (Gr 00)",
+        "amount": 2400,
+        "frequency": "yearly",
+        "note": "Per child; or R200 a month. The school charges it for Gr 000-7",
+        "applies": "Gr 00",
+        "included": false
+      },
+      {
+        "item": "Development levy (Gr 0)",
+        "amount": 2400,
+        "frequency": "yearly",
+        "note": "Per child; or R200 a month. The school charges it for Gr 000-7",
+        "applies": "Gr 0",
+        "included": false
+      },
+      {
+        "item": "Development levy (Gr 1-7)",
+        "amount": 2400,
+        "frequency": "yearly",
+        "note": "Per child; or R200 a month. The school charges it for Gr 000-7",
+        "applies": "Gr 1-7",
+        "included": false
+      }
+    ]
   }
 ]
