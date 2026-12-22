@@ -5366,31 +5366,32 @@
       "monthly": null
     },
     "sports": [],
-    "lastChecked": "2026-11-11",
+    "lastChecked": "2026-12-22",
     "sources": [
+      "https://werda.co.za/fees/",
       "https://werda.co.za/af/skoolgeld/"
     ],
     "fees": {
-      "year": 2026,
-      "yearly": 23917,
-      "monthly": 2004,
+      "year": 2027,
+      "yearly": 25950,
+      "monthly": 2359,
       "registration": null,
       "deposit": null,
       "instalments": null,
-      "notes": "Fee-paying public school from Grade RR to Grade 12 (the fee page is in Afrikaans). 2026 fees for the first child: Gr RR-3 R23,917 a year or R2,004 a month by EFT; Gr 4-12 R27,789 a year or R2,329 a month by EFT. By debit order over 11 months (January to November): Gr RR-3 R1,924, Gr 4-12 R2,236 a month. The page doesn't say over how many months the EFT amount is paid. The page also lists discounts of 8% and 6% for paying early, but prints those dates as 2025, so check them with the school. Other children in the family may pay a different amount; ask the school.",
+      "notes": "Fee-paying public school from Grade RR to Grade 12. 2027 fees for the first child: Gr RR-3 R25,950 a year or R2,359 a month by EFT; Gr 4-12 R30,161 a year or R2,742 a month by EFT. By debit order over 11 months (January to November): Gr RR-3 R2,265, Gr 4-12 R2,632 a month. Paying the year early: 8% off by 31 January 2027 (Gr RR-3 R23,874; Gr 4-12 R27,748) or 6% off by 28 February 2027 (Gr RR-3 R24,393; Gr 4-12 R28,351). The page doesn't say over how many months the EFT amount is paid. Other children in the family may pay a different amount; ask the school.",
       "byGrade": [
         {
           "grade": "Gr RR-3",
-          "yearly": 23917,
-          "monthly": 2004
+          "yearly": 25950,
+          "monthly": 2359
         },
         {
           "grade": "Gr 4-12",
-          "yearly": 27789,
-          "monthly": 2329
+          "yearly": 30161,
+          "monthly": 2742
         }
       ],
-      "sourceKind": "the 2026 fees on the school's website"
+      "sourceKind": "the 2027 fees on the school's website"
     },
     "hiddenCosts": []
   },

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://schoolmap.co.za/</loc></url>
-  <url><loc>https://schoolmap.co.za/school/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://schoolmap.co.za/school/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/chain/nova-pioneer/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/chain/crawford/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/chain/curro/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://schoolmap.co.za/our-data/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://schoolmap.co.za/our-data/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/clarendon-park-primary-school/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/bedford-country-school/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/collegiate-girls-high-school/</loc><lastmod>2026-12-18</lastmod></url>
@@ -57,7 +57,7 @@
   <url><loc>https://schoolmap.co.za/school/krugersdorp-high-school/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/la-salle-college/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/laerskool-tygerpoort/</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://schoolmap.co.za/school/linksfield-primary-school/</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://schoolmap.co.za/school/linksfield-primary-school/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/loreto-convent-school/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/maryvale-college/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/mayfair-academy/</loc><lastmod>2026-11-12</lastmod></url>
@@ -200,6 +200,7 @@
   <url><loc>https://schoolmap.co.za/school/st-aquinas-college-tshwane/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/waterkloof-house-preparatory/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/woodlands-international-college/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://schoolmap.co.za/school/hoerskool-drie-riviere/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/waterfall-preparatory/</loc><lastmod>2026-10-27</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/waterfall-college/</loc><lastmod>2026-10-27</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/curro-hillcrest-primary/</loc><lastmod>2026-12-08</lastmod></url>
@@ -243,7 +244,7 @@
   <url><loc>https://schoolmap.co.za/school/khethani-christian-school/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/linpark-high-school/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/the-beaches-primary/</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://schoolmap.co.za/school/werda-skool/</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://schoolmap.co.za/school/werda-skool/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/weston-agricultural-college/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/south-coast-academy/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/ashton-international-college-ballito/</loc><lastmod>2026-11-12</lastmod></url>

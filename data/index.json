@@ -47,7 +47,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 175,
+      "schoolCount": 176,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -224,7 +224,8 @@
         "st-andrews-school-for-girls",
         "st-aquinas-college-tshwane",
         "waterkloof-house-preparatory",
-        "woodlands-international-college"
+        "woodlands-international-college",
+        "hoerskool-drie-riviere"
       ],
       "bounds": [
         -26.7360185101,
