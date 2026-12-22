@@ -5378,7 +5378,7 @@
       "registration": null,
       "deposit": null,
       "instalments": null,
-      "notes": "Fee-paying public school from Grade RR to Grade 12. 2027 fees for the first child: Gr RR-3 R25,950 a year or R2,359 a month by EFT; Gr 4-12 R30,161 a year or R2,742 a month by EFT. By debit order over 11 months (January to November): Gr RR-3 R2,265, Gr 4-12 R2,632 a month. Paying the year early: 8% off by 31 January 2027 (Gr RR-3 R23,874; Gr 4-12 R27,748) or 6% off by 28 February 2027 (Gr RR-3 R24,393; Gr 4-12 R28,351). The page doesn't say over how many months the EFT amount is paid. Other children in the family may pay a different amount; ask the school.",
+      "notes": "Fee-paying public school from Grade RR to Grade 12. 2027 fees for the first child: Gr RR-3 R25,950 a year or R2,359 a month by EFT; Gr 4-12 R30,161 a year or R2,742 a month by EFT. By debit order over 11 months (January to November): Gr 4-12 R2,632 a month; ask the school for the Gr RR-3 debit-order amount. Paying the year early: 8% off by 31 January 2027 (Gr RR-3 R23,874) or 6% off by 28 February 2027 (Gr RR-3 R24,393; Gr 4-12 R28,351). The school doesn't say over how many months the EFT amount is paid. Other children in the family may pay a different amount; ask the school.",
       "byGrade": [
         {
           "grade": "Gr RR-3",
