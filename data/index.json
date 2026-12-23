@@ -342,17 +342,18 @@
       "short": "Limpopo",
       "file": "schools/za-lp.json",
       "rules": null,
-      "schoolCount": 2,
+      "schoolCount": 3,
       "updated": "2026-12",
       "ids": [
         "cradle-academy",
-        "lord-milner-school"
+        "lord-milner-school",
+        "prenora-english-medium-preparatory"
       ],
       "bounds": [
         -24.9552,
         28.4126,
-        -24.7131,
-        28.537
+        -23.8494,
+        29.373
       ]
     },
     {
@@ -381,7 +382,7 @@
       "short": "Western Cape",
       "file": "schools/za-wc.json",
       "rules": null,
-      "schoolCount": 64,
+      "schoolCount": 65,
       "updated": "2026-12",
       "ids": [
         "bizweni-primary-school",
@@ -447,7 +448,8 @@
         "milnerton-primary-school",
         "oakhill-school",
         "rosebank-progress-college",
-        "sun-valley-primary-school"
+        "sun-valley-primary-school",
+        "hoerskool-jan-van-riebeeck"
       ],
       "bounds": [
         -34.4129,

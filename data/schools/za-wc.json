@@ -6043,5 +6043,67 @@
       ]
     },
     "hiddenCosts": []
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-23",
+    "id": "hoerskool-jan-van-riebeeck",
+    "name": "Hoërskool Jan van Riebeeck",
+    "type": "Public",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "area": "Gardens",
+    "city": "Cape Town",
+    "province": "Western Cape",
+    "postcode": "8001",
+    "address": "129 Kloof Street, Gardens, Cape Town",
+    "lat": -33.9336,
+    "lng": 18.4084,
+    "website": "https://janvanriebeeck.co.za/",
+    "phone": "021 423 6347",
+    "emis": "103310246",
+    "quintile": 5,
+    "sources": [
+      "https://janvanriebeeck.co.za/wp-content/uploads/2026/11/SKOOLGELDE-2027-KENNISGEWING.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee notice",
+      "year": 2027,
+      "yearly": 61905,
+      "monthly": 6190.5,
+      "instalments": 10,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-paying public high school, Gardens, Cape Town. 2027 school fees as approved: R61,905 a year, or quarterly R15,476.25, or monthly R6,190.50 in 10 equal payments on the 1st of each month, January to October 2027 (debit orders run 1 February to 1 November 2027). Paying the full year before 31 January 2027: 5% off (R3,095.25), so R58,809.75. Boarding 2027: R64,751 a year in one payment (weekends included), or 4 quarterly payments of R16,817.75 paid in advance; ad hoc stays R250 a day. Bus transport is run separately; no fares on the notice.",
+      "byGrade": [
+        {
+          "grade": "Gr 8-12",
+          "yearly": 61905,
+          "monthly": 6190.5
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Boarding",
+        "amount": 64751,
+        "frequency": "yearly",
+        "note": "Boarders only; one payment, weekends included, or 4 quarterly payments of R16,817.75 in advance",
+        "applies": "boarders",
+        "included": false
+      }
+    ]
   }
 ]

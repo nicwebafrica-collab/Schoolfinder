@@ -127,5 +127,93 @@
         "included": false
       }
     ]
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-23",
+    "id": "prenora-english-medium-preparatory",
+    "name": "Prenora English Medium Preparatory School",
+    "type": "Private",
+    "phase": "Primary",
+    "grades": "Gr RR-7",
+    "area": "Seshego",
+    "city": "Polokwane",
+    "province": "Limpopo",
+    "postcode": "0742",
+    "address": "861 Thutu / Tswelopele Street, Zone 4, Seshego, Polokwane",
+    "lat": -23.8494,
+    "lng": 29.373,
+    "website": "https://www.prenora.co.za/",
+    "phone": "015 223 2187",
+    "emis": "922225622",
+    "quintile": null,
+    "sources": [
+      "https://www.prenora.co.za/wp-content/uploads/2026/06/Prenora-School_Fees-Schedule_2027-final.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee schedule",
+      "year": 2027,
+      "yearly": 8400,
+      "monthly": 700,
+      "instalments": null,
+      "registration": 1100,
+      "deposit": null,
+      "notes": "Independent English-medium primary school, Grade RR to Grade 7, Seshego, Polokwane. 2027 tuition: Grade RR R8,400 a year, R2,100 a term or R700 a month (meals included); Grade R and Grade 1-7 R9,600 a year, R2,400 a term or R800 a month. 5% off when the year is paid at once; families with three learners enrolled get 5% off. Registration fee R1,100 per learner, once, non-refundable. Not in tuition: day outings, overnight trips, a yearly casual-day fee of R240 per learner and a Grade R graduation fee (amount not printed). The school takes no cash for tuition (EFT or deposit).",
+      "byGrade": [
+        {
+          "grade": "Gr RR",
+          "yearly": 8400,
+          "monthly": 700
+        },
+        {
+          "grade": "Gr R",
+          "yearly": 9600,
+          "monthly": 800
+        },
+        {
+          "grade": "Gr 1-7",
+          "yearly": 9600,
+          "monthly": 800
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Casual-day fee",
+        "amount": 240,
+        "frequency": "yearly",
+        "note": "Per learner, not in tuition",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Graduation fee (Gr R)",
+        "amount": null,
+        "frequency": "yearly",
+        "note": "Grade R only; amount not printed",
+        "applies": "Gr R",
+        "included": false
+      },
+      {
+        "item": "Day outings and overnight trips",
+        "amount": null,
+        "frequency": "yearly",
+        "note": "Not in tuition; amounts not printed",
+        "applies": "everyone",
+        "included": false
+      }
+    ]
   }
 ]
