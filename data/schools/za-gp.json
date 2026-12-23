@@ -2659,19 +2659,19 @@
       "monthly": null
     },
     "sports": [],
-    "lastChecked": "2026-11-12",
+    "lastChecked": "2026-12-23",
     "sources": [
       "https://dunveganprimary.co.za/school-fees/"
     ],
     "fees": {
-      "year": 2026,
-      "yearly": 24816,
+      "year": 2027,
+      "yearly": 25806,
       "monthly": null,
       "registration": null,
       "deposit": null,
       "instalments": null,
-      "notes": "Public school charging fees. 2026 fees are R24,816 per pupil per year. Payment options as printed: monthly manual payments (including EFT) over 11 months, R2,256 a month; full settlement due 31 January 2026, R23,079 a year; debit order over 11 months, R2,143.18 a month (R23,575 a year). Because several monthly options are printed, no single monthly figure is shown. Penalty: if any payment is missed, the full R24,816 becomes due; the page does not say how often or when this is charged. Fees are payable in full unless a fee exemption is applied for. No registration fee or other levies are listed.",
-      "sourceKind": "the 2026 fees on the school's website"
+      "notes": "Public school charging fees. 2027 fees are R25,806 per pupil per year. Payment options as printed: monthly manual payments (including EFT) over 11 months, R2,346 a month; full settlement due 31 January 2027, R24,000 a year; debit order over 11 months, R2,228.73 a month (R24,516 a year). Because several monthly options are printed, no single monthly figure is shown. If any payment is missed, the full R25,806 becomes due. Fees are payable in full unless a fee exemption is approved. No registration fee or other levies are listed.",
+      "sourceKind": "the 2027 fees on the school's website"
     },
     "hiddenCosts": []
   },
@@ -17199,6 +17199,88 @@
         "frequency": "once",
         "note": "Uniform jacket, paid at the finance office",
         "applies": "optional",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "grace-trinity-school-for-girls",
+    "name": "Grace Trinity School for Girls",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr RRR-12",
+    "area": "Alberton",
+    "city": "Alberton",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "Swartkoppies Road, Rietvlei Lifestyle Centre, Alberton",
+    "lat": -26.306849,
+    "lng": 28.078088,
+    "website": "https://www.gracetrinity.co.za/",
+    "phone": "011 867 6397",
+    "email": null,
+    "language": null,
+    "emis": "700400434",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-23",
+    "sources": [
+      "https://www.gracetrinity.co.za/our-school/fees/"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": null,
+      "monthly": 5710,
+      "registration": 500,
+      "deposit": 5000,
+      "instalments": null,
+      "notes": "Independent girls' school, Grade RRR to Grade 12. 2027 fees a month, 12 payments in advance (January to December): Pre-primary (RRR to R) R5,710; Gr 1-3 R7,990; Gr 4-6 R8,390; Gr 7-9 R8,960; Gr 10-12 R9,740. Siblings pay less: R5,250, R7,360, R7,720, R8,240, R8,960 a month. A lower annual fee applies only if the year is paid in full by 24 December 2026 (R62,810 to R107,140), so no yearly figure is shown. Application fee R500; once-off enrolment fee R5,000 per family, non-refundable. The Grade 12 IEB exam fee is extra (amount set by the IEB, paid January to April 2027). Tours and outings are billed as they happen.",
+      "byGrade": [
+        {
+          "grade": "Gr RRR-R",
+          "yearly": null,
+          "monthly": 5710
+        },
+        {
+          "grade": "Gr 1-3",
+          "yearly": null,
+          "monthly": 7990
+        },
+        {
+          "grade": "Gr 4-6",
+          "yearly": null,
+          "monthly": 8390
+        },
+        {
+          "grade": "Gr 7-9",
+          "yearly": null,
+          "monthly": 8960
+        },
+        {
+          "grade": "Gr 10-12",
+          "yearly": null,
+          "monthly": 9740
+        }
+      ],
+      "sourceKind": "the school's 2027 fee structure"
+    },
+    "hiddenCosts": [
+      {
+        "item": "Grade 12 IEB exam fee",
+        "amount": null,
+        "frequency": "yearly",
+        "note": "Not in the school fees; the IEB sets the amount, paid in four parts from January to April 2027",
+        "applies": "Gr 12",
         "included": false
       }
     ]

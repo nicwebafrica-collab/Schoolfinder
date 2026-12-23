@@ -47,7 +47,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 176,
+      "schoolCount": 177,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -225,7 +225,8 @@
         "st-aquinas-college-tshwane",
         "waterkloof-house-preparatory",
         "woodlands-international-college",
-        "hoerskool-drie-riviere"
+        "hoerskool-drie-riviere",
+        "grace-trinity-school-for-girls"
       ],
       "bounds": [
         -26.7360185101,
@@ -241,7 +242,7 @@
       "short": "KZN",
       "file": "schools/za-kzn.json",
       "rules": "rules/za-kzn.json",
-      "schoolCount": 83,
+      "schoolCount": 85,
       "updated": "2026-12",
       "ids": [
         "waterfall-preparatory",
@@ -326,7 +327,9 @@
         "st-annes-college",
         "felixton-college",
         "treverton-college",
-        "treverton-preparatory"
+        "treverton-preparatory",
+        "queensburg-primary-school",
+        "cordwalles-preparatory-school"
       ],
       "bounds": [
         -30.8726,
@@ -342,18 +345,19 @@
       "short": "Limpopo",
       "file": "schools/za-lp.json",
       "rules": null,
-      "schoolCount": 3,
+      "schoolCount": 4,
       "updated": "2026-12",
       "ids": [
         "cradle-academy",
         "lord-milner-school",
-        "prenora-english-medium-preparatory"
+        "prenora-english-medium-preparatory",
+        "ridgeway-college"
       ],
       "bounds": [
         -24.9552,
         28.4126,
-        -23.8494,
-        29.373
+        -23.04386,
+        29.924274
       ]
     },
     {
