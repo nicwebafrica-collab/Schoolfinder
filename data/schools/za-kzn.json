@@ -9332,7 +9332,7 @@
       "instalments": null,
       "registration": 7000,
       "deposit": null,
-      "notes": "Independent boarding and day high school, Mooi River. 2027 day-scholar total per year (tuition + general purpose levy + campus development levy): Gr 8 R168,790; Gr 9 R168,360; Gr 10 R169,850; Gr 11 R167,020; Gr 12 R163,660 (tuition R151,460 in every grade). The campus development levy (R7,800) is per family, so a second child pays less. Boarding adds R160,000 a year. Paid by debit order over 11 months (Matrics 9); without a debit order, pay yearly or quarterly in advance. Whole year paid before school starts: 5% off tuition and boarding in Oct/Nov, 4.5% in Dec, 3% by 15 Jan. Younger siblings: 10% off tuition and boarding. Acceptance fee (non-refundable, shown as registration): R7,000 day scholars, R8,000 boarders; it includes R500 Old Trevertonian Association membership. Gr 12 IEB exam fees billed separately (R10,394 in 2027).",
+      "notes": "Independent boarding and day high school, Mooi River. 2027 day-scholar total per year (tuition + general purpose levy + campus development levy): Gr 8 R168,790; Gr 9 R168,360; Gr 10 R169,850; Gr 11 R167,020; Gr 12 R163,660 (tuition R151,460 in every grade). The campus development levy (R7,800) is per family, so a second child pays less. Boarding adds R160,000 a year. Paid by debit order over 11 months (Matrics 9); without a debit order, pay yearly or quarterly in advance. Whole year paid before school starts: 5% off tuition and boarding in Oct/Nov, 4.5% in Dec, 3% by 15 Jan. Younger siblings: 10% off tuition and boarding. Acceptance fee (non-refundable): R7,000 day scholars, R8,000 boarders; it includes R500 Old Trevertonian Association membership. Gr 12 IEB exam fees billed separately (R10,394 in 2027).",
       "byGrade": [
         {
           "grade": "Gr 8",
@@ -9446,7 +9446,7 @@
       "instalments": null,
       "registration": 2500,
       "deposit": null,
-      "notes": "Independent prep school with pre-primary and boarding, Mooi River. 2027 day total per year (tuition + general purpose levy, plus the R7,800 per-family campus development levy from Gr 1): Gr 000 (5 days) and Gr 00 R45,550; Gr R R53,790; Gr 1-2 R88,080; Gr 3 R88,530; Gr 4 R114,580; Gr 5 R118,380; Gr 6 R121,390; Gr 7 R144,060. Toddler classes: R28,850 (3 days), R37,400 (4 days), R45,410 (5 days); Gr 000 3 days R34,410. Boarding (Gr 1-7) adds R137,520 a year. Paid by debit order over 11 months; without a debit order, pay yearly or quarterly in advance. Whole year paid before school starts: 5% off tuition and boarding in Oct/Nov, 4.5% in Dec, 3% by 15 Jan. Younger siblings: 10% off tuition and boarding. Acceptance fee (non-refundable, shown as registration): pre-primary R2,500; Prep R5,000 day, R6,000 boarders (Prep includes R500 Old Trevertonian Association membership).",
+      "notes": "Independent prep school with pre-primary and boarding, Mooi River. 2027 day total per year (tuition + general purpose levy, plus the R7,800 per-family campus development levy from Gr 1): Gr 000 (5 days) and Gr 00 R45,550; Gr R R53,790; Gr 1-2 R88,080; Gr 3 R88,530; Gr 4 R114,580; Gr 5 R118,380; Gr 6 R121,390; Gr 7 R144,060. Toddler classes: R28,850 (3 days), R37,400 (4 days), R45,410 (5 days); Gr 000 3 days R34,410. Boarding (Gr 1-7) adds R137,520 a year. Paid by debit order over 11 months; without a debit order, pay yearly or quarterly in advance. Whole year paid before school starts: 5% off tuition and boarding in Oct/Nov, 4.5% in Dec, 3% by 15 Jan. Younger siblings: 10% off tuition and boarding. Acceptance fee (non-refundable): pre-primary R2,500; Prep R5,000 day, R6,000 boarders (Prep includes R500 Old Trevertonian Association membership).",
       "byGrade": [
         {
           "grade": "Gr 000",
@@ -9538,11 +9538,27 @@
         "included": false
       },
       {
-        "item": "Accident and Netcare 911 insurance (pre-primary)",
+        "item": "Accident and Netcare 911 insurance (Gr 000)",
         "amount": 378,
         "frequency": "yearly",
-        "note": "Compulsory for pre-primary pupils (Gr 000 to Gr R); 2027 premium estimated by the school",
-        "applies": "some",
+        "note": "Compulsory for pre-primary pupils; 2027 premium estimated by the school",
+        "applies": "Gr 000",
+        "included": false
+      },
+      {
+        "item": "Accident and Netcare 911 insurance (Gr 00)",
+        "amount": 378,
+        "frequency": "yearly",
+        "note": "Compulsory for pre-primary pupils; 2027 premium estimated by the school",
+        "applies": "Gr 00",
+        "included": false
+      },
+      {
+        "item": "Accident and Netcare 911 insurance (Gr R)",
+        "amount": 378,
+        "frequency": "yearly",
+        "note": "Compulsory for pre-primary pupils; 2027 premium estimated by the school",
+        "applies": "Gr R",
         "included": false
       }
     ]
