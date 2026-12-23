@@ -230,7 +230,7 @@
     "lat": -23.04386,
     "lng": 29.924274,
     "website": "https://www.ridgewaycollege.co.za/",
-    "phone": null,
+    "phone": "015 151 0111",
     "email": null,
     "language": null,
     "emis": "993304305",
@@ -256,51 +256,59 @@
       "year": 2027,
       "yearly": 31500,
       "monthly": 2625,
-      "registration": null,
+      "registration": 1300,
       "deposit": null,
       "instalments": 12,
-      "notes": "Independent school, Grade RRR to Grade 12, with boarding from Grade 4. 2027 school fees a year (12 monthly payments): Gr RRR-RR R31,500 (R2,625 a month); Gr R R36,000; Gr 1-3 R56,700; Gr 4-7 R64,500; Gr 8 R74,400; Gr 9 R80,100; Gr 10-11 R83,700; Gr 12 R83,700 over 10 months (R8,370, January to October). The school says the fees may still change. New learners pay a once-off registration fee: R1,300 (ECD), R2,600 (Preparatory), R3,200 (High School). Discounts: 10% if the year is paid by 7 January 2027, 5% by 1 February 2027; siblings 7% off. Also: IEB exam fees R310 a month (Gr 10-11), R372 (Gr 12); R35 a month programmes in Gr 6-9.",
+      "notes": "Independent school, Grade RRR to Grade 12, with boarding from Grade 4. The high school is on Leeu Street; the prep school is on Roodeval Road, Louis Trichardt. 2027 school fees a year (12 monthly payments): Gr RRR-RR R31,500 (R2,625 a month); Gr R R36,000; Gr 1-3 R56,700; Gr 4-7 R64,500; Gr 8 R74,400; Gr 9 R80,100; Gr 10-11 R83,700; Gr 12 R83,700 over 10 months (R8,370, January to October). The school says the fees may still change. New learners pay a once-off registration fee: R1,300 (Gr RRR-R), R2,600 (Gr 1-7), R3,200 (Gr 8-12). Discounts: 10% if the year is paid by 7 January 2027, 5% by 1 February 2027; siblings 7% off. Also: IEB exam fees R310 a month (Gr 10-11), R372 (Gr 12); R35 a month programmes in Gr 6-9.",
       "byGrade": [
         {
           "grade": "Gr RRR & RR",
           "yearly": 31500,
-          "monthly": 2625
+          "monthly": 2625,
+          "registration": 1300
         },
         {
           "grade": "Gr R",
           "yearly": 36000,
-          "monthly": 3000
+          "monthly": 3000,
+          "registration": 1300
         },
         {
           "grade": "Gr 1-3",
           "yearly": 56700,
-          "monthly": 4725
+          "monthly": 4725,
+          "registration": 2600
         },
         {
           "grade": "Gr 4-7",
           "yearly": 64500,
-          "monthly": 5375
+          "monthly": 5375,
+          "registration": 2600
         },
         {
           "grade": "Gr 8",
           "yearly": 74400,
-          "monthly": 6200
+          "monthly": 6200,
+          "registration": 3200
         },
         {
           "grade": "Gr 9",
           "yearly": 80100,
-          "monthly": 6675
+          "monthly": 6675,
+          "registration": 3200
         },
         {
           "grade": "Gr 10-11",
           "yearly": 83700,
-          "monthly": 6975
+          "monthly": 6975,
+          "registration": 3200
         },
         {
           "grade": "Gr 12",
           "yearly": 83700,
           "monthly": 8370,
-          "instalments": 10
+          "instalments": 10,
+          "registration": 3200
         }
       ],
       "sourceKind": "the 2027 fees on the school's website"
@@ -326,7 +334,7 @@
         "item": "IEB exam fees (Gr 10-11)",
         "amount": null,
         "frequency": "yearly",
-        "note": "R310 a month; the page doesn't say for how many months",
+        "note": "R310 a month; the school doesn't say for how many months",
         "applies": "Gr 10-11",
         "included": false
       },
@@ -334,7 +342,7 @@
         "item": "IEB exam fees (Gr 12)",
         "amount": null,
         "frequency": "yearly",
-        "note": "R372 a month; the page doesn't say for how many months",
+        "note": "R372 a month, January to October",
         "applies": "Gr 12",
         "included": false
       },

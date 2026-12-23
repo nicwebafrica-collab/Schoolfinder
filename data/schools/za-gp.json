@@ -2670,7 +2670,7 @@
       "registration": null,
       "deposit": null,
       "instalments": null,
-      "notes": "Public school charging fees. 2027 fees are R25,806 per pupil per year. Payment options as printed: monthly manual payments (including EFT) over 11 months, R2,346 a month; full settlement due 31 January 2027, R24,000 a year; debit order over 11 months, R2,228.73 a month (R24,516 a year). Because several monthly options are printed, no single monthly figure is shown. If any payment is missed, the full R25,806 becomes due. Fees are payable in full unless a fee exemption is approved. No registration fee or other levies are listed.",
+      "notes": "Public school charging fees. 2027 fees are R25,806 per pupil per year. Payment options: monthly manual payments (including EFT) over 11 months, R2,346 a month; full settlement due 31 January 2027, R24,000 a year; debit order over 11 months, R2,228.73 a month (R24,516 a year). If any payment is missed, the full R25,806 becomes due. Fees are payable in full unless a fee exemption is approved. No registration fee or other levies are listed.",
       "sourceKind": "the 2027 fees on the school's website"
     },
     "hiddenCosts": []
@@ -17244,7 +17244,7 @@
       "registration": 500,
       "deposit": 5000,
       "instalments": null,
-      "notes": "Independent girls' school, Grade RRR to Grade 12. 2027 fees a month, 12 payments in advance (January to December): Pre-primary (RRR to R) R5,710; Gr 1-3 R7,990; Gr 4-6 R8,390; Gr 7-9 R8,960; Gr 10-12 R9,740. Siblings pay less: R5,250, R7,360, R7,720, R8,240, R8,960 a month. A lower annual fee applies only if the year is paid in full by 24 December 2026 (R62,810 to R107,140), so no yearly figure is shown. Application fee R500; once-off enrolment fee R5,000 per family, non-refundable. The Grade 12 IEB exam fee is extra (amount set by the IEB, paid January to April 2027). Tours and outings are billed as they happen.",
+      "notes": "Independent girls' school, Grade RRR to Grade 12. 2027 fees a month, 12 payments in advance (January to December): Pre-primary (RRR to R) R5,710; Gr 1-3 R7,990; Gr 4-6 R8,390; Gr 7-9 R8,960; Gr 10-12 R9,740. Siblings pay less: R5,250, R7,360, R7,720, R8,240, R8,960 a month. A lower annual fee applies only if the year is paid in full by 24 December 2026 (R62,810 to R107,140). Application fee R500; once-off enrolment fee R5,000 per family, non-refundable. The Grade 12 IEB exam fee is extra (amount set by the IEB, paid January to April 2027). Tours and outings are billed as they happen.",
       "byGrade": [
         {
           "grade": "Gr RRR-R",

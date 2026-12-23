@@ -242,7 +242,7 @@
       "short": "KZN",
       "file": "schools/za-kzn.json",
       "rules": "rules/za-kzn.json",
-      "schoolCount": 85,
+      "schoolCount": 84,
       "updated": "2026-12",
       "ids": [
         "waterfall-preparatory",
@@ -328,7 +328,6 @@
         "felixton-college",
         "treverton-college",
         "treverton-preparatory",
-        "queensburg-primary-school",
         "cordwalles-preparatory-school"
       ],
       "bounds": [
