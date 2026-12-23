@@ -9289,5 +9289,262 @@
         "included": false
       }
     ]
+  },
+  {
+    "type": "Private",
+    "province": "KwaZulu-Natal",
+    "postcode": "3300",
+    "area": "Mooi River",
+    "city": "Mooi River",
+    "address": "R103 Old Main Road, Mooi River",
+    "website": "https://treverton.co.za/",
+    "phone": "033 263 1251",
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-23",
+    "sources": [
+      "https://treverton.co.za/wp-content/uploads/2026/10/Treverton-2027-Fee-Structure.pdf"
+    ],
+    "id": "treverton-college",
+    "name": "Treverton College",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "emis": "500284604",
+    "lat": -29.1991,
+    "lng": 30.0075,
+    "fees": {
+      "sourceKind": "the school's 2027 fee structure",
+      "year": 2027,
+      "yearly": 168790,
+      "monthly": null,
+      "instalments": null,
+      "registration": 7000,
+      "deposit": null,
+      "notes": "Independent boarding and day high school, Mooi River. 2027 day-scholar total per year (tuition + general purpose levy + campus development levy): Gr 8 R168,790; Gr 9 R168,360; Gr 10 R169,850; Gr 11 R167,020; Gr 12 R163,660 (tuition R151,460 in every grade). The campus development levy (R7,800) is per family, so a second child pays less. Boarding adds R160,000 a year. Paid by debit order over 11 months (Matrics 9); without a debit order, pay yearly or quarterly in advance. Whole year paid before school starts: 5% off tuition and boarding in Oct/Nov, 4.5% in Dec, 3% by 15 Jan. Younger siblings: 10% off tuition and boarding. Acceptance fee (non-refundable, shown as registration): R7,000 day scholars, R8,000 boarders; it includes R500 Old Trevertonian Association membership. Gr 12 IEB exam fees billed separately (R10,394 in 2027).",
+      "byGrade": [
+        {
+          "grade": "Gr 8",
+          "yearly": 168790,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 168360,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 169850,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 167020,
+          "monthly": null
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 163660,
+          "monthly": null
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Application fee",
+        "amount": 500,
+        "frequency": "once",
+        "note": "Non-refundable, paid with the application form",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Returned debit order",
+        "amount": 350,
+        "frequency": "once",
+        "note": "Admin fee each time a debit order is returned by the bank",
+        "applies": "penalty",
+        "included": false
+      },
+      {
+        "item": "Boarding",
+        "amount": 160000,
+        "frequency": "yearly",
+        "note": "Boarders only, on top of the day fee; boarders' acceptance fee is R8,000 instead of R7,000",
+        "applies": "boarders",
+        "included": false
+      },
+      {
+        "item": "Accident and Netcare 911 insurance",
+        "amount": 2040,
+        "frequency": "yearly",
+        "note": "Compulsory; 2027 premium estimated by the school; includes the R390 baseline concussion test",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "IEB exam fees",
+        "amount": 10394,
+        "frequency": "once",
+        "note": "Gr 12 only, billed on registration for the exams",
+        "applies": "Gr 12",
+        "included": false
+      }
+    ]
+  },
+  {
+    "type": "Private",
+    "province": "KwaZulu-Natal",
+    "postcode": "3300",
+    "area": "Mooi River",
+    "city": "Mooi River",
+    "address": "R103 Old Main Road, Mooi River",
+    "website": "https://treverton.co.za/",
+    "phone": "033 263 1251",
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-23",
+    "sources": [
+      "https://treverton.co.za/wp-content/uploads/2026/10/Treverton-2027-Fee-Structure.pdf"
+    ],
+    "id": "treverton-preparatory",
+    "name": "Treverton Preparatory",
+    "phase": "Primary",
+    "grades": "Gr 000-7",
+    "emis": "500284641",
+    "lat": -29.2006,
+    "lng": 30.008,
+    "fees": {
+      "sourceKind": "the school's 2027 fee structure",
+      "year": 2027,
+      "yearly": 45550,
+      "monthly": null,
+      "instalments": null,
+      "registration": 2500,
+      "deposit": null,
+      "notes": "Independent prep school with pre-primary and boarding, Mooi River. 2027 day total per year (tuition + general purpose levy, plus the R7,800 per-family campus development levy from Gr 1): Gr 000 (5 days) and Gr 00 R45,550; Gr R R53,790; Gr 1-2 R88,080; Gr 3 R88,530; Gr 4 R114,580; Gr 5 R118,380; Gr 6 R121,390; Gr 7 R144,060. Toddler classes: R28,850 (3 days), R37,400 (4 days), R45,410 (5 days); Gr 000 3 days R34,410. Boarding (Gr 1-7) adds R137,520 a year. Paid by debit order over 11 months; without a debit order, pay yearly or quarterly in advance. Whole year paid before school starts: 5% off tuition and boarding in Oct/Nov, 4.5% in Dec, 3% by 15 Jan. Younger siblings: 10% off tuition and boarding. Acceptance fee (non-refundable, shown as registration): pre-primary R2,500; Prep R5,000 day, R6,000 boarders (Prep includes R500 Old Trevertonian Association membership).",
+      "byGrade": [
+        {
+          "grade": "Gr 000",
+          "yearly": 45550,
+          "monthly": null,
+          "registration": 2500
+        },
+        {
+          "grade": "Gr 00",
+          "yearly": 45550,
+          "monthly": null,
+          "registration": 2500
+        },
+        {
+          "grade": "Gr R",
+          "yearly": 53790,
+          "monthly": null,
+          "registration": 2500
+        },
+        {
+          "grade": "Gr 1-2",
+          "yearly": 88080,
+          "monthly": null,
+          "registration": 5000
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 88530,
+          "monthly": null,
+          "registration": 5000
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 114580,
+          "monthly": null,
+          "registration": 5000
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 118380,
+          "monthly": null,
+          "registration": 5000
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 121390,
+          "monthly": null,
+          "registration": 5000
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 144060,
+          "monthly": null,
+          "registration": 5000
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Application fee",
+        "amount": 500,
+        "frequency": "once",
+        "note": "Non-refundable, paid with the application form",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Returned debit order",
+        "amount": 350,
+        "frequency": "once",
+        "note": "Admin fee each time a debit order is returned by the bank",
+        "applies": "penalty",
+        "included": false
+      },
+      {
+        "item": "Boarding (Gr 1-7)",
+        "amount": 137520,
+        "frequency": "yearly",
+        "note": "Boarders only, on top of the day fee; boarders' acceptance fee is R6,000 instead of R5,000",
+        "applies": "boarders",
+        "included": false
+      },
+      {
+        "item": "Accident and Netcare 911 insurance (Gr 1-7)",
+        "amount": 830,
+        "frequency": "yearly",
+        "note": "Compulsory; 2027 premium estimated by the school",
+        "applies": "Gr 1-7",
+        "included": false
+      },
+      {
+        "item": "Accident and Netcare 911 insurance (pre-primary)",
+        "amount": 378,
+        "frequency": "yearly",
+        "note": "Compulsory for pre-primary pupils (Gr 000 to Gr R); 2027 premium estimated by the school",
+        "applies": "some",
+        "included": false
+      }
+    ]
   }
 ]

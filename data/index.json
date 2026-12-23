@@ -241,7 +241,7 @@
       "short": "KZN",
       "file": "schools/za-kzn.json",
       "rules": "rules/za-kzn.json",
-      "schoolCount": 81,
+      "schoolCount": 83,
       "updated": "2026-12",
       "ids": [
         "waterfall-preparatory",
@@ -324,7 +324,9 @@
         "grantleigh-school",
         "southcity-christian-schools",
         "st-annes-college",
-        "felixton-college"
+        "felixton-college",
+        "treverton-college",
+        "treverton-preparatory"
       ],
       "bounds": [
         -30.8726,
