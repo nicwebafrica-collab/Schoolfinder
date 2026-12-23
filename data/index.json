@@ -386,7 +386,7 @@
       "short": "Western Cape",
       "file": "schools/za-wc.json",
       "rules": null,
-      "schoolCount": 65,
+      "schoolCount": 66,
       "updated": "2026-12",
       "ids": [
         "bizweni-primary-school",
@@ -453,7 +453,8 @@
         "oakhill-school",
         "rosebank-progress-college",
         "sun-valley-primary-school",
-        "hoerskool-jan-van-riebeeck"
+        "hoerskool-jan-van-riebeeck",
+        "hartenbos-laerskool"
       ],
       "bounds": [
         -34.4129,
