@@ -47,7 +47,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 177,
+      "schoolCount": 178,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -226,7 +226,8 @@
         "waterkloof-house-preparatory",
         "woodlands-international-college",
         "hoerskool-drie-riviere",
-        "grace-trinity-school-for-girls"
+        "grace-trinity-school-for-girls",
+        "poplar-academy"
       ],
       "bounds": [
         -26.7360185101,
@@ -344,19 +345,20 @@
       "short": "Limpopo",
       "file": "schools/za-lp.json",
       "rules": null,
-      "schoolCount": 4,
+      "schoolCount": 5,
       "updated": "2026-12",
       "ids": [
         "cradle-academy",
         "lord-milner-school",
         "prenora-english-medium-preparatory",
-        "ridgeway-college"
+        "ridgeway-college",
+        "southern-cross-schools"
       ],
       "bounds": [
         -24.9552,
         28.4126,
         -23.04386,
-        29.924274
+        30.9475
       ]
     },
     {

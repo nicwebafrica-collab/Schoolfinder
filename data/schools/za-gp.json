@@ -17284,5 +17284,91 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "poplar-academy",
+    "name": "Poplar Academy",
+    "type": "Private",
+    "phase": "Primary",
+    "grades": "Pre-school-Gr 7",
+    "area": "Crowthorne",
+    "city": "Midrand",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "39 Whisken Avenue, Crowthorne, Midrand",
+    "lat": -25.9788,
+    "lng": 28.088,
+    "website": null,
+    "phone": null,
+    "email": null,
+    "language": null,
+    "emis": "700400805",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 850
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-23",
+    "sources": [
+      "https://www.education.gov.za/LinkClick.aspx?fileticket=cF64WfdfGD0%3D&tabid=466&portalid=0&mid=14616"
+    ],
+    "fees": {
+      "year": 2027,
+      "yearly": 49500,
+      "monthly": 4500,
+      "registration": 4000,
+      "deposit": null,
+      "instalments": 11,
+      "notes": "Independent nursery, pre-school and primary school in Crowthorne, Midrand. 2027 fees per year, payable over 11 months: Pre-school R49,500 (11 x R4,500), Grade R R73,700 (11 x R6,700), Grade 1-7 R101,200 (11 x R9,200). 5% off if the year is paid before 31 January 2027 (R47,025 / R70,015 / R96,140), and a 5% sibling discount. Poplar Pathways, a separate programme: Grade R R86,900 (11 x R7,900) and Early Literacy class R118,800 (11 x R10,800). Non-refundable enrolment fee: pre-school R4,000, Grade 1-7 R8,000 (R4,000 is deducted for a child moving up from Poplar pre-school); the sheet doesn't say which applies to Grade R. Aftercare R850 a month (agreement) or R55 an hour (ad hoc). Notice: one term for Gr 1-7, one month for pre-school and Grade R. Fees from the school's 2027 fee sheet, sent to SchoolMap by the school.",
+      "sourceKind": "the school's 2027 fee sheet, sent to SchoolMap by the school",
+      "byGrade": [
+        {
+          "grade": "Pre-school",
+          "yearly": 49500,
+          "monthly": 4500,
+          "instalments": 11,
+          "registration": 4000
+        },
+        {
+          "grade": "Gr R",
+          "yearly": 73700,
+          "monthly": 6700,
+          "instalments": 11,
+          "registration": null
+        },
+        {
+          "grade": "Gr 1-7",
+          "yearly": 101200,
+          "monthly": 9200,
+          "instalments": 11,
+          "registration": 8000
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Annual admin fee",
+        "amount": 800,
+        "frequency": "yearly",
+        "applies": "everyone",
+        "included": false,
+        "note": "Listed under Additional Fees"
+      },
+      {
+        "item": "Camp (Gr 4-6)",
+        "amount": null,
+        "frequency": "yearly",
+        "applies": "optional",
+        "included": false,
+        "note": "About R2,500 (printed '±R2 500'), Grade 4 to 6, optional, subject to interest"
+      }
+    ]
   }
 ]

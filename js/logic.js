@@ -165,10 +165,14 @@
   }
 
   // Registration and deposit for a grade: the grade's own row when it has one (Charlton: Gr 1-7 R6,500, Gr 8-10
-  // R8,500 deposit, V43-2), otherwise the school's headline figure.
+  // R8,500 deposit, V43-2), otherwise the school's headline figure. A row that says null on purpose means the
+  // school prints none for that grade, so the headline must not fill it in (V75-15: Southern Cross Gr 12 and
+  // Poplar Academy Gr R were shown the pre-school's R4,000 enrolment fee).
   function onceFee(school, grade, key) {
     var f = school.fees || {}, row = feeRow(school, grade);
-    return isNum(row[key]) ? row[key] : isNum(f[key]) ? f[key] : null;
+    if (isNum(row[key])) return row[key];
+    if (row !== f && row.noneOnSheet && row.noneOnSheet.indexOf(key) !== -1) return null;
+    return isNum(f[key]) ? f[key] : null;
   }
   function depositFor(school, grade) { return onceFee(school, grade, "deposit"); }
   function registrationFor(school, grade) { return onceFee(school, grade, "registration"); }
@@ -461,6 +465,13 @@
 
   // Optional note fields named "evidence" or ending in "Evidence" are kept as plain text (capped like other text).
   // Not shown in the app, and not in the public data.
+  // Once-off fees a grade row sets to null on purpose ("registration": null): the school prints none for that grade
+  // (V75-15). A missing key still falls back to the school's headline figure; text we can't read does not count.
+  function noneOnSheet(g) {
+    var keys = ["registration", "deposit"].filter(function (k) { return Object.prototype.hasOwnProperty.call(g, k) && g[k] === null; });
+    return keys.length ? { noneOnSheet: keys } : {};
+  }
+
   function evidence(v) {
     var out = {};
     Object.keys(v || {}).forEach(function (k) { if (/(^e|E)vidence$/.test(k) && str(v[k]) !== null) out[k] = longStr(v[k]); });
@@ -527,7 +538,8 @@
         sourceKind: str(f.sourceKind),
         problems: feeProblems,
         byGrade: list(f.byGrade, function (g) { g = obj(g); return g && str(g.grade) ? Object.assign({ grade: str(g.grade), yearly: fee(g.yearly, str(g.grade) + " yearly fee"), monthly: fee(g.monthly, str(g.grade) + " monthly fee"), instalments: num(g.instalments),
-          deposit: fee(g.deposit, str(g.grade) + " deposit"), registration: fee(g.registration, str(g.grade) + " registration"), note: longStr(g.note) }, evidence(g)) : null; })
+          deposit: fee(g.deposit, str(g.grade) + " deposit"), registration: fee(g.registration, str(g.grade) + " registration"), note: longStr(g.note) },
+          noneOnSheet(g), evidence(g)) : null; })
       }, evidence(f)),
       hiddenCosts: list(s.hiddenCosts, cleanCost),
       outings: list(s.outings, function (o) { o = obj(o); return o && str(o.name) ? Object.assign({ name: str(o.name), grades: str(o.grades), cost: parseAmount(o.cost), when: str(o.when), note: longStr(o.note) },
