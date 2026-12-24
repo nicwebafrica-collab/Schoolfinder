@@ -17505,7 +17505,7 @@
     "lastChecked": "2026-12-24",
     "noFee": false,
     "id": "betharry-english-private-school",
-    "name": "Betharry English Private School",
+    "name": "Bertharry English Private School",
     "type": "Private",
     "phase": "Combined",
     "grades": "Gr 1-12",
@@ -17528,7 +17528,7 @@
       "year": 2027,
       "yearly": 18000,
       "monthly": 1500,
-      "instalments": 12,
+      "instalments": null,
       "registration": 800,
       "deposit": 500,
       "notes": "Independent English-medium school, Tembisa, Kempton Park. 2027 fees per learner (monthly / quarterly / yearly): Pre-school R1,300 / R3,900 / R15,600 (pre-school grades not printed); Grade 1-3 R1,500 / R4,500 / R18,000; Grade 4-6 R1,600 / R4,800 / R19,200; Grade 7-9 R1,700 / R5,100 / R20,400; Grade 10-12 R1,800 / R5,400 / R21,600. New learners: registration R800 and a compulsory refundable deposit of R500. Returning learners: re-registration R350. Non-South African learners pay R1,000 in advance.",
@@ -17561,7 +17561,7 @@
         "amount": 350,
         "frequency": "yearly",
         "note": "Returning learners each year (new learners pay the R800 registration instead)",
-        "applies": "everyone",
+        "applies": "some",
         "included": false
       }
     ]
@@ -17609,7 +17609,7 @@
       "instalments": 12,
       "registration": null,
       "deposit": null,
-      "notes": "Independent Montessori school, Randpark Ridge, Randburg. 2027 fees billed over 12 months, January to December 2027 (monthly / year / 5% discounted year if paid on or before 31 January 2027): Grade R R4,550 / R54,600 / R51,870; Grade 1-3 R5,300 / R63,600 / R60,420; Grade 4-6 R5,400 / R64,800 / R61,560; Grade 7 R5,500 / R66,000 / R62,700. Pre-school: 'Grade RRRR' R3,250 / R39,000 / R37,050 and 'Grade RRR-RR' R3,550 / R42,600 / R40,470. Fees include textbooks, workbooks, files and in-house extra murals; outside providers' extra murals are extra. Sibling discounts 5%, 10% and 15%. Aftercare from R650 a month (till 4 pm) or R950 (till 6 pm), ad hoc R145 a day. No registration or deposit amounts on the page.",
+      "notes": "Independent Montessori school, Randpark Ridge, Randburg. 2027 fees billed over 12 months, January to December 2027 (monthly / year / 5% discounted year if paid on or before 31 January 2027): Grade R R4,550 / R54,600 / R51,870; Grade 1-3 R5,300 / R63,600 / R60,420; Grade 4-6 R5,400 / R64,800 / R61,560; Grade 7 R5,500 / R66,000 / R62,700. Pre-school: 'Grade RRRR' R3,250 / R39,000 / R37,050 and 'Grade RRR-RR' R3,550 / R42,600 / R40,470. Fees include textbooks, workbooks, files and in-house extra murals; outside providers' extra murals are extra. Sibling discounts 5%, 10% and 15%. Aftercare R650 a month till 4 pm or R950 till 6 pm; a till-3 pm option is also listed (R400 a month, lunch charge unclear, so ask the school); ad hoc R145 a day. No registration or deposit amounts on the page.",
       "byGrade": [
         {
           "grade": "Gr R",
