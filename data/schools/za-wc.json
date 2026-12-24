@@ -6186,5 +6186,59 @@
         "included": false
       }
     ]
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 1700
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-24",
+    "noFee": false,
+    "id": "hendrik-louw-laerskool",
+    "name": "Hendrik Louw Laerskool",
+    "type": "Public",
+    "phase": "Primary",
+    "grades": "Gr RR-7",
+    "area": "Strand",
+    "city": "Strand",
+    "province": "Western Cape",
+    "postcode": "7140",
+    "address": "Piet Retief Street, Strand",
+    "lat": -34.1134,
+    "lng": 18.8287,
+    "website": "https://hendriklouw.com/",
+    "phone": "021 853 1045",
+    "emis": "111309261",
+    "quintile": 5,
+    "sources": [
+      "https://hendriklouw.com/eng/school-information/school-fees"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fees page",
+      "year": 2027,
+      "yearly": 27500,
+      "monthly": 2500,
+      "instalments": 11,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-paying public primary school, Strand. 2027 school fees for Grade RR to Grade 7: R27,500 a year, or R2,500 a month for 11 months (1 January to 1 November), by debit order, internet transfer before the 7th, or at the school. Paying the full year by EFT before 31 December 2026: R25,000 instead of R27,500. Aftercare R1,700 a month for 11 months; afternoon waiting class (Grade RR to Grade 3 only) R500 a month for 11 months; morning waiting class R220 a month.",
+      "byGrade": [
+        {
+          "grade": "Gr RR-7",
+          "yearly": 27500,
+          "monthly": 2500
+        }
+      ]
+    },
+    "hiddenCosts": []
   }
 ]

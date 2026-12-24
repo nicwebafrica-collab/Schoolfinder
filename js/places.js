@@ -140,6 +140,9 @@
     { name: "Polokwane", region: "Limpopo", lat: -23.9045, lng: 29.4689, aliases: ["pietersburg"] },
     { name: "Hoedspruit", region: "Limpopo", lat: -24.3550, lng: 30.9600 },
     { name: "Makhado", region: "Limpopo", lat: -23.0450, lng: 29.9050, aliases: ["louis trichardt"] },
+    { name: "Groblersdal", region: "Limpopo", lat: -25.1700, lng: 29.3970 },
+    { name: "Howick", region: "KZN", lat: -29.4780, lng: 30.2300 },
+    { name: "Strand", region: "Western Cape", lat: -34.1100, lng: 18.8270, note: "Somerset West" },
     { name: "Carletonville", region: "Gauteng", lat: -26.3600, lng: 27.3980 },
     { name: "Jeffreys Bay", region: "Eastern Cape", lat: -34.0500, lng: 24.9150, aliases: ["j-bay", "jbay"] },
     { name: "Queenstown", region: "Eastern Cape", lat: -31.8976, lng: 26.8753, aliases: ["komani"] }

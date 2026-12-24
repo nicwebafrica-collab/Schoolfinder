@@ -508,5 +508,76 @@
         "included": false
       }
     ]
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-24",
+    "noFee": false,
+    "id": "hoerskool-ben-viljoen",
+    "name": "Hoërskool Ben Viljoen",
+    "type": "Public",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "area": "Groblersdal",
+    "city": "Groblersdal",
+    "province": "Limpopo",
+    "postcode": "0470",
+    "address": "Voortrekker Street, Groblersdal",
+    "lat": -25.1738,
+    "lng": 29.4046,
+    "website": "https://www.benviljoen.co.za/",
+    "phone": "013 262 2061",
+    "emis": "996606537",
+    "quintile": 5,
+    "sources": [
+      "https://www.benviljoen.co.za/en/administration/finance.html"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 finances page",
+      "year": 2027,
+      "yearly": 39050,
+      "monthly": 3550,
+      "instalments": 11,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-paying public high school, Groblersdal. 2027 school fees: R39,050 a year, or R3,550 a month from January to November (11 months), due by the 7th of each month. No discount for paying the year in advance. A compulsory textbook fee of R950 (subject fees included) is due by 13 January 2027; lost textbooks cost R300 each. New Grade 8s: R350 welcoming (camp and welcoming package) by 13 January 2027. Visual Art (Gr 10-12): half the cost paid by parents (amount from the teacher). The hostel fee on the page is printed under a 2023 heading, so it is not shown here.",
+      "byGrade": [
+        {
+          "grade": "Gr 8-12",
+          "yearly": 39050,
+          "monthly": 3550
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Textbook fee (incl. subject fees)",
+        "amount": 950,
+        "frequency": "yearly",
+        "note": "Compulsory; due by 13 January 2027",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Grade 8 welcoming (camp and package)",
+        "amount": 350,
+        "frequency": "once",
+        "note": "New Grade 8 learners",
+        "applies": "Gr 8",
+        "included": false
+      }
+    ]
   }
 ]

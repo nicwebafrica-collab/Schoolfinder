@@ -9671,5 +9671,68 @@
         "included": false
       }
     ]
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-24",
+    "noFee": false,
+    "id": "howick-high-school",
+    "name": "Howick High School",
+    "type": "Public",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "area": "Greendale Park",
+    "city": "Howick",
+    "province": "KwaZulu-Natal",
+    "postcode": "3290",
+    "address": "Amber Avenue, Greendale Park, Howick",
+    "lat": -29.4789,
+    "lng": 30.2098,
+    "website": "https://howickhigh.co.za/",
+    "phone": "033 330 2858",
+    "emis": "500158619",
+    "quintile": 5,
+    "sources": [
+      "https://howickhigh.co.za/about-hhs/fees/"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fees page",
+      "year": 2027,
+      "yearly": 51700,
+      "monthly": 5170,
+      "instalments": 10,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-paying public high school, Howick. 2027 school fees as adopted at the parents' budget meeting of 29 October 2026: R51,700 per learner a year, or R12,925 a term (4 terms in advance), or R5,170 a month x 10 (January to October). Paying in full by 28 February 2027: 7.5% off (R3,877.50), so R47,822.50. Instalments only with an 'Agreement To Pay School Fees' form returned by 28 February 2027. Personal accident cover is included in school fees. Weekly boarding is extra: R66,900 a year (R16,725 x 4 terms in advance).",
+      "byGrade": [
+        {
+          "grade": "Gr 8-12",
+          "yearly": 51700,
+          "monthly": 5170
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Weekly boarding",
+        "amount": 66900,
+        "frequency": "yearly",
+        "note": "Boarders only; R16,725 x 4 terms, payable in advance",
+        "applies": "boarders",
+        "included": false
+      }
+    ]
   }
 ]

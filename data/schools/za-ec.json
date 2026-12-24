@@ -1556,5 +1556,100 @@
         "included": false
       }
     ]
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-24",
+    "noFee": false,
+    "id": "the-hill-college",
+    "name": "The Hill College",
+    "type": "Private",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "area": "Mill Park",
+    "city": "Gqeberha",
+    "province": "Eastern Cape",
+    "postcode": "6001",
+    "address": "37 Cape Road, Mill Park, Gqeberha",
+    "lat": -33.9613,
+    "lng": 25.6055,
+    "website": "https://hillcollege.co.za/",
+    "phone": "041 373 7043",
+    "emis": "200100918",
+    "quintile": null,
+    "sources": [
+      "https://hillcollege.co.za/hill-college-high-school/our-fees-for-2027/"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fees page",
+      "year": 2027,
+      "yearly": 90840,
+      "monthly": 7570,
+      "instalments": 12,
+      "registration": null,
+      "deposit": null,
+      "notes": "Independent high school, Mill Park, Gqeberha. 2027 tuition and class notes: R7,570 a month for 12 months (by the 5th of each month, in advance), R90,840 a year; or one payment of R87,200 by end January 2027 (4% off tuition). Textbooks and subject costs are extra. Application fee R750, once, non-refundable. An acceptance deposit of R7,570 secures a seat; it is non-refundable but taken off the 12th monthly payment (or the annual payment), so it is not an extra cost. Subject costs, once a year: computer students R700, science students R350, design students R800.",
+      "byGrade": [
+        {
+          "grade": "Gr 8-12",
+          "yearly": 90840,
+          "monthly": 7570
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Application fee",
+        "amount": 750,
+        "frequency": "once",
+        "note": "Payable on application, non-refundable",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Computer consumables and software",
+        "amount": 700,
+        "frequency": "yearly",
+        "note": "Computer students only",
+        "applies": "some",
+        "included": false
+      },
+      {
+        "item": "Lab chemicals and equipment",
+        "amount": 350,
+        "frequency": "yearly",
+        "note": "Science students only",
+        "applies": "some",
+        "included": false
+      },
+      {
+        "item": "Design teaching aids",
+        "amount": 800,
+        "frequency": "yearly",
+        "note": "Design students only",
+        "applies": "some",
+        "included": false
+      },
+      {
+        "item": "Textbooks",
+        "amount": null,
+        "frequency": "yearly",
+        "note": "Not in tuition; amount not printed",
+        "applies": "everyone",
+        "included": false
+      }
+    ]
   }
 ]
