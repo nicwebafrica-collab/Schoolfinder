@@ -17634,5 +17634,127 @@
       ]
     },
     "hiddenCosts": []
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-24",
+    "noFee": false,
+    "id": "doxa-deo-edendale-school",
+    "name": "Doxa Deo Edendale School",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr RRR-12",
+    "area": "Cullinan",
+    "city": "Cullinan",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "Cnr Zambezi Drive and Cullinan Road, Cullinan",
+    "lat": -25.6886,
+    "lng": 28.4479,
+    "website": "https://www.edendaleschool.co.za/",
+    "phone": "012 003 2007",
+    "emis": "700211599",
+    "quintile": null,
+    "sources": [
+      "https://www.edendaleschool.co.za/wp-content/uploads/2026/09/2027-School-Fees.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee structure",
+      "year": 2027,
+      "yearly": 29810,
+      "monthly": 2710,
+      "instalments": 11,
+      "registration": null,
+      "deposit": null,
+      "notes": "Independent school, Grade RRR to Grade 12, Cullinan. 2027 school fees per child, paid over 11 months in advance (Grade 12 over 10 months), or a discounted year paid by 28 February 2027: Grade RRR-R R2,710 x 11, R29,810 (R28,320); Grade 1-3 R3,020 x 11, R33,220 (R31,560); Grade 4-7 R3,470 x 11, R38,170 (R36,260); Grade 8-11 R4,210 x 11, R46,310 (R43,995); Grade 12 R4,600 x 10, R46,000 (R43,700). Siblings pay less (e.g. Grade 1-3 R2,870 a month). Enrolment fee for new learners Grade R to Grade 11: R1,890, non-refundable. Re-registration for current learners Grade R to Grade 12: R1,100 (R1,530 after 30 November 2026). Grade RRR-RR pay no enrolment or re-registration fee. Compulsory stationery packs are billed per grade in January 2027 (amounts not printed). Hostel (Grade 7-11): R5,780 x 11, R63,580 (R60,400 by 28 February 2027); Grade 12 R6,340 x 10, R63,400 (R60,230); hostel registration R2,000 a year.",
+      "byGrade": [
+        {
+          "grade": "Gr RRR-RR",
+          "yearly": 29810,
+          "monthly": 2710,
+          "instalments": 11
+        },
+        {
+          "grade": "Gr R",
+          "yearly": 29810,
+          "monthly": 2710,
+          "instalments": 11,
+          "registration": 1890
+        },
+        {
+          "grade": "Gr 1-3",
+          "yearly": 33220,
+          "monthly": 3020,
+          "instalments": 11,
+          "registration": 1890
+        },
+        {
+          "grade": "Gr 4-7",
+          "yearly": 38170,
+          "monthly": 3470,
+          "instalments": 11,
+          "registration": 1890
+        },
+        {
+          "grade": "Gr 8-11",
+          "yearly": 46310,
+          "monthly": 4210,
+          "instalments": 11,
+          "registration": 1890
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 46000,
+          "monthly": 4600,
+          "instalments": 10
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Re-registration",
+        "amount": 1100,
+        "frequency": "yearly",
+        "note": "Current learners Gr R-12 (R1,530 if paid after 30 November); new learners pay the enrolment fee instead; Gr RRR-RR exempt",
+        "applies": "some",
+        "included": false
+      },
+      {
+        "item": "Stationery pack",
+        "amount": null,
+        "frequency": "yearly",
+        "note": "Compulsory for all learners, billed per grade in January; amount not printed",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Hostel",
+        "amount": 63580,
+        "frequency": "yearly",
+        "note": "Boarders Gr 7-11 (R5,780 x 11); Gr 12 R63,400 (R6,340 x 10)",
+        "applies": "boarders",
+        "included": false
+      },
+      {
+        "item": "Hostel registration",
+        "amount": 2000,
+        "frequency": "yearly",
+        "note": "Boarders; new and current hostel learners, non-refundable",
+        "applies": "boarders",
+        "included": false
+      }
+    ]
   }
 ]

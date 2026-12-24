@@ -48,7 +48,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 182,
+      "schoolCount": 183,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -232,13 +232,14 @@
         "hoerskool-menlopark",
         "laerskool-elspark",
         "betharry-english-private-school",
-        "randpark-ridge-montessori"
+        "randpark-ridge-montessori",
+        "doxa-deo-edendale-school"
       ],
       "bounds": [
         -26.7360185101,
         27.407,
         -25.573378,
-        28.435031
+        28.4479
       ]
     },
     {
