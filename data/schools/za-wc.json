@@ -6240,5 +6240,116 @@
       ]
     },
     "hiddenCosts": []
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-25",
+    "id": "gene-louw-primary-school",
+    "name": "Gene Louw Primary School",
+    "type": "Public",
+    "phase": "Primary",
+    "grades": "Gr 1-7",
+    "area": "Amanda Glen",
+    "city": "Durbanville",
+    "province": "Western Cape",
+    "postcode": "7550",
+    "address": "Tulip Street, Amanda Glen, Durbanville",
+    "lat": -33.8541,
+    "lng": 18.6587,
+    "website": "https://genelouw.co.za/",
+    "phone": "021 976 8144",
+    "emis": "101309250",
+    "quintile": 5,
+    "sources": [
+      "https://genelouw.co.za/algemene-inligting/"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee page",
+      "year": 2027,
+      "yearly": 31500,
+      "monthly": 3150,
+      "instalments": 10,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-paying public primary school, Durbanville. 2027 school fees: R31,500 a year per learner, payable in advance, or 10 equal monthly payments of R3,150 (February to November), or 11 equal monthly payments of R2,863.65 (January to November). Paying the full year early earns a discount that depends on the date and method: from R3,150 off (R28,350 by EFT by 31 December 2026) down to R2,320 off (R29,180 in cash at the finance office by 28 February 2027). Aftercare is offered for Gr 4-7 (lunch and homework supervision); no price on the page.",
+      "byGrade": [
+        {
+          "grade": "Gr 1-7",
+          "yearly": 31500,
+          "monthly": 3150
+        }
+      ]
+    },
+    "hiddenCosts": []
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-25",
+    "id": "stellenberg-high-school",
+    "name": "Hoërskool Stellenberg",
+    "type": "Public",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "area": "Stellenberg",
+    "city": "Durbanville",
+    "province": "Western Cape",
+    "postcode": "7550",
+    "address": "Mountain View Road, Stellenberg, Durbanville",
+    "lat": -33.8636,
+    "lng": 18.6621,
+    "website": "https://stellenberg.org.za/",
+    "phone": "021 919 1029",
+    "emis": "101310326",
+    "quintile": 5,
+    "sources": [
+      "https://stellenberg.org.za/wp-content/uploads/2026/11/1_SchoolFees2027.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee letter",
+      "year": 2027,
+      "yearly": 51465,
+      "monthly": 5146.5,
+      "instalments": 10,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-paying public high school, Stellenberg, Durbanville (Bellville area). 2027 school fees approved at the parents' budget meeting: Gr 8-9 R51,465 a year, Gr 10-12 R50,425 a year, payable in advance by 31 January 2027, or in instalments: 10 monthly payments (31 January to 31 October; Gr 8-9 R5,146.50, Gr 10-12 R5,042.50), 11 monthly payments (31 January to 30 November; Gr 8-9 R4,678.64, Gr 10-12 R4,584.09) or 4 quarterly payments (by 13 January, 6 April, 20 July and 5 October; Gr 8-9 R12,866.25, Gr 10-12 R12,606.25). Paying the full year before 31 December 2026 gives 5% off (Gr 8-9 R48,891.75, Gr 10-12 R47,903.75); before 31 January 2027 gives 2.5% off. Parents can apply for exemption by 31 March 2027.",
+      "byGrade": [
+        {
+          "grade": "Gr 8-9",
+          "yearly": 51465,
+          "monthly": 5146.5
+        },
+        {
+          "grade": "Gr 10-12",
+          "yearly": 50425,
+          "monthly": 5042.5
+        }
+      ]
+    },
+    "hiddenCosts": []
   }
 ]

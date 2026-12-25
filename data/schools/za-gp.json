@@ -17756,5 +17756,58 @@
         "included": false
       }
     ]
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-25",
+    "id": "hoerskool-oosterlig",
+    "name": "Hoërskool Oosterlig",
+    "type": "Public",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "area": "Sunward Park",
+    "city": "Boksburg",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "Corner Suikerbekkie and Sonskyn Street, Sunward Park, Boksburg",
+    "lat": -26.2639,
+    "lng": 28.2555,
+    "website": "https://www.hsoosterlig.co.za/",
+    "phone": "011 913 1055",
+    "emis": "700160606",
+    "quintile": 5,
+    "sources": [
+      "https://www.hsoosterlig.co.za/finansies/"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee page",
+      "year": 2027,
+      "yearly": 30480,
+      "monthly": 2540,
+      "instalments": 12,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-paying public high school, Sunward Park, Boksburg. 2027 school fees: R30,480 for the year, or 12 equal monthly payments of R2,540, due on or before the 7th of each month. The page offers 5% off (R1,524, so R28,956) for paying the full year early, but the deadline it prints says February 2026, so check the date with the school. Parents can apply to the school for fee exemption.",
+      "byGrade": [
+        {
+          "grade": "Gr 8-12",
+          "yearly": 30480,
+          "monthly": 2540
+        }
+      ]
+    },
+    "hiddenCosts": []
   }
 ]

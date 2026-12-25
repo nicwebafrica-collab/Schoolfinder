@@ -48,7 +48,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 183,
+      "schoolCount": 184,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -233,7 +233,8 @@
         "laerskool-elspark",
         "betharry-english-private-school",
         "randpark-ridge-montessori",
-        "doxa-deo-edendale-school"
+        "doxa-deo-edendale-school",
+        "hoerskool-oosterlig"
       ],
       "bounds": [
         -26.7360185101,
@@ -389,13 +390,32 @@
       ]
     },
     {
+      "id": "za-nw",
+      "country": "ZA",
+      "province": "North West",
+      "short": "North West",
+      "file": "schools/za-nw.json",
+      "rules": null,
+      "schoolCount": 1,
+      "updated": "2026-12",
+      "ids": [
+        "hoerskool-wesvalia"
+      ],
+      "bounds": [
+        -26.8434,
+        26.6635,
+        -26.8434,
+        26.6635
+      ]
+    },
+    {
       "id": "za-wc",
       "country": "ZA",
       "province": "Western Cape",
       "short": "Western Cape",
       "file": "schools/za-wc.json",
       "rules": null,
-      "schoolCount": 67,
+      "schoolCount": 69,
       "updated": "2026-12",
       "ids": [
         "bizweni-primary-school",
@@ -464,7 +484,9 @@
         "sun-valley-primary-school",
         "hoerskool-jan-van-riebeeck",
         "hartenbos-laerskool",
-        "hendrik-louw-laerskool"
+        "hendrik-louw-laerskool",
+        "gene-louw-primary-school",
+        "stellenberg-high-school"
       ],
       "bounds": [
         -34.4129,
