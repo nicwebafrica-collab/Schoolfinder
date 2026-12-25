@@ -17809,5 +17809,73 @@
       ]
     },
     "hiddenCosts": []
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-25",
+    "id": "rynfield-primary-school",
+    "name": "Rynfield Primary School",
+    "type": "Public",
+    "phase": "Primary",
+    "grades": "Gr R-7",
+    "area": "Rynfield",
+    "city": "Benoni",
+    "province": "Gauteng",
+    "postcode": "1500",
+    "address": "9 Malherbe Road, Rynfield, Benoni",
+    "lat": -26.1661,
+    "lng": 28.3276,
+    "website": "https://rps.org.za/",
+    "phone": "011 849 5215",
+    "emis": "700310714",
+    "quintile": 5,
+    "sources": [
+      "https://rps.org.za/fee-structure",
+      "https://rps.org.za/wp-content/uploads/2026/11/Newsletter-No.38-2026.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee page",
+      "year": 2027,
+      "yearly": 39160,
+      "monthly": 3560,
+      "instalments": 11,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-paying public primary school, Rynfield, Benoni. 2027 school fees: Grade R R39,160 a year or R3,560 a month; Grades 1-7 R35,750 a year or R3,250 a month. Monthly fees are paid over 11 months (January to November), before the 7th of each month, by debit order on the 1st, 16th, 21st or 26th. Paying the full year before 31 January 2027 gives 10% off (Grade R R35,244, Grades 1-7 R32,175). No sibling discounts. New learners in Grades 2-7 in 2027 pay a once-off development levy of R500.",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": 39160,
+          "monthly": 3560
+        },
+        {
+          "grade": "Gr 1-7",
+          "yearly": 35750,
+          "monthly": 3250
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Development levy (new learners)",
+        "amount": 500,
+        "frequency": "once",
+        "note": "Once-off, for new learners enrolled in Grades 2-7 in 2027",
+        "applies": "some",
+        "included": false
+      }
+    ]
   }
 ]
