@@ -393,25 +393,6 @@
       ]
     },
     {
-      "id": "za-nw",
-      "country": "ZA",
-      "province": "North West",
-      "short": "North West",
-      "file": "schools/za-nw.json",
-      "rules": null,
-      "schoolCount": 1,
-      "updated": "2026-12",
-      "ids": [
-        "de-kroon-primary-school"
-      ],
-      "bounds": [
-        -25.6669,
-        27.7968,
-        -25.6669,
-        27.7968
-      ]
-    },
-    {
       "id": "za-wc",
       "country": "ZA",
       "province": "Western Cape",
