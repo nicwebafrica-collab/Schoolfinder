@@ -48,7 +48,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 185,
+      "schoolCount": 187,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -235,7 +235,9 @@
         "randpark-ridge-montessori",
         "doxa-deo-edendale-school",
         "hoerskool-oosterlig",
-        "rynfield-primary-school"
+        "rynfield-primary-school",
+        "happy-hours-primary-school",
+        "st-thomas-independent-school"
       ],
       "bounds": [
         -26.7360185101,
@@ -391,13 +393,32 @@
       ]
     },
     {
+      "id": "za-nw",
+      "country": "ZA",
+      "province": "North West",
+      "short": "North West",
+      "file": "schools/za-nw.json",
+      "rules": null,
+      "schoolCount": 1,
+      "updated": "2026-12",
+      "ids": [
+        "de-kroon-primary-school"
+      ],
+      "bounds": [
+        -25.6669,
+        27.7968,
+        -25.6669,
+        27.7968
+      ]
+    },
+    {
       "id": "za-wc",
       "country": "ZA",
       "province": "Western Cape",
       "short": "Western Cape",
       "file": "schools/za-wc.json",
       "rules": null,
-      "schoolCount": 69,
+      "schoolCount": 70,
       "updated": "2026-12",
       "ids": [
         "bizweni-primary-school",
@@ -468,7 +489,8 @@
         "hartenbos-laerskool",
         "hendrik-louw-laerskool",
         "gene-louw-primary-school",
-        "stellenberg-high-school"
+        "stellenberg-high-school",
+        "better-beginnings-college"
       ],
       "bounds": [
         -34.4129,

@@ -6351,5 +6351,63 @@
       ]
     },
     "hiddenCosts": []
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-26",
+    "id": "better-beginnings-college",
+    "name": "Better Beginnings College",
+    "type": "Private",
+    "phase": "Primary",
+    "grades": "Gr R-7",
+    "area": "Malmesbury",
+    "city": "Malmesbury",
+    "province": "Western Cape",
+    "postcode": "7299",
+    "address": "Nelson Street, Malmesbury",
+    "lat": -33.4559,
+    "lng": 18.7239,
+    "website": "https://betterbeginnings.co.za/",
+    "phone": null,
+    "emis": "100000662",
+    "quintile": null,
+    "sources": [
+      "https://betterbeginnings.co.za/"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee page",
+      "year": 2027,
+      "yearly": null,
+      "monthly": 2850,
+      "instalments": null,
+      "registration": 1000,
+      "deposit": null,
+      "notes": "Independent school in Malmesbury: bilingual pre-primary (Grade RR, from 3 years, to Grade R) and English primary (Grades 1-7). 2027 monthly school fees: Grade R R2,850; Grades 1-7 R3,400; pre-primary (ages 3-5) R2,650. Fees are paid at the start of each month; the school does not say for how many months, so no yearly total is shown. Fees cover the full-day programme and holiday care (the school closes only in December). Registration fee R1,000. Families with more than one child: a sliding scale of R100. The school listed Grades 8-9 for 2026 but gives no 2027 amount for them.",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": null,
+          "monthly": 2850
+        },
+        {
+          "grade": "Gr 1-7",
+          "yearly": null,
+          "monthly": 3400
+        }
+      ]
+    },
+    "hiddenCosts": []
   }
 ]

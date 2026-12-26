@@ -1,0 +1,70 @@
+[
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-26",
+    "id": "de-kroon-primary-school",
+    "name": "De Kroon Primary School",
+    "type": "Public",
+    "phase": "Primary",
+    "grades": "Gr R-7",
+    "area": "De Kroon",
+    "city": "Brits",
+    "province": "North West",
+    "postcode": "3747",
+    "address": "De Kroon, Brits",
+    "lat": -25.6669,
+    "lng": 27.7968,
+    "website": "https://dekroonprimary.co.za/",
+    "phone": null,
+    "emis": "600100802",
+    "quintile": 4,
+    "sources": [
+      "https://dekroonprimary.co.za/admissions.html"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee page",
+      "year": 2027,
+      "yearly": 4800,
+      "monthly": 480,
+      "instalments": 10,
+      "registration": null,
+      "deposit": null,
+      "notes": "Quintile 4 fee-charging public primary school, De Kroon, Brits. 2027 school fees (approved by the SGB): Grade R R4,800 a year or R480 a month; Grades 1-3 R6,200 or R620 a month; Grades 4-6 R6,800 or R680 a month; Grade 7 R7,400 or R740 a month. The monthly option is 10 payments. Sibling discount: 10%. New learners pay a registration fee; the amount is not published. Fee exemptions (full or partial) can be applied for through the bursar, as the Schools Act allows.",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": 4800,
+          "monthly": 480
+        },
+        {
+          "grade": "Gr 1-3",
+          "yearly": 6200,
+          "monthly": 620
+        },
+        {
+          "grade": "Gr 4-6",
+          "yearly": 6800,
+          "monthly": 680
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 7400,
+          "monthly": 740
+        }
+      ]
+    },
+    "hiddenCosts": []
+  }
+]

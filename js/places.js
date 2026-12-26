@@ -145,6 +145,8 @@
     { name: "Strand", region: "Western Cape", lat: -34.1100, lng: 18.8270, note: "Somerset West" },
     { name: "Carletonville", region: "Gauteng", lat: -26.3600, lng: 27.3980 },
     { name: "Cullinan", region: "Gauteng", lat: -25.6720, lng: 28.5210 },
+    { name: "Brits", region: "North West", lat: -25.6347, lng: 27.7800 },
+    { name: "Malmesbury", region: "Western Cape", lat: -33.4608, lng: 18.7271 },
     { name: "Jeffreys Bay", region: "Eastern Cape", lat: -34.0500, lng: 24.9150, aliases: ["j-bay", "jbay"] },
     { name: "Queenstown", region: "Eastern Cape", lat: -31.8976, lng: 26.8753, aliases: ["komani"] }
   ];

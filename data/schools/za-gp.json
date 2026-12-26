@@ -17877,5 +17877,152 @@
         "included": false
       }
     ]
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 800
+    },
+    "transport": {
+      "available": true,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-26",
+    "id": "happy-hours-primary-school",
+    "name": "Happy Hours Primary School",
+    "type": "Private",
+    "phase": "Primary",
+    "grades": "Gr R-7",
+    "area": "Elandspark",
+    "city": "Johannesburg",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "144 Pauline Smith Road, Elandspark, Johannesburg",
+    "lat": -26.2417,
+    "lng": 28.1174,
+    "website": "https://www.happyhoursprimary.co.za/",
+    "phone": "011 613 3391",
+    "emis": "700401091",
+    "quintile": null,
+    "sources": [
+      "https://www.happyhoursprimary.co.za/admission-and-fees"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee page",
+      "year": 2027,
+      "yearly": null,
+      "monthly": 1700,
+      "instalments": null,
+      "registration": 1600,
+      "deposit": null,
+      "notes": "Independent primary school in Elandspark, Johannesburg. 2027 school fees: Grade R to Grade 7 R1,700 a month (the school does not say for how many months, so no yearly total is shown). New learners pay a once-off registration fee of R1,600 plus R400 administration, paid when the application is handed in. The school also runs a creche (3 months to 4 years): R1,400 a month for 12 months, registration R600 and administration R400 once-off. Aftercare for primary learners R800 a month. Transport: in the area R600, out of the area R800, Sky City R1,000 (the school does not say per month or per term).",
+      "byGrade": [
+        {
+          "grade": "Gr R-7",
+          "yearly": null,
+          "monthly": 1700
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Administration fee (new learners)",
+        "amount": 400,
+        "frequency": "once",
+        "note": "Once-off, with the R1,600 registration fee",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Aftercare",
+        "amount": 800,
+        "frequency": "monthly",
+        "note": "Optional, primary learners",
+        "applies": "optional",
+        "included": false
+      }
+    ]
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-26",
+    "id": "st-thomas-independent-school",
+    "name": "St Thomas Independent School",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr 1-12",
+    "area": "Kew",
+    "city": "Johannesburg",
+    "province": "Gauteng",
+    "postcode": "2090",
+    "address": "3 Andries Street, Kew, Sandton",
+    "lat": -26.1205,
+    "lng": 28.0839,
+    "website": "https://stthomasindependent.co.za/",
+    "phone": "010 237 0033",
+    "emis": "700400374",
+    "quintile": null,
+    "sources": [
+      "https://stthomasindependent.co.za/prospectus"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee page",
+      "year": 2027,
+      "yearly": null,
+      "monthly": 950,
+      "instalments": null,
+      "registration": 500,
+      "deposit": null,
+      "notes": "Independent school in Kew, Sandton (Grades 1-12). 2027 monthly school fees: Grades 1-3 R950; Grades 4-6 R1,050; Grades 7-9 R1,350; Grades 10-12 R1,450. Fees are paid over 12 months, January to December; paying the full year at once in January gives one month free. Registration R500 once-off for new learners. School levy R400 per child per year. Payment by EFT or direct deposit only, no cash. Uniforms are bought at the school. Transport prices are confirmed in December 2026 and January 2027.",
+      "byGrade": [
+        {
+          "grade": "Gr 1-3",
+          "yearly": null,
+          "monthly": 950
+        },
+        {
+          "grade": "Gr 4-6",
+          "yearly": null,
+          "monthly": 1050
+        },
+        {
+          "grade": "Gr 7-9",
+          "yearly": null,
+          "monthly": 1350
+        },
+        {
+          "grade": "Gr 10-12",
+          "yearly": null,
+          "monthly": 1450
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "School levy",
+        "amount": 400,
+        "frequency": "yearly",
+        "note": "Per child, per year",
+        "applies": "everyone",
+        "included": false
+      }
+    ]
   }
 ]
