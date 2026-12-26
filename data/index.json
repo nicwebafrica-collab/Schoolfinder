@@ -356,7 +356,7 @@
       "short": "Limpopo",
       "file": "schools/za-lp.json",
       "rules": null,
-      "schoolCount": 6,
+      "schoolCount": 7,
       "updated": "2026-12",
       "ids": [
         "cradle-academy",
@@ -364,7 +364,8 @@
         "prenora-english-medium-preparatory",
         "ridgeway-college",
         "southern-cross-schools",
-        "hoerskool-ben-viljoen"
+        "hoerskool-ben-viljoen",
+        "mokopane-english-combined"
       ],
       "bounds": [
         -25.1738,
@@ -399,7 +400,7 @@
       "short": "Western Cape",
       "file": "schools/za-wc.json",
       "rules": null,
-      "schoolCount": 70,
+      "schoolCount": 71,
       "updated": "2026-12",
       "ids": [
         "bizweni-primary-school",
@@ -471,7 +472,8 @@
         "hendrik-louw-laerskool",
         "gene-louw-primary-school",
         "stellenberg-high-school",
-        "better-beginnings-college"
+        "better-beginnings-college",
+        "oakview-academy"
       ],
       "bounds": [
         -34.4129,

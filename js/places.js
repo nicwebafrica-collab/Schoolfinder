@@ -138,6 +138,7 @@
     { name: "Modimolle", region: "Limpopo", lat: -24.6996, lng: 28.4062, aliases: ["nylstroom"] },
     { name: "Settlers", region: "Limpopo", lat: -24.9500, lng: 28.5330, note: "Bela-Bela" },
     { name: "Polokwane", region: "Limpopo", lat: -23.9045, lng: 29.4689, aliases: ["pietersburg"] },
+    { name: "Mokopane", region: "Limpopo", lat: -24.1944, lng: 29.0097, aliases: ["potgietersrus"] },
     { name: "Hoedspruit", region: "Limpopo", lat: -24.3550, lng: 30.9600 },
     { name: "Makhado", region: "Limpopo", lat: -23.0450, lng: 29.9050, aliases: ["louis trichardt"] },
     { name: "Groblersdal", region: "Limpopo", lat: -25.1700, lng: 29.3970 },

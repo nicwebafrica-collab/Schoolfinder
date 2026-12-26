@@ -6409,5 +6409,80 @@
       ]
     },
     "hiddenCosts": []
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 800
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-26",
+    "id": "oakview-academy",
+    "name": "Oakview Academy",
+    "type": "Private",
+    "phase": "Primary",
+    "grades": "Gr R-7",
+    "area": "Richwood",
+    "city": "Cape Town",
+    "province": "Western Cape",
+    "postcode": "7441",
+    "address": "Corner Midwood and Richwood Road, Richwood, Cape Town",
+    "lat": -33.8341,
+    "lng": 18.5435,
+    "website": "https://oakviewacademy.co.za/",
+    "phone": "021 558 9232",
+    "emis": "100000726",
+    "quintile": null,
+    "sources": [
+      "https://oakviewacademy.co.za/"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee page",
+      "year": 2027,
+      "yearly": null,
+      "monthly": 4495,
+      "instalments": null,
+      "registration": 1500,
+      "deposit": null,
+      "notes": "Independent pre-primary and primary school in Richwood, Cape Town, adding a grade each year (the school says it will cater up to Grade 7 by 2027; confirm the highest grade with the school). 2027 monthly fees: Grade R-3 R4,495 (07:00-13:00 or 14:20); Grade 4 and up R4,545 (07:00-14:20). Pre-primary (2 years to pre-Grade R): full day R4,600, half day R4,245 (excluding food). The school does not say for how many months fees are paid, so no yearly total is shown. Registration fee R1,500. Optional aftercare (Grade R and up, to 17:30) R800 a month; optional meal plan R300 a month.",
+      "byGrade": [
+        {
+          "grade": "Gr R-3",
+          "yearly": null,
+          "monthly": 4495
+        },
+        {
+          "grade": "Gr 4-7",
+          "yearly": null,
+          "monthly": 4545
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Aftercare",
+        "amount": 800,
+        "frequency": "monthly",
+        "note": "Optional, Grade R and up, 13:00-17:30",
+        "applies": "optional",
+        "included": false
+      },
+      {
+        "item": "Meal plan",
+        "amount": 300,
+        "frequency": "monthly",
+        "note": "Optional",
+        "applies": "optional",
+        "included": false
+      }
+    ]
   }
 ]

@@ -579,5 +579,105 @@
         "included": false
       }
     ]
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 800
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-26",
+    "id": "mokopane-english-combined",
+    "name": "Mokopane English Combined School",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr R-12",
+    "area": "Mokopane",
+    "city": "Mokopane",
+    "province": "Limpopo",
+    "postcode": "0600",
+    "address": "19 Kiepersol Street, Mokopane",
+    "lat": -24.1767,
+    "lng": 28.9975,
+    "website": "https://mecschool.co.za/",
+    "phone": "015 491 1794",
+    "emis": "991102504",
+    "quintile": null,
+    "sources": [
+      "https://mecschool.co.za/school-fees/"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee page",
+      "year": 2027,
+      "yearly": null,
+      "monthly": 3300,
+      "instalments": null,
+      "registration": 1500,
+      "deposit": null,
+      "notes": "Independent English combined school in Mokopane (Grade RR to Grade 12). 2027 monthly school fees: Grade R R3,300; Grade 1 R4,020; Grades 2-3 R4,080; Grades 4-6 R4,460; Grade 7 R4,490; Grades 8-9 R5,200; Grades 10-12 R6,050. Grade RR (pre-school) R1,960 a month. The school does not say for how many months fees are paid, so no yearly total is shown. School registration fee R1,500 and assessment test fee R300 for new learners. Aftercare (Grade RR to Grade 3) R800 a month plus a R500 aftercare registration fee.",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": null,
+          "monthly": 3300
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": null,
+          "monthly": 4020
+        },
+        {
+          "grade": "Gr 2-3",
+          "yearly": null,
+          "monthly": 4080
+        },
+        {
+          "grade": "Gr 4-6",
+          "yearly": null,
+          "monthly": 4460
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": null,
+          "monthly": 4490
+        },
+        {
+          "grade": "Gr 8-9",
+          "yearly": null,
+          "monthly": 5200
+        },
+        {
+          "grade": "Gr 10-12",
+          "yearly": null,
+          "monthly": 6050
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Assessment test fee (new learners)",
+        "amount": 300,
+        "frequency": "once",
+        "note": "Once, for new learners",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Aftercare (Grade RR-3)",
+        "amount": 800,
+        "frequency": "monthly",
+        "note": "Optional, Grade RR to Grade 3; plus R500 aftercare registration",
+        "applies": "optional",
+        "included": false
+      }
+    ]
   }
 ]
