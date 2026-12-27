@@ -1119,7 +1119,7 @@
           : payments ? el("div", { className: "muted small" }, payments + " payments") : null),
       fact("Registration", registrationText(s, grade)),
       fact("Once-off to start", startUpText(s, grade)),
-      fact("Aftercare", optionalText(s.aftercare)));
+      fact("Aftercare", optionalText(s.aftercare, s)));
 
     var rows = el("section", { className: "panel" }, el("ul", { className: "rows" },
       navRow(schoolHref(s, "/costs"), "Fees & hidden costs", hiddenCount ? el("span", { className: "badge" }, hiddenCount + (hiddenCount === 1 ? " extra" : " extras")) : null)));
@@ -1132,7 +1132,7 @@
       : (missing.push("Sports & clubs"), null);
     var careKnown = s.aftercare || s.transport;
     var care = careKnown ? panel("Aftercare & transport", el("ul", { className: "rows" },
-      row("Aftercare", optionalText(s.aftercare)), row("Transport", optionalText(s.transport)))) : (missing.push("Aftercare & transport"), null);
+      row("Aftercare", optionalText(s.aftercare, s)), row("Transport", optionalText(s.transport)))) : (missing.push("Aftercare & transport"), null);
 
     var parts = [
       head, trueCard, zoneBanner(s, dist), facts, rows,
@@ -1574,7 +1574,7 @@
           crow("Extras with no price yet", String(L.unpricedCosts(A).length), String(L.unpricedCosts(B).length), true),
           crow("Costs that might also apply (not in total)", String(L.mightAlsoApply(A, ga).length), String(L.mightAlsoApply(B, gb).length), true),
           crow("Once-off to start", asSchool(A, function () { return money(L.startUpCosts(A, ga)); }), asSchool(B, function () { return money(L.startUpCosts(B, gb)); })),
-          crow("Aftercare", asSchool(A, function () { return optionalText(A.aftercare); }), asSchool(B, function () { return optionalText(B.aftercare); })),
+          crow("Aftercare", asSchool(A, function () { return optionalText(A.aftercare, A); }), asSchool(B, function () { return optionalText(B.aftercare, B); })),
           crow("Transport", asSchool(A, function () { return optionalText(A.transport); }), asSchool(B, function () { return optionalText(B.transport); })),
           crow("Type", A.type || unknown(L.NOT_FOUND), B.type || unknown(L.NOT_FOUND)),
           crow("Grades", A.grades || unknown(L.NOT_FOUND), B.grades || unknown(L.NOT_FOUND)),
@@ -1753,10 +1753,20 @@
     return L.unpricedCosts(s).length ? unknown("None priced yet") : "None found";
   }
 
-  function optionalText(o) {
+  // Aftercare priced per term or per year (not per month) lives in hiddenCosts: show that price here too,
+  // so this line never says the price is missing when the same page shows it (Breaker V75-26).
+  var CARE_PER = { "per term": "a term", "yearly": "a year", "monthly": "a month" };
+  function pricedCare(s) {
+    var h = ((s && s.hiddenCosts) || []).filter(function (x) {
+      return /aftercare/i.test(x.item || "") && L.isNum(x.amount) && CARE_PER[x.frequency];
+    })[0];
+    return h ? L.formatRand(h.amount) + " " + CARE_PER[h.frequency] : null;
+  }
+  function optionalText(o, s) {
     if (!o || o.available === null || o.available === undefined) return unknown();
     if (!o.available) return "Not offered";
-    return L.isNum(o.monthly) ? L.formatRand(o.monthly) + "/mo" : unknown("Offered, price not on the fee sheet");
+    if (L.isNum(o.monthly)) return L.formatRand(o.monthly) + "/mo";
+    return pricedCare(s) || unknown("Offered, price not on the fee sheet");
   }
 
   // Sources grouped by website: "wbhs.co.za (1, 2, 3), en.wikipedia.org", each number a link (polish-v2 item 3).
