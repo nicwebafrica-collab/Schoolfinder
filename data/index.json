@@ -48,7 +48,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 187,
+      "schoolCount": 190,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -237,7 +237,10 @@
         "hoerskool-oosterlig",
         "rynfield-primary-school",
         "happy-hours-primary-school",
-        "st-thomas-independent-school"
+        "st-thomas-independent-school",
+        "pridwin-preparatory-school",
+        "marist-brothers-linmeyer",
+        "mel-international-school"
       ],
       "bounds": [
         -26.7360185101,
@@ -253,7 +256,7 @@
       "short": "KZN",
       "file": "schools/za-kzn.json",
       "rules": "rules/za-kzn.json",
-      "schoolCount": 85,
+      "schoolCount": 86,
       "updated": "2026-12",
       "ids": [
         "waterfall-preparatory",
@@ -340,7 +343,8 @@
         "treverton-college",
         "treverton-preparatory",
         "cordwalles-preparatory-school",
-        "howick-high-school"
+        "howick-high-school",
+        "windsor-secondary-school"
       ],
       "bounds": [
         -30.8726,
@@ -356,7 +360,7 @@
       "short": "Limpopo",
       "file": "schools/za-lp.json",
       "rules": null,
-      "schoolCount": 7,
+      "schoolCount": 8,
       "updated": "2026-12",
       "ids": [
         "cradle-academy",
@@ -365,7 +369,8 @@
         "ridgeway-college",
         "southern-cross-schools",
         "hoerskool-ben-viljoen",
-        "mokopane-english-combined"
+        "mokopane-english-combined",
+        "safe-square-academy"
       ],
       "bounds": [
         -25.1738,

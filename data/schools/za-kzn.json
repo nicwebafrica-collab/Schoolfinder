@@ -9734,5 +9734,59 @@
         "included": false
       }
     ]
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-27",
+    "id": "windsor-secondary-school",
+    "name": "Windsor Secondary School",
+    "type": "Public",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "area": "Ladysmith",
+    "city": "Ladysmith",
+    "province": "KwaZulu-Natal",
+    "postcode": "3370",
+    "address": "28 Forbes Street, Ladysmith",
+    "lat": -28.5681,
+    "lng": 29.7806,
+    "website": "https://windsorsecondary.co.za/",
+    "phone": "036 637 2011",
+    "emis": "500296444",
+    "quintile": 5,
+    "sources": [
+      "https://windsorsecondary.co.za/pages/fees",
+      "https://windsorsecondary.co.za/"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee page",
+      "year": 2027,
+      "yearly": 3000,
+      "monthly": null,
+      "instalments": null,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-paying public high school in Ladysmith (quintile 5). 2027 school fees are R3,000 per learner for the full year (the school's end-of-year letter of 12 November 2026). The school does not print a monthly or termly amount, registration fee or other costs.",
+      "byGrade": [
+        {
+          "grade": "Gr 8-12",
+          "yearly": 3000,
+          "monthly": null
+        }
+      ]
+    },
+    "hiddenCosts": []
   }
 ]

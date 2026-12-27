@@ -60,6 +60,7 @@
     { name: "Umdloti", region: "KZN", lat: -29.6720, lng: 31.1170 },
     { name: "Mooi River", region: "KZN", lat: -29.2100, lng: 29.9940 },
     { name: "Estcourt", region: "KZN", lat: -29.0100, lng: 29.8700 },
+    { name: "Ladysmith", region: "KZN", lat: -28.5539, lng: 29.7784 },
     { name: "Ingwavuma", region: "KZN", lat: -27.1340, lng: 32.0000 },
     { name: "Ixopo", region: "KZN", lat: -30.1550, lng: 30.0600 },
     // Gauteng
