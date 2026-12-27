@@ -360,7 +360,7 @@
       "short": "Limpopo",
       "file": "schools/za-lp.json",
       "rules": null,
-      "schoolCount": 8,
+      "schoolCount": 7,
       "updated": "2026-12",
       "ids": [
         "cradle-academy",
@@ -369,8 +369,7 @@
         "ridgeway-college",
         "southern-cross-schools",
         "hoerskool-ben-viljoen",
-        "mokopane-english-combined",
-        "safe-square-academy"
+        "mokopane-english-combined"
       ],
       "bounds": [
         -25.1738,

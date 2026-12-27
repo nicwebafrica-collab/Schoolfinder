@@ -18121,7 +18121,7 @@
     "name": "Marist Brothers College Linmeyer",
     "type": "Private",
     "phase": "Combined",
-    "grades": "Gr 00-12",
+    "grades": "Gr 1-12",
     "area": "Linmeyer",
     "city": "Johannesburg",
     "province": "Gauteng",
@@ -18135,52 +18135,54 @@
     "quintile": null,
     "sources": [
       "https://www.maristbl.co.za/wp-content/uploads/2026/08/2027-SCHOOL-FEE-SCHEDULE.pdf",
-      "https://www.maristbl.co.za/admissions/"
+      "https://www.maristbl.co.za/admissions/",
+      "https://www.maristbl.co.za/"
     ],
     "fees": {
       "sourceKind": "the school's 2027 fee schedule",
       "year": 2027,
-      "yearly": 89300,
-      "monthly": 8930,
+      "yearly": 116900,
+      "monthly": 11690,
       "instalments": 10,
-      "registration": null,
+      "registration": 10000,
       "deposit": null,
-      "notes": "Independent Catholic school in Linmeyer, Johannesburg (Grade 00 to Grade 12). 2027 school fees, payable over 10 months: Grade 00 R89,300 (R8,930 a month); Grade 0 R95,200; Grades 1-3 R116,900; Grades 4-6 R120,400; Grades 7-9 R130,100; Grades 10-11 R135,700; Grade 12 R147,900 (includes the IEB matric exam fee; billed November 2026 to August 2027). Fees include grade camps and excursions, not subject or sports tours. New learners pay a once-off, non-refundable enrolment fee: Primary School R10,000, High School R12,000 (can be paid over four months), plus a R500 administration fee. 5% off when the year is paid by 31 December 2026 (no discount in January). Sibling discounts: 3% 2nd child, 7% 3rd, 15% 4th. Aftercare R12,900 a year or R4,300 a term.",
+      "notes": "Independent Catholic school in Linmeyer, Johannesburg: pre-school (Grade 00 and 0), primary (Grade 1-7) and high school (Grade 8-12). 2027 school fees, payable over 10 months: Grades 1-3 R116,900 (R11,690 a month); Grades 4-6 R120,400; Grades 7-9 R130,100; Grades 10-11 R135,700; Grade 12 R147,900 (includes the IEB matric exam fee; billed November 2026 to August 2027). Pre-school: Grade 00 R89,300 (R8,930 a month), Grade 0 R95,200 (R9,520 a month). Fees include grade excursions, not subject or sports tours. New learners pay a once-off, non-refundable enrolment fee: Primary School R10,000, High School R12,000 (can be paid over four months; the sheet names no pre-school enrolment fee), plus a R500 administration fee. 5% off when the year is paid by 31 December 2026 (no discount in January). Sibling discounts: 3% 2nd child, 7% 3rd, 15% 4th. Aftercare R12,900 a year or R4,300 a term.",
       "byGrade": [
-        {
-          "grade": "Gr 00",
-          "yearly": 89300,
-          "monthly": 8930
-        },
-        {
-          "grade": "Gr 0",
-          "yearly": 95200,
-          "monthly": 9520
-        },
         {
           "grade": "Gr 1-3",
           "yearly": 116900,
-          "monthly": 11690
+          "monthly": 11690,
+          "registration": 10000
         },
         {
           "grade": "Gr 4-6",
           "yearly": 120400,
-          "monthly": 12040
+          "monthly": 12040,
+          "registration": 10000
         },
         {
-          "grade": "Gr 7-9",
+          "grade": "Gr 7",
           "yearly": 130100,
-          "monthly": 13010
+          "monthly": 13010,
+          "registration": 10000
+        },
+        {
+          "grade": "Gr 8-9",
+          "yearly": 130100,
+          "monthly": 13010,
+          "registration": 12000
         },
         {
           "grade": "Gr 10-11",
           "yearly": 135700,
-          "monthly": 13570
+          "monthly": 13570,
+          "registration": 12000
         },
         {
           "grade": "Gr 12",
           "yearly": 147900,
-          "monthly": 14790
+          "monthly": 14790,
+          "registration": 12000
         }
       ]
     },
@@ -18245,7 +18247,7 @@
       "instalments": 12,
       "registration": 3000,
       "deposit": null,
-      "notes": "Independent school in Germiston South (pre-school to Grade 12), day and boarding. 2027 day tuition, monthly over 12 months (January to December) or a year: Grade R R3,050 (R36,600 a year); Grades 1-3 R3,550; Grades 4-7 R3,850; Grades 8-9 R4,050; Grades 10-11 R4,350; Grade 12 R4,850 (R58,200). Pre-school (6 months to 4 years) R2,050 a month. Paying the year before 31 January saves about a month (Grade R R33,550). Once-off, non-refundable: registration Grade RR R2,500, Grade R R3,000, Grades 1-11 R4,000, plus an administration fee of R500 (boarders R1,500). Yearly textbook and e-book levy from Grade 1. Boarding with tuition from R9,450 a month (Grade R) to R11,000 (Grade 12).",
+      "notes": "Independent school in Germiston South (pre-school to Grade 12), day and boarding. 2027 day tuition, monthly over 12 months (January to December) or a year: Grade R R3,050 (R36,600 a year); Grades 1-3 R3,550; Grades 4-7 R3,850; Grades 8-9 R4,050; Grades 10-11 R4,350; Grade 12 R4,850 (R58,200). Pre-school (6 months to 4 years) R2,050 a month. Paying the year before 31 January: Grade R R33,550 (other grades on the school's page). Once-off, non-refundable: registration Grade RR R2,500, Grade R R3,000, Grades 1-11 R4,000, plus an administration fee of R500 (boarders R1,500). Yearly textbook and e-book levy from Grade 1. Boarding with tuition from R9,450 a month (Grade R) to R11,000 (Grade 12).",
       "byGrade": [
         {
           "grade": "Gr R",

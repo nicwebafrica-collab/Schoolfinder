@@ -9778,7 +9778,7 @@
       "instalments": null,
       "registration": null,
       "deposit": null,
-      "notes": "Fee-paying public high school in Ladysmith (quintile 5). 2027 school fees are R3,000 per learner for the full year (the school's end-of-year letter of 12 November 2026). The school does not print a monthly or termly amount, registration fee or other costs.",
+      "notes": "Fee-paying public high school in Ladysmith (quintile 5). 2027 school fees are R3,000 per learner for the full year (the school's end-of-year letter of 12 November 2026). The school prints no monthly or termly amount or registration fee.",
       "byGrade": [
         {
           "grade": "Gr 8-12",
@@ -9787,6 +9787,23 @@
         }
       ]
     },
-    "hiddenCosts": []
+    "hiddenCosts": [
+      {
+        "item": "Paper (2 reams, start of Term 1 and Term 3)",
+        "amount": null,
+        "frequency": "yearly",
+        "note": "Compulsory: each learner brings 2 reams of paper at the start of Term 1 and the start of Term 3; no price printed",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Blazer (compulsory uniform)",
+        "amount": null,
+        "frequency": "once",
+        "note": "Compulsory; supplier named by the school; no price printed",
+        "applies": "everyone",
+        "included": false
+      }
+    ]
   }
 ]
