@@ -18121,7 +18121,7 @@
     "name": "Marist Brothers College Linmeyer",
     "type": "Private",
     "phase": "Combined",
-    "grades": "Gr 1-12",
+    "grades": "Gr 00-12",
     "area": "Linmeyer",
     "city": "Johannesburg",
     "province": "Gauteng",
@@ -18141,13 +18141,23 @@
     "fees": {
       "sourceKind": "the school's 2027 fee schedule",
       "year": 2027,
-      "yearly": 116900,
-      "monthly": 11690,
+      "yearly": 89300,
+      "monthly": 8930,
       "instalments": 10,
-      "registration": 10000,
+      "registration": null,
       "deposit": null,
-      "notes": "Independent Catholic school in Linmeyer, Johannesburg: pre-school (Grade 00 and 0), primary (Grade 1-7) and high school (Grade 8-12). 2027 school fees, payable over 10 months: Grades 1-3 R116,900 (R11,690 a month); Grades 4-6 R120,400; Grades 7-9 R130,100; Grades 10-11 R135,700; Grade 12 R147,900 (includes the IEB matric exam fee; billed November 2026 to August 2027). Pre-school: Grade 00 R89,300 (R8,930 a month), Grade 0 R95,200 (R9,520 a month). Fees include grade excursions, not subject or sports tours. New learners pay a once-off, non-refundable enrolment fee: Primary School R10,000, High School R12,000 (can be paid over four months; the sheet names no pre-school enrolment fee), plus a R500 administration fee. 5% off when the year is paid by 31 December 2026 (no discount in January). Sibling discounts: 3% 2nd child, 7% 3rd, 15% 4th. Aftercare R12,900 a year or R4,300 a term.",
+      "notes": "Independent Catholic school in Linmeyer, Johannesburg: pre-school (Grade 00 and 0), primary (Grade 1-7) and high school (Grade 8-12). 2027 school fees, payable over 10 months: Grade 00 R89,300 (R8,930 a month); Grade 0 R95,200 (R9,520 a month); Grades 1-3 R116,900 (R11,690 a month); Grades 4-6 R120,400; Grades 7-9 R130,100; Grades 10-11 R135,700; Grade 12 R147,900 (includes the IEB matric exam fee; billed November 2026 to August 2027). Fees include grade excursions, not subject or sports tours. New learners pay a once-off, non-refundable enrolment fee: Primary School R10,000, High School R12,000 (can be paid over four months; the sheet names no pre-school enrolment fee), plus a R500 administration fee. 5% off when the year is paid by 31 December 2026 (no discount in January). Sibling discounts: 3% 2nd child, 7% 3rd, 15% 4th. Aftercare R12,900 a year or R4,300 a term.",
       "byGrade": [
+        {
+          "grade": "Gr 00",
+          "yearly": 89300,
+          "monthly": 8930
+        },
+        {
+          "grade": "Gr 0",
+          "yearly": 95200,
+          "monthly": 9520
+        },
         {
           "grade": "Gr 1-3",
           "yearly": 116900,
