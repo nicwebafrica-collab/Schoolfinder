@@ -1758,9 +1758,19 @@
   var CARE_PER = { "per term": "a term", "yearly": "a year", "monthly": "a month" };
   function pricedCare(s) {
     var h = ((s && s.hiddenCosts) || []).filter(function (x) {
-      return /aftercare/i.test(x.item || "") && L.isNum(x.amount) && CARE_PER[x.frequency];
-    })[0];
-    return h ? L.formatRand(h.amount) + " " + CARE_PER[h.frequency] : null;
+      return /aftercare/i.test(x.item || "") && L.isNum(x.amount) &&
+        typeof x.frequency === "string" && Object.prototype.hasOwnProperty.call(CARE_PER, x.frequency);
+    });
+    if (!h.length) return null;
+    var txt;
+    if (h.length === 1) txt = L.formatRand(h[0].amount) + " " + CARE_PER[h[0].frequency];
+    else if (h.every(function (x) { return x.frequency === h[0].frequency; })) {
+      // Several aftercare prices (by grade): a range, never one grade's price for everyone (Breaker V75-28).
+      var amts = h.map(function (x) { return x.amount; });
+      var lo = Math.min.apply(null, amts), hi = Math.max.apply(null, amts);
+      txt = (lo === hi ? L.formatRand(lo) : L.formatRand(lo) + " to " + L.formatRand(hi)) + " " + CARE_PER[h[0].frequency] + " (by grade)";
+    } else txt = "Offered; price differs by grade (see costs)";
+    return txt;
   }
   function optionalText(o, s) {
     if (!o || o.available === null || o.available === undefined) return unknown();
