@@ -1297,16 +1297,16 @@
         "item": "Building recovery fee",
         "amount": 4000,
         "frequency": "yearly",
-        "note": "Gr 000-7 (not Gr 0000)",
-        "applies": "some",
+        "note": "Compulsory, Gr R-7; also charged for Gr 000 and Gr 00 (not Gr 0000)",
+        "applies": "Gr R-7",
         "included": false
       },
       {
         "item": "IT recovery fee",
         "amount": 2268,
         "frequency": "yearly",
-        "note": "Gr R-7 only",
-        "applies": "some",
+        "note": "Compulsory, Gr R-7",
+        "applies": "Gr R-7",
         "included": false
       },
       {
@@ -1321,8 +1321,8 @@
         "item": "Old Boy subscription",
         "amount": 670,
         "frequency": "yearly",
-        "note": "Gr R-7 only",
-        "applies": "some",
+        "note": "Compulsory, Gr R-7",
+        "applies": "Gr R-7",
         "included": false
       },
       {
