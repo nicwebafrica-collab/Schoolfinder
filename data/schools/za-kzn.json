@@ -1250,10 +1250,10 @@
       "monthly": null,
       "registration": 850,
       "deposit": 3900,
-      "notes": "Boys' preparatory school, Hillcrest. Entry grade (Gr 0000-00) shown. 2027 annual school fee (excluding incidentals): Gr 0000-00 R69,160; Gr R R82,152; Gr 1-2 R111,360; Gr 3 R130,280; Gr 4-6 R156,920; Gr 7 R169,664. Fees are paid by 11 debit orders (January to November, first on 28 January 2027); the school says the debit amount also covers incidentals and the 2027 amounts are sent to parents in December 2026. Paying the year in full: 5% off by 31 December 2026, 4% by 31 January 2027, 3% by 28 February 2027. Registration fee R850 (non-refundable). The 'deposit' is the non-refundable acceptance fee: R16,500 Gr R-7, R3,900 Gr 0000-00.",
+      "notes": "Boys' preparatory school, Hillcrest. Pre-school (Gr 0000-00) shown. 2027 annual school fee (excluding incidentals): Gr 0000-00 R69,160; Gr R R82,152; Gr 1-2 R111,360; Gr 3 R130,280; Gr 4-6 R156,920; Gr 7 R169,664. Fees are paid by 11 debit orders (January to November, first on 28 January 2027); the school says the debit amount also covers incidentals and the 2027 amounts are sent to parents in December 2026. Paying the year in full: 5% off by 31 December 2026, 4% by 31 January 2027, 3% by 28 February 2027. Registration fee R850 (non-refundable). The 'deposit' is the non-refundable acceptance fee: R16,500 Gr R-7, R3,900 Gr 0000-00.",
       "byGrade": [
         {
-          "grade": "Gr 0000-00",
+          "grade": "Gr 0000-00 (pre-school)",
           "yearly": 69160,
           "monthly": null,
           "deposit": 3900
@@ -1345,7 +1345,7 @@
     "aftercare": {
       "available": true,
       "monthly": null,
-      "note": "R60 first hour incl. lunch, then R42/hour; after 17:30 R115 per 15 min"
+      "note": "R60 first hour incl. lunch, then R42/hour; Weavers' Nest R42 an hour; after 17:30 R115 per 15 min"
     },
     "transport": {
       "available": null,
