@@ -6492,5 +6492,58 @@
         "included": false
       }
     ]
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-29",
+    "id": "rylands-high-school",
+    "name": "Rylands High School",
+    "type": "Public",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "area": "Gatesville",
+    "city": "Cape Town",
+    "province": "Western Cape",
+    "postcode": "7764",
+    "address": "3 Boulevard Balu Parker, Gatesville, Cape Town",
+    "lat": -33.9721,
+    "lng": 18.5351,
+    "website": "https://www.rylandshigh.com/",
+    "phone": "021 637 4407",
+    "emis": "105062458",
+    "quintile": 5,
+    "sources": [
+      "https://www.rylandshigh.com/fees"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee page",
+      "year": 2027,
+      "yearly": 12720,
+      "monthly": null,
+      "instalments": null,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-paying public high school (quintile 5) in Gatesville, Cape Town, Grades 8-12. 2027 school fees: R12,720 a year for Grades 8-12. Paying in full before 28 February 2027: R10,720 (R2,000 off). By debit order January to October 2027: 10 payments of R1,122 (R11,220, R1,500 off); the discount is lost if any payment is missed, and the balance then becomes payable in full. Fees are reviewed each year at the school's budget meeting.",
+      "byGrade": [
+        {
+          "grade": "Gr 8-12",
+          "yearly": 12720,
+          "monthly": null
+        }
+      ]
+    },
+    "hiddenCosts": []
   }
 ]

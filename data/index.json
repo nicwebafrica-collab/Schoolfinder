@@ -404,7 +404,7 @@
       "short": "Western Cape",
       "file": "schools/za-wc.json",
       "rules": null,
-      "schoolCount": 71,
+      "schoolCount": 72,
       "updated": "2026-12",
       "ids": [
         "bizweni-primary-school",
@@ -477,7 +477,8 @@
         "gene-louw-primary-school",
         "stellenberg-high-school",
         "better-beginnings-college",
-        "oakview-academy"
+        "oakview-academy",
+        "rylands-high-school"
       ],
       "bounds": [
         -34.4129,
