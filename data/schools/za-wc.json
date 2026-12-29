@@ -2117,89 +2117,97 @@
       "monthly": null
     },
     "sports": [],
-    "lastChecked": "2026-11-15",
+    "lastChecked": "2026-12-28",
     "sources": [
       "https://www.herschel.org.za/admissions/fee-schedule/"
     ],
     "fees": {
-      "year": 2026,
+      "year": 2027,
       "yearly": null,
-      "monthly": 8890,
+      "monthly": 9150,
       "registration": null,
       "deposit": null,
       "instalments": null,
-      "notes": "Independent girls' school in Claremont, Cape Town, Pre-Nursery to Grade 12. 2026 tuition per month: Pre-Nursery R8,890 (R21,580 a term); Nursery R9,035; Reception R9,300; Gr 1-2 R10,665; Gr 3 R14,015; Gr 4-5 R14,455; Gr 6 R14,810; Gr 7 R17,040; Gr 8-11 R18,205; Gr 12 R20,225 (monthly amounts are 10 debit orders from 1 February; Gr 12 is billed over three terms or 9 instalments). The schedule's annual amounts are inclusive of a 3% discount for payment in full on or before 31 January 2026, which has passed, so no yearly figure is shown. A capital levy of R7,350 a year applies to every grade (R735 a month, or R817 a month over three terms for Gr 12). Extras such as aftercare (Prep only) and electives are not priced on the page.",
-      "sourceKind": "the school's 2026 fee schedule",
+      "notes": "Independent girls' school in Claremont, Cape Town, Pre-Nursery to Grade 12. 2027 tuition per month: Pre-Nursery R9,150 (R22,875 a term); Nursery R9,300; Reception R9,568; Gr 1-2 R10,976; Gr 3 R14,424; Gr 4-5 R14,880; Gr 6 R15,240; Gr 7 R17,536; Gr 8-11 R18,736; Gr 12 R20,818. Monthly amounts are 10 debit orders from 1 February 2027; Gr 12 is billed over three terms or 9 instalments. Paying the year in full by 31 January 2027 gives 3% off (e.g. Pre-Nursery R88,755 for the year). Capital levy R7,720 a year in every grade (R772 a month; Gr 12 R858 a month over three terms). Gr 4 and Gr 5 pay an iPad levy of R700 a term. Extras such as aftercare (Prep only) and electives are not priced on the page.",
+      "sourceKind": "the school's 2027 fee schedule",
       "byGrade": [
         {
           "grade": "Pre-Nursery",
           "yearly": null,
-          "monthly": 8890
+          "monthly": 9150
         },
         {
           "grade": "Nursery",
           "yearly": null,
-          "monthly": 9035
+          "monthly": 9300
         },
         {
           "grade": "Reception",
           "yearly": null,
-          "monthly": 9300
+          "monthly": 9568
         },
         {
           "grade": "Grade 1",
           "yearly": null,
-          "monthly": 10665
+          "monthly": 10976
         },
         {
           "grade": "Grade 2",
           "yearly": null,
-          "monthly": 10665
+          "monthly": 10976
         },
         {
           "grade": "Grade 3",
           "yearly": null,
-          "monthly": 14015
+          "monthly": 14424
         },
         {
           "grade": "Grade 4",
           "yearly": null,
-          "monthly": 14455
+          "monthly": 14880
         },
         {
           "grade": "Grade 5",
           "yearly": null,
-          "monthly": 14455
+          "monthly": 14880
         },
         {
           "grade": "Grade 6",
           "yearly": null,
-          "monthly": 14810
+          "monthly": 15240
         },
         {
           "grade": "Grade 7",
           "yearly": null,
-          "monthly": 17040
+          "monthly": 17536
         },
         {
           "grade": "Grade 8-11",
           "yearly": null,
-          "monthly": 18205
+          "monthly": 18736
         },
         {
           "grade": "Grade 12",
           "yearly": null,
-          "monthly": 20225
+          "monthly": 20818
         }
       ]
     },
     "hiddenCosts": [
       {
         "item": "Capital levy",
-        "amount": 7350,
+        "amount": 7720,
         "frequency": "yearly",
         "note": "Every grade (Gr 12 payable over 3 terms)",
         "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "iPad levy",
+        "amount": 700,
+        "frequency": "per term",
+        "note": "Compulsory, Gr 4 and Gr 5",
+        "applies": "Gr 4-5",
         "included": false
       }
     ]
