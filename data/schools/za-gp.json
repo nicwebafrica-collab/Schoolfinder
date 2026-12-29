@@ -18345,5 +18345,68 @@
         "included": false
       }
     ]
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-29",
+    "id": "tulip-combined-school",
+    "name": "Tulip Combined School",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr 1-12",
+    "area": "Roodepoort",
+    "city": "Roodepoort",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "Tulip Centre, corner Van Wyk and Paragon Streets, Roodepoort",
+    "lat": -26.1608,
+    "lng": 27.8663,
+    "website": "https://tulipcombined.co.za/",
+    "phone": "011 760 1117",
+    "emis": "700252031",
+    "quintile": null,
+    "sources": [
+      "https://tulipcombined.co.za/wp-content/uploads/2026/08/PROSPECTUS-2027.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 prospectus",
+      "year": 2027,
+      "yearly": 22600,
+      "monthly": 1850,
+      "instalments": null,
+      "registration": null,
+      "deposit": null,
+      "notes": "Independent Christian school in Roodepoort, Grades 1-12. 2027 annual fee: Gr 1-7 R22,600; Gr 8-11 R28,600. If the year is not paid up front: a non-refundable first instalment (Gr 1-7 R2,250; Gr 8-11 R2,750), then 11 monthly payments in advance on the 1st of each month (Gr 1-7 R1,850; Gr 8-11 R2,350). Grade 12: the prospectus prints R40,600 a year, but its first instalment (R3,750) and 11 monthly payments (R3,500) add up to R42,250, so we don't show a Grade 12 amount yet; ask the school. A late registration fee of R3,000 applies only to children who start after the admission period.",
+      "byGrade": [
+        {
+          "grade": "Gr 1-7",
+          "yearly": 22600,
+          "monthly": 1850
+        },
+        {
+          "grade": "Gr 8-11",
+          "yearly": 28600,
+          "monthly": 2350
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": null,
+          "monthly": null
+        }
+      ]
+    },
+    "hiddenCosts": []
   }
 ]

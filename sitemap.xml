@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://schoolmap.co.za/</loc></url>
-  <url><loc>https://schoolmap.co.za/school/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://schoolmap.co.za/school/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/chain/nova-pioneer/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/chain/crawford/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/chain/curro/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://schoolmap.co.za/our-data/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://schoolmap.co.za/our-data/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/clarendon-park-primary-school/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/bedford-country-school/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/collegiate-girls-high-school/</loc><lastmod>2026-12-18</lastmod></url>
@@ -216,6 +216,7 @@
   <url><loc>https://schoolmap.co.za/school/pridwin-preparatory-school/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/marist-brothers-linmeyer/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/mel-international-school/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://schoolmap.co.za/school/tulip-combined-school/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/waterfall-preparatory/</loc><lastmod>2026-10-27</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/waterfall-college/</loc><lastmod>2026-10-27</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/curro-hillcrest-primary/</loc><lastmod>2026-12-08</lastmod></url>
@@ -330,7 +331,7 @@
   <url><loc>https://schoolmap.co.za/school/bosmansdam-primary-school/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/camps-bay-high-school/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/cedar-house-school/</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://schoolmap.co.za/school/herschel-girls-school/</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://schoolmap.co.za/school/herschel-girls-school/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/blanco-laerskool/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/koos-sadie-primary-school/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/hebron-christenskool/</loc><lastmod>2026-11-15</lastmod></url>
@@ -381,4 +382,5 @@
   <url><loc>https://schoolmap.co.za/school/stellenberg-high-school/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/better-beginnings-college/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/oakview-academy/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://schoolmap.co.za/school/rylands-high-school/</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>
