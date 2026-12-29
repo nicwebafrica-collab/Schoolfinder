@@ -2128,7 +2128,7 @@
       "registration": null,
       "deposit": null,
       "instalments": null,
-      "notes": "Independent girls' school in Claremont, Cape Town, Pre-Nursery to Grade 12. 2027 tuition per month: Pre-Nursery R9,150 (R22,875 a term); Nursery R9,300; Reception R9,568; Gr 1-2 R10,976; Gr 3 R14,424; Gr 4-5 R14,880; Gr 6 R15,240; Gr 7 R17,536; Gr 8-11 R18,736; Gr 12 R20,818. Monthly amounts are 10 debit orders from 1 February 2027; Gr 12 is billed over three terms or 9 instalments. Paying the year in full by 31 January 2027 gives 3% off (e.g. Pre-Nursery R88,755 for the year). Capital levy R7,720 a year in every grade (R772 a month; Gr 12 R858 a month over three terms). Gr 4 and Gr 5 pay an iPad levy of R700 a term. Extras such as aftercare (Prep only) and electives are not priced on the page.",
+      "notes": "Independent girls' school in Claremont, Cape Town, Pre-Nursery to Grade 12. 2027 tuition per month: Pre-Nursery R9,150 (R22,875 a term); Nursery R9,300; Reception R9,568; Gr 1-2 R10,976; Gr 3 R14,424; Gr 4-5 R14,880; Gr 6 R15,240; Gr 7 R17,536; Gr 8-11 R18,736; Gr 12 R20,818. Monthly amounts are 10 debit orders from 1 February 2027; Gr 12 is billed over three terms or 9 instalments. Paying the year in full by 31 January 2027 gives 3% off (e.g. Pre-Nursery R88,755 for the year). Capital levy R7,720 a year per family (R772 a month; Gr 12 R858 a month over three terms), billed to the youngest sibling. Gr 4 and Gr 5 pay an iPad levy of R700 a term. Extras such as aftercare (Prep only) and electives are not priced on the page.",
       "sourceKind": "the school's 2027 fee schedule",
       "byGrade": [
         {
@@ -2198,7 +2198,7 @@
         "item": "Capital levy",
         "amount": 7720,
         "frequency": "yearly",
-        "note": "Every grade (Gr 12 payable over 3 terms)",
+        "note": "Per family, billed to the youngest sibling (Gr 12 payable over 3 terms)",
         "applies": "everyone",
         "included": false
       },
