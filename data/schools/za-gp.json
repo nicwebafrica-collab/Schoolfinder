@@ -3620,7 +3620,16 @@
         }
       ]
     },
-    "hiddenCosts": []
+    "hiddenCosts": [
+      {
+        "item": "Re-registration",
+        "amount": 200,
+        "frequency": "yearly",
+        "note": "Every year for continuing learners",
+        "applies": "some",
+        "included": false
+      }
+    ]
   },
   {
     "id": "michael-mount-waldorf-school",
