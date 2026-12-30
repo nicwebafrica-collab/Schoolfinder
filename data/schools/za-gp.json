@@ -18345,5 +18345,59 @@
         "included": false
       }
     ]
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "aftercare": {
+      "available": true,
+      "monthly": 1950
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "sports": [],
+    "lastChecked": "2026-12-30",
+    "noFee": false,
+    "id": "laerskool-concordia",
+    "name": "Laerskool Concordia",
+    "type": "Public",
+    "phase": "Primary",
+    "grades": "Gr 1-7",
+    "area": "Boksburg",
+    "city": "Boksburg",
+    "province": "Gauteng",
+    "postcode": "1459",
+    "address": "99 Rietfontein Road, Boksburg",
+    "lat": -26.1889,
+    "lng": 28.2389,
+    "website": "https://laerskoolconcordia.com/",
+    "phone": "011 826 6139",
+    "emis": "700160879",
+    "quintile": 5,
+    "sources": [
+      "https://laerskoolconcordia.com/images/pdf_documents/skoolfonds/2027/skoolfonds-2027.pdf"
+    ],
+    "fees": {
+      "sourceKind": "the school's 2027 fee sheet",
+      "year": 2027,
+      "yearly": 26455,
+      "monthly": 2405,
+      "instalments": 11,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-paying public primary school, Boksburg. 2027 school fees for Grade 1-7: R2,405 a month over 11 months (January to November), R26,455 a year for the first child; second child R2,175 a month (R23,925 a year); third child R2,005 a month (R22,055 a year). Paying the full year before 31 March 2027 takes one month off (first child R24,050). Aftercare (naskool): R200 admin fee a year, R975 for January, then R1,950 a month February to November (R20,675 a year). The school's pre-school (Kleuter Kampus) has its own fees over 12 months: half day R3,000 a month (R36,000 a year), full day with aftercare R3,985 a month (R47,820 a year).",
+      "byGrade": [
+        {
+          "grade": "Gr 1-7",
+          "yearly": 26455,
+          "monthly": 2405
+        }
+      ]
+    },
+    "hiddenCosts": []
   }
 ]

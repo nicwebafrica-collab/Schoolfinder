@@ -48,7 +48,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 190,
+      "schoolCount": 191,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -240,7 +240,8 @@
         "st-thomas-independent-school",
         "pridwin-preparatory-school",
         "marist-brothers-linmeyer",
-        "mel-international-school"
+        "mel-international-school",
+        "laerskool-concordia"
       ],
       "bounds": [
         -26.7360185101,
