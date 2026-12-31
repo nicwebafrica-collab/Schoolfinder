@@ -10,7 +10,7 @@
       "short": "Eastern Cape",
       "file": "schools/za-ec.json",
       "rules": null,
-      "schoolCount": 20,
+      "schoolCount": 21,
       "updated": "2026-12",
       "ids": [
         "clarendon-park-primary-school",
@@ -32,7 +32,8 @@
         "jeffreys-bay-primary-school",
         "merrifield-preparatory-school-and-college",
         "queens-college-boys-high-school",
-        "the-hill-college"
+        "the-hill-college",
+        "curro-westbrook"
       ],
       "bounds": [
         -34.0513,
@@ -48,7 +49,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 191,
+      "schoolCount": 192,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -241,7 +242,8 @@
         "pridwin-preparatory-school",
         "marist-brothers-linmeyer",
         "mel-international-school",
-        "laerskool-concordia"
+        "laerskool-concordia",
+        "curro-douglasdale"
       ],
       "bounds": [
         -26.7360185101,
@@ -361,7 +363,7 @@
       "short": "Limpopo",
       "file": "schools/za-lp.json",
       "rules": null,
-      "schoolCount": 7,
+      "schoolCount": 8,
       "updated": "2026-12",
       "ids": [
         "cradle-academy",
@@ -370,7 +372,8 @@
         "ridgeway-college",
         "southern-cross-schools",
         "hoerskool-ben-viljoen",
-        "mokopane-english-combined"
+        "mokopane-english-combined",
+        "curro-heuwelkruin"
       ],
       "bounds": [
         -25.1738,

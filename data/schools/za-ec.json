@@ -1651,5 +1651,129 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "curro-westbrook",
+    "name": "Curro Westbrook",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr R-12",
+    "area": "Parsonsvlei",
+    "city": "Gqeberha",
+    "province": "Eastern Cape",
+    "postcode": null,
+    "address": "Burchell Drive, Parsonsvlei, Gqeberha",
+    "lat": -33.9319,
+    "lng": 25.4908,
+    "website": "https://www.curro.co.za/",
+    "phone": "041 396 6300",
+    "email": null,
+    "language": null,
+    "emis": "200100102",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "sports": [],
+    "lastChecked": "2026-12-31",
+    "sources": [
+      "https://www.curro.co.za/media/mcvgolym/curro-westbrook-2027-primary-school-fee-letter-final-for-web.pdf",
+      "https://www.curro.co.za/media/f1plscfs/curro-westbrook-2027-high-school-fee-letter-final-for-web.pdf"
+    ],
+    "aftercare": {
+      "available": true,
+      "monthly": 1845,
+      "note": "Grade 1-7; Grade R R985 a month; day or holiday visitor R180 a day"
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "fees": {
+      "year": 2027,
+      "yearly": 51480,
+      "monthly": 4290,
+      "instalments": 12,
+      "registration": 3360,
+      "deposit": null,
+      "notes": "Independent Curro school in Parsonsvlei, Gqeberha, Grade R to Grade 12. 2027 school fees are paid over 12 months, January to December. Grade R is R4,290 a month (R51,480 for the year), rising to R7,830 a month in Grade 12. 'Registration' is the non-refundable enrolment fee, R3,360 for Grade R-7 and for Grade 8-12, payable on approval of the application. Music lessons (R590-R705 a month), lockers (R20-R30 a month), Visual Arts consumables in Grade 10-12 (R590 a term) and an extra Curro Choice subject (R1,065 a month) cost extra.",
+      "sourceKind": "the school's 2027 fee letters",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": 51480,
+          "monthly": 4290
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": 56160,
+          "monthly": 4680
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 61080,
+          "monthly": 5090
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 65160,
+          "monthly": 5430
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 67620,
+          "monthly": 5635
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 67620,
+          "monthly": 5635
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 68340,
+          "monthly": 5695
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 70260,
+          "monthly": 5855
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": 75240,
+          "monthly": 6270
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 83520,
+          "monthly": 6960
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 93240,
+          "monthly": 7770
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 93240,
+          "monthly": 7770
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 93960,
+          "monthly": 7830
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "IEB exam fee",
+        "amount": 10400,
+        "frequency": "yearly",
+        "note": "Grade 12: R1,040 a month over 10 months (February to November)",
+        "applies": "Gr 12",
+        "included": false
+      }
+    ]
   }
 ]

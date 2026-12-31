@@ -18408,5 +18408,95 @@
       ]
     },
     "hiddenCosts": []
+  },
+  {
+    "id": "curro-douglasdale",
+    "name": "Curro Douglasdale",
+    "type": "Private",
+    "phase": "Primary",
+    "grades": "Gr R-7",
+    "area": "Douglasdale",
+    "city": "Johannesburg",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "101 Hornbill Road, Douglasdale, Johannesburg",
+    "lat": -26.0439,
+    "lng": 27.9899,
+    "website": "https://www.curro.co.za/",
+    "phone": "087 286 8274",
+    "email": null,
+    "language": null,
+    "emis": "700401125",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "sports": [],
+    "lastChecked": "2026-12-31",
+    "sources": [
+      "https://www.curro.co.za/media/ezxhmu2r/curro-douglasdale-2027-primary-school-fee-letter-final-for-web.pdf"
+    ],
+    "aftercare": {
+      "available": true,
+      "monthly": 2100,
+      "note": "Day visitor R170 a day; holiday care R200 a day"
+    },
+    "transport": {
+      "available": true,
+      "monthly": 1820,
+      "note": "Return bus; bus fees subject to change"
+    },
+    "fees": {
+      "year": 2027,
+      "yearly": 80880,
+      "monthly": 6740,
+      "instalments": 12,
+      "registration": 3500,
+      "deposit": null,
+      "notes": "Independent Curro primary school in Douglasdale, Johannesburg, Grade R to Grade 7. 2027 school fees are paid over 12 months, January to December. Grade R is R6,740 a month (R80,880 for the year), rising to R8,585 a month in Grade 5-7. 'Registration' is the non-refundable enrolment fee, R3,500, payable on approval of the application. 5% off school fees if paid for 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Uniforms, e-learning devices, textbooks, stationery, excursions, sports trips and camps are not included.",
+      "sourceKind": "the school's 2027 fee letter",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": 80880,
+          "monthly": 6740
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": 87240,
+          "monthly": 7270
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 93720,
+          "monthly": 7810
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 96120,
+          "monthly": 8010
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 100680,
+          "monthly": 8390
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 103020,
+          "monthly": 8585
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 103020,
+          "monthly": 8585
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 103020,
+          "monthly": 8585
+        }
+      ]
+    },
+    "hiddenCosts": []
   }
 ]

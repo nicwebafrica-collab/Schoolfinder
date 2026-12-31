@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://schoolmap.co.za/</loc></url>
-  <url><loc>https://schoolmap.co.za/school/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://schoolmap.co.za/school/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/chain/nova-pioneer/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/chain/crawford/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://schoolmap.co.za/school/chain/curro/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://schoolmap.co.za/our-data/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://schoolmap.co.za/school/chain/curro/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://schoolmap.co.za/our-data/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/clarendon-park-primary-school/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/bedford-country-school/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/collegiate-girls-high-school/</loc><lastmod>2026-12-18</lastmod></url>
@@ -26,6 +26,7 @@
   <url><loc>https://schoolmap.co.za/school/merrifield-preparatory-school-and-college/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/queens-college-boys-high-school/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/the-hill-college/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://schoolmap.co.za/school/curro-westbrook/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/curro-pretoria-primary/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/curro-pretoria-high/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/fourways-high-school/</loc><lastmod>2026-10-27</lastmod></url>
@@ -217,6 +218,7 @@
   <url><loc>https://schoolmap.co.za/school/marist-brothers-linmeyer/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/mel-international-school/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/laerskool-concordia/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://schoolmap.co.za/school/curro-douglasdale/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/waterfall-preparatory/</loc><lastmod>2026-10-27</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/waterfall-college/</loc><lastmod>2026-10-27</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/curro-hillcrest-primary/</loc><lastmod>2026-12-08</lastmod></url>
@@ -310,6 +312,7 @@
   <url><loc>https://schoolmap.co.za/school/southern-cross-schools/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/hoerskool-ben-viljoen/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/mokopane-english-combined/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://schoolmap.co.za/school/curro-heuwelkruin/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/st-patricks-cbc-college/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/bizweni-primary-school/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://schoolmap.co.za/school/fish-hoek-primary-school/</loc><lastmod>2026-11-12</lastmod></url>

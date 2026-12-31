@@ -679,5 +679,130 @@
         "included": false
       }
     ]
+  },
+  {
+    "id": "curro-heuwelkruin",
+    "name": "Curro Heuwelkruin",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr 1-12",
+    "area": "Myngenoegen",
+    "city": "Polokwane",
+    "province": "Limpopo",
+    "postcode": null,
+    "address": "Plot 8, Myngenoegen, Polokwane",
+    "lat": -23.9114,
+    "lng": 29.5184,
+    "website": "https://www.curro.co.za/",
+    "phone": "015 263 8903",
+    "email": null,
+    "language": null,
+    "emis": "992205507",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "sports": [],
+    "lastChecked": "2026-12-31",
+    "sources": [
+      "https://www.curro.co.za/media/frrjqd0t/curro-heuwelkruin-2027-primary-school-fee-letter-final-for-web.pdf",
+      "https://www.curro.co.za/media/rx1gyl3x/curro-heuwelkruin-2027-high-school-fee-letter-final-for-web.pdf"
+    ],
+    "aftercare": {
+      "available": true,
+      "monthly": 2010,
+      "note": "Primary school"
+    },
+    "transport": {
+      "available": true,
+      "monthly": 2740,
+      "note": "Return bus; one-way R1,460 a month; bus fees subject to change"
+    },
+    "fees": {
+      "year": 2027,
+      "yearly": 63480,
+      "monthly": 5290,
+      "instalments": 12,
+      "registration": 4200,
+      "deposit": null,
+      "notes": "Independent Curro school in Polokwane with boarding, Grade 1 to Grade 12; the 2027 letters list no Grade R. 2027 school fees are paid over 12 months, January to December. Grade 1 is R5,290 a month (R63,480 for the year), rising to R10,350 a month in Grade 12. 'Registration' is the non-refundable enrolment fee: R4,200 for Grade 1-7 and R5,250 for Grade 8-12, payable on approval of the application. Boarding is R7,175 a month (R86,100 a year). NCV Level 4 IT and Computer Science is R7,610 a month. Lockers R140-R190 a month and an extra Curro Choice subject (R1,065 a month) cost extra.",
+      "sourceKind": "the school's 2027 fee letters",
+      "byGrade": [
+        {
+          "grade": "Gr 1",
+          "yearly": 63480,
+          "monthly": 5290
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 67680,
+          "monthly": 5640
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 73080,
+          "monthly": 6090
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 80520,
+          "monthly": 6710
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 89520,
+          "monthly": 7460
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 97200,
+          "monthly": 8100
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 100560,
+          "monthly": 8380
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": 107580,
+          "monthly": 8965,
+          "registration": 5250
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 112320,
+          "monthly": 9360,
+          "registration": 5250
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 120480,
+          "monthly": 10040,
+          "registration": 5250
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 123000,
+          "monthly": 10250,
+          "registration": 5250
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 124200,
+          "monthly": 10350,
+          "registration": 5250
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "IEB exam fee",
+        "amount": 10400,
+        "frequency": "yearly",
+        "note": "Grade 12, compulsory: R1,040 a month over 10 months (February to November)",
+        "applies": "Gr 12",
+        "included": false
+      }
+    ]
   }
 ]
