@@ -49,7 +49,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 192,
+      "schoolCount": 194,
       "updated": "2026-12",
       "ids": [
         "curro-pretoria-primary",
@@ -243,7 +243,9 @@
         "marist-brothers-linmeyer",
         "mel-international-school",
         "laerskool-concordia",
-        "curro-douglasdale"
+        "curro-douglasdale",
+        "meridian-cosmo-city",
+        "curro-helderwyk"
       ],
       "bounds": [
         -26.7360185101,
@@ -408,7 +410,7 @@
       "short": "Western Cape",
       "file": "schools/za-wc.json",
       "rules": null,
-      "schoolCount": 72,
+      "schoolCount": 73,
       "updated": "2026-12",
       "ids": [
         "bizweni-primary-school",
@@ -482,7 +484,8 @@
         "stellenberg-high-school",
         "better-beginnings-college",
         "oakview-academy",
-        "rylands-high-school"
+        "rylands-high-school",
+        "curro-delft"
       ],
       "bounds": [
         -34.4129,

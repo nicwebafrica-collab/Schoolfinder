@@ -18498,5 +18498,273 @@
       ]
     },
     "hiddenCosts": []
+  },
+  {
+    "id": "meridian-cosmo-city",
+    "name": "Meridian Cosmo City",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr R-12",
+    "area": "Cosmo City",
+    "city": "Randburg",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "Corner South African Drive and Tennessee Road, Cosmo City, Randburg",
+    "lat": -26.0215,
+    "lng": 27.9338,
+    "website": "https://www.curro.co.za/",
+    "phone": "087 285 4691",
+    "email": null,
+    "language": null,
+    "emis": "700400841",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "sports": [],
+    "lastChecked": "2026-12-31",
+    "sources": [
+      "https://www.curro.co.za/media/dxabwgdq/meridian-cosmo-city-2027-primary-school-fee-letter-final-for-web.pdf",
+      "https://www.curro.co.za/media/drvpz0dn/meridian-cosmo-city-2027-high-school-fee-letter-final-for-web.pdf"
+    ],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "fees": {
+      "year": 2027,
+      "yearly": 39060,
+      "monthly": 3255,
+      "instalments": 12,
+      "registration": 1090,
+      "deposit": null,
+      "notes": "Meridian school (part of Curro) in Cosmo City, Randburg, Grade R to Grade 12. 2027 school fees are paid over 12 months, January to December. Grade R is R3,255 a month (R39,060 for the year), rising to R4,550 a month in Grade 12. 'Registration' is the non-refundable enrolment fee for new learners, R1,090; current learners pay an annual re-registration fee of R1,090. Grade R-7 also pay a compulsory PMYF fee of R115 a month. An extra Curro Choice subject (R875 a month) costs extra.",
+      "sourceKind": "the school's 2027 fee letters",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": 39060,
+          "monthly": 3255
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": 41100,
+          "monthly": 3425
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 41340,
+          "monthly": 3445
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 43020,
+          "monthly": 3585
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 44700,
+          "monthly": 3725
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 44580,
+          "monthly": 3715
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 45900,
+          "monthly": 3825
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 49380,
+          "monthly": 4115
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": 52560,
+          "monthly": 4380
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 52680,
+          "monthly": 4390
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 54120,
+          "monthly": 4510
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 53880,
+          "monthly": 4490
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 54600,
+          "monthly": 4550
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Annual re-registration fee",
+        "amount": 1090,
+        "frequency": "yearly",
+        "note": "Current learners, every year",
+        "applies": "some",
+        "included": false
+      },
+      {
+        "item": "PMYF fee (compulsory)",
+        "amount": 1380,
+        "frequency": "yearly",
+        "note": "Grade R-7: R115 a month",
+        "applies": "Gr R-7",
+        "included": false
+      }
+    ]
+  },
+  {
+    "id": "curro-helderwyk",
+    "name": "Curro Helderwyk",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr R-12",
+    "area": "Helderwyk Estate",
+    "city": "Benoni",
+    "province": "Gauteng",
+    "postcode": null,
+    "address": "Corner Elsburg and Van Dyk Roads, Helderwyk Estate, Benoni",
+    "lat": -26.2683,
+    "lng": 28.3094,
+    "website": "https://www.curro.co.za/",
+    "phone": "087 097 0844",
+    "email": null,
+    "language": null,
+    "emis": "700400436",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "sports": [],
+    "lastChecked": "2026-12-31",
+    "sources": [
+      "https://www.curro.co.za/media/dkfjgkuk/curro-helderwyk-2027-primary-school-fee-letter-final-for-web.pdf",
+      "https://www.curro.co.za/media/zxcfp13i/curro-helderwyk-2027-high-school-fee-letter-final-for-web.pdf"
+    ],
+    "aftercare": {
+      "available": true,
+      "monthly": 1715,
+      "note": "Grade R-7; day visitor R110 a day"
+    },
+    "transport": {
+      "available": true,
+      "monthly": 1460,
+      "note": "Return bus, Route A (Sunward Park, Dalpark, Sonneveld); Route B (Springs, Heidelberg) R2,180; one-way R730 / R1,090; subject to change"
+    },
+    "fees": {
+      "year": 2027,
+      "yearly": 56880,
+      "monthly": 4740,
+      "instalments": 12,
+      "registration": 2840,
+      "deposit": null,
+      "notes": "Independent Curro school in Helderwyk Estate, Benoni, Grade R to Grade 12. 2027 school fees are paid over 12 months, January to December. Grade R is R4,740 a month (R56,880 for the year), rising to R8,960 a month in Grade 12. 'Registration' is the non-refundable enrolment fee: R2,840 for Grade R, R4,200 for Grade 1-7 and R5,250 for Grade 8-12, payable on approval of the application. 5% off school fees if paid for 12 months in advance, 2.5% off for 6 months, and up to 10% for siblings from the third child. Consumer Studies or Visual Arts (Grade 10-12) R475 a month, lockers R100 a term, an extra subject in Grade 12 R1,690 a month and Curro Choice (R1,065 a month) cost extra.",
+      "sourceKind": "the school's 2027 fee letters",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": 56880,
+          "monthly": 4740
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": 61440,
+          "monthly": 5120,
+          "registration": 4200
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 65040,
+          "monthly": 5420,
+          "registration": 4200
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 68640,
+          "monthly": 5720,
+          "registration": 4200
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 75960,
+          "monthly": 6330,
+          "registration": 4200
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 78240,
+          "monthly": 6520,
+          "registration": 4200
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 81600,
+          "monthly": 6800,
+          "registration": 4200
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 85200,
+          "monthly": 7100,
+          "registration": 4200
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": 91920,
+          "monthly": 7660,
+          "registration": 5250
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 93840,
+          "monthly": 7820,
+          "registration": 5250
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 100800,
+          "monthly": 8400,
+          "registration": 5250
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 104880,
+          "monthly": 8740,
+          "registration": 5250
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 107520,
+          "monthly": 8960,
+          "registration": 5250
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "IEB exam fee",
+        "amount": 10400,
+        "frequency": "yearly",
+        "note": "Grade 12, seven subjects: R1,040 a month over 10 months (January to October)",
+        "applies": "Gr 12",
+        "included": false
+      }
+    ]
   }
 ]

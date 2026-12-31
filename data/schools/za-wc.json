@@ -6545,5 +6545,78 @@
       ]
     },
     "hiddenCosts": []
+  },
+  {
+    "id": "curro-delft",
+    "name": "Curro Delft",
+    "type": "Private",
+    "phase": "High",
+    "grades": "Gr 8-12",
+    "area": "Voorbrug",
+    "city": "Cape Town",
+    "province": "Western Cape",
+    "postcode": null,
+    "address": "Corner Main Road and Emporium Street, Voorbrug, Delft, Cape Town",
+    "lat": -33.9759,
+    "lng": 18.6433,
+    "website": "https://www.curro.co.za/",
+    "phone": "087 087 7700",
+    "email": null,
+    "language": null,
+    "emis": "100000705",
+    "country": "ZA",
+    "quintile": null,
+    "outings": [],
+    "sports": [],
+    "lastChecked": "2026-12-31",
+    "sources": [
+      "https://www.curro.co.za/media/4t4pbayu/curro-delft-2027-high-school-fee-letter-final-for-web.pdf"
+    ],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "fees": {
+      "year": 2027,
+      "yearly": 37320,
+      "monthly": 3110,
+      "instalments": 12,
+      "registration": 2500,
+      "deposit": null,
+      "notes": "Independent Curro high school in Voorbrug, Delft, Cape Town, Grade 8 to Grade 12. 2027 school fees are paid over 12 months, January to December. Grade 8 is R3,110 a month (R37,320 for the year), rising to R3,590 a month in Grade 12. 'Registration' is the non-refundable enrolment fee, R2,500, payable on approval of the application. Grade 8 camp R1,800 (R300 a month, January to June) and matric dance R1,500 (R250 a month, January to June). An extra Curro Choice subject (R875 a month) costs extra.",
+      "sourceKind": "the school's 2027 fee letter",
+      "byGrade": [
+        {
+          "grade": "Gr 8",
+          "yearly": 37320,
+          "monthly": 3110
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 37680,
+          "monthly": 3140
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 39120,
+          "monthly": 3260
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 41400,
+          "monthly": 3450
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 43080,
+          "monthly": 3590
+        }
+      ]
+    },
+    "hiddenCosts": []
   }
 ]
