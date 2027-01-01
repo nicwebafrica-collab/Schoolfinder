@@ -2228,7 +2228,7 @@
     "website": "https://www.blancolaerskool.co.za/",
     "phone": "044 870 7380",
     "email": null,
-    "language": null,
+    "language": "Afrikaans",
     "emis": "118109218",
     "country": "ZA",
     "quintile": null,
@@ -2303,7 +2303,11 @@
         "included": false,
         "note": "Gr RRR: R2,600, payable by the end of November. The sheet doesn't say how often it is charged, so it isn't added to the total."
       }
-    ]
+    ],
+    "languageInfo": {
+      "source": "https://www.blancolaerskool.co.za/",
+      "checked": "2027-01-01"
+    }
   },
   {
     "id": "koos-sadie-primary-school",
@@ -2976,7 +2980,7 @@
     "website": "https://moresterakademie.co.za/",
     "phone": "027 219 1217",
     "email": null,
-    "language": null,
+    "language": "Afrikaans",
     "emis": "137006037",
     "country": "ZA",
     "quintile": null,
@@ -3020,7 +3024,11 @@
         "applies": "everyone",
         "included": false
       }
-    ]
+    ],
+    "languageInfo": {
+      "source": "https://moresterakademie.co.za/",
+      "checked": "2027-01-01"
+    }
   },
   {
     "id": "outeniqua-primary-school",
@@ -6304,7 +6312,7 @@
   },
   {
     "email": null,
-    "language": null,
+    "language": "Dual medium",
     "country": "ZA",
     "outings": [],
     "aftercare": {
@@ -6358,7 +6366,11 @@
         }
       ]
     },
-    "hiddenCosts": []
+    "hiddenCosts": [],
+    "languageInfo": {
+      "source": "https://stellenberg.org.za/ons-skool-2/",
+      "checked": "2027-01-01"
+    }
   },
   {
     "email": null,

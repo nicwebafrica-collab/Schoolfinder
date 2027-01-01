@@ -511,7 +511,7 @@
   },
   {
     "email": null,
-    "language": null,
+    "language": "Parallel medium",
     "country": "ZA",
     "outings": [],
     "aftercare": {
@@ -578,7 +578,11 @@
         "applies": "Gr 8",
         "included": false
       }
-    ]
+    ],
+    "languageInfo": {
+      "source": "https://www.benviljoen.co.za/",
+      "checked": "2027-01-01"
+    }
   },
   {
     "email": null,

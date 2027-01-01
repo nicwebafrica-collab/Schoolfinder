@@ -345,7 +345,13 @@
     });
   }
 
-  // filters: { query, type, phase, maxMonthly, near: {lat, lng} }
+  // For the "Afrikaans or dual/parallel medium" filter: the school's own source says it teaches in Afrikaans, or
+  // that it is dual or parallel medium (the school page shows the exact wording). Unknown language = false, never a guess.
+  function offersAfrikaans(s) {
+    return !!(s && typeof s.language === "string" && /afrikaans|dual[ -]?medium|parallel[ -]?medium/i.test(s.language));
+  }
+
+  // filters: { query, type, phase, afrikaans, maxMonthly, near: {lat, lng} }
   function searchSchools(schools, filters) {
     filters = filters || {};
     var results = (schools || []).filter(function (s) {
@@ -353,6 +359,7 @@
       if (!matchesQuery(s, filters.query)) return false;
       if (filters.type && s.type !== filters.type) return false;
       if (filters.phase && s.phase !== filters.phase && s.phase !== "Combined") return false;
+      if (filters.afrikaans && !offersAfrikaans(s)) return false;
       if (isNum(filters.maxMonthly)) {
         var m = monthlyFees(s);
         if (m === null || m > filters.maxMonthly) return false;
@@ -519,6 +526,8 @@
     return Object.assign({
       id: str(s.id), name: str(s.name), sample: s.sample === true,
       type: str(s.type), phase: str(s.phase), grades: str(s.grades), language: str(s.language),
+      // Where the teaching language was read (the school's own page) and when. Shown on the school page.
+      languageInfo: obj(s.languageInfo) ? { source: str(s.languageInfo.source), checked: str(s.languageInfo.checked) } : null,
       area: str(s.area), city: str(s.city), province: str(s.province), postcode: str(s.postcode), address: str(s.address),
       lat: coord(s.lat), lng: coord(s.lng),
       website: str(s.website), phone: str(s.phone), email: str(s.email),
@@ -596,7 +605,7 @@
     normalise: normalise, yearlyFees: yearlyFees, monthlyFees: monthlyFees, monthlyEstimate: monthlyEstimate, monthlySplit: monthlySplit,
     yearlyHiddenCosts: yearlyHiddenCosts, startUpCosts: startUpCosts, yearlyOutings: yearlyOutings,
     trueYearlyCost: trueYearlyCost, distanceKm: distanceKm, matchesQuery: matchesQuery,
-    searchSchools: searchSchools, formatRand: formatRand, safeUrl: safeUrl,
+    searchSchools: searchSchools, offersAfrikaans: offersAfrikaans, formatRand: formatRand, safeUrl: safeUrl,
     TIMES_PER_YEAR: TIMES_PER_YEAR
   };
 

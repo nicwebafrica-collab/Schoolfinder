@@ -9,7 +9,7 @@
   var schools = [];
 
   // Everything the parent has chosen. Location lives only in memory (never saved or sent).
-  var state = { radius: 5, view: "list", place: undefined, showFilters: false, query: "", type: "", phase: "", under3000: false, near: null, grade: {}, costView: "year", compareA: "", compareB: "" };
+  var state = { radius: 5, view: "list", place: undefined, showFilters: false, query: "", type: "", phase: "", afrikaans: false, under3000: false, near: null, grade: {}, costView: "year", compareA: "", compareB: "" };
 
   // ---------- Small helpers ----------
 
@@ -399,6 +399,16 @@
       suggestions.textContent = "";
       var text = input.value.trim();
       if (!text || (state.place && text === state.place.name)) return;
+      // "Afrikaans school" typed where the suburb goes (a parent in Joburg, Jan 2027): turn the language filter on
+      // and ask for the suburb. Schools with Afrikaans in their name still show below.
+      if (/^(afrikaans|afrikaanse|dual medium|parallel medium|dubbelmedium|parallelmedium)(\s|$)/i.test(text)) {
+        state.afrikaans = true; state.showFilters = true;
+        suggestions.appendChild(el("p", { className: "muted small lang-hint" }, "Afrikaans, dual and parallel medium schools only: now type your suburb or town (like Centurion) to see the ones near you. You can turn this off under Filters."));
+        schools.filter(function (s) { return L.normalise(s.name).indexOf(L.normalise(text)) !== -1; }).slice(0, 5).forEach(function (s) {
+          suggestions.appendChild(el("a", { className: "suggestion", href: schoolHref(s), role: "option" }, s.name));
+        });
+        return;
+      }
       // A full address: offer the suburb found inside it first ("12 Old Main Road, Hillcrest" -> Hillcrest).
       var inAddress = L.placeInText(text);
       // "Kloof 3610": the suburb typed wins over the postcode guess, the same as pressing Enter.
@@ -570,7 +580,7 @@
     }
     chip("phase", "Primary", "Primary", row);
     chip("phase", "High", "High school", row);
-    var count = (state.type ? 1 : 0) + (state.under3000 ? 1 : 0);
+    var count = (state.type ? 1 : 0) + (state.under3000 ? 1 : 0) + (state.afrikaans ? 1 : 0);
     var toggle = el("button", { type: "button", className: "chip" }, "Filters", count ? el("span", { className: "badge" }, String(count)) : null);
     toggle.setAttribute("aria-expanded", !!state.showFilters);
     toggle.addEventListener("click", function () {
@@ -582,6 +592,7 @@
     chip("type", "Public", "Public", more);
     chip("type", "Private", "Private", more);
     chip("under3000", true, "Under " + L.formatRand(L.COUNTRY.budgetFilter) + "/mo", more);
+    chip("afrikaans", true, "Afrikaans or dual/parallel medium", more);
     wrap.appendChild(row);
     wrap.appendChild(more);
     return wrap;
@@ -590,6 +601,7 @@
   function filtersOk(s) {
     if (state.type && s.type !== state.type) return false;
     if (state.phase && s.phase !== state.phase && s.phase !== "Combined") return false;
+    if (state.afrikaans && !L.offersAfrikaans(s)) return false;
     if (state.under3000) { var m = L.monthlyFees(s); if (m === null || m > L.COUNTRY.budgetFilter) return false; }
     return true;
   }
@@ -658,6 +670,7 @@
           ? el("div", { className: "card-grid" }, found.unknownLocation.map(schoolCard))
           : schoolLinks(found.unknownLocation));
       }
+      if (state.afrikaans) container.appendChild(el("p", { className: "muted small" }, "We only know the teaching language of some schools so far, so this filter hides schools we haven't checked yet."));
       if (state.place) container.appendChild(el("p", { className: "muted small" }, "Distances are straight-line from the middle of " + state.place.name + "."));
       var pane = document.querySelector(".detail-pane");
       if (pane) {
@@ -1136,7 +1149,7 @@
 
     var parts = [
       head, trueCard, zoneBanner(s, dist), facts, rows,
-      outings, care, admissionsPanel(s), sports, factsPanel(s),
+      outings, care, admissionsPanel(s), sports, factsPanel(s), languagePanel(s),
       contactPanel(s),
       shareButton(s),
       missing.length ? el("p", { className: "muted small missing-line" }, "Not found yet: " + missing.join(", ")) : null,
@@ -1175,6 +1188,17 @@
       } catch (err) { fallback(); }
     });
     return el("div", { className: "share-row" }, a);
+  }
+
+  // Teaching language, with where it came from and when. Unknown says "Not checked yet": never guessed from the school's name.
+  function languagePanel(s) {
+    var info = s.languageInfo;
+    var safe = info && L.safeUrl(info.source);
+    if (!s.language) return panel("Teaching language", el("p", { className: "unknown" }, "Not checked yet"));
+    return panel("Teaching language", el("p", {}, s.language),
+      info && (safe || info.checked) ? el("div", { className: "muted small source" },
+        safe ? ["Source: ", link(safe)] : null,
+        info.checked ? (safe ? " \u00b7 " : "") + "Checked on " + niceDate(info.checked) : null) : null);
   }
 
   // Call, Email and Website as three equal buttons; the full details sit underneath as selectable text.

@@ -2060,7 +2060,7 @@
     "website": "https://emfulenipark.co.za/",
     "phone": "016 932 2010",
     "email": null,
-    "language": null,
+    "language": "Parallel medium",
     "emis": "700330365",
     "country": "ZA",
     "quintile": 5,
@@ -2106,7 +2106,11 @@
         }
       ]
     },
-    "hiddenCosts": []
+    "hiddenCosts": [],
+    "languageInfo": {
+      "source": "https://emfulenipark.co.za/ons-skool/",
+      "checked": "2027-01-01"
+    }
   },
   {
     "id": "amberfield-college",
@@ -5058,7 +5062,11 @@
         "applies": "Gr R-3",
         "included": false
       }
-    ]
+    ],
+    "languageInfo": {
+      "source": "https://oosrandakademie.co.za/ons-skool/missie-en-visie",
+      "checked": "2027-01-01"
+    }
   },
   {
     "id": "qurtuba-islamic-academy",
@@ -12868,7 +12876,7 @@
     "website": "https://hillsideakademie.co.za/",
     "phone": null,
     "email": null,
-    "language": null,
+    "language": "Dual medium (Afrikaans and English)",
     "emis": "700401181",
     "country": "ZA",
     "quintile": null,
@@ -12930,7 +12938,11 @@
         "applies": "penalty",
         "included": false
       }
-    ]
+    ],
+    "languageInfo": {
+      "source": "https://hillsideakademie.co.za/",
+      "checked": "2027-01-01"
+    }
   },
   {
     "id": "assumpta-primary-private-school",
@@ -17445,7 +17457,7 @@
   },
   {
     "email": null,
-    "language": null,
+    "language": "Afrikaans",
     "country": "ZA",
     "outings": [],
     "aftercare": {
@@ -17495,7 +17507,11 @@
         }
       ]
     },
-    "hiddenCosts": []
+    "hiddenCosts": [],
+    "languageInfo": {
+      "source": "https://laerskoolelspark.co.za/wp-content/uploads/2026/12/Toelatingsdokument-Gr.-RRR-tot-Gr-7-vir-2027.pdf",
+      "checked": "2027-01-01"
+    }
   },
   {
     "email": null,
@@ -17768,7 +17784,7 @@
   },
   {
     "email": null,
-    "language": null,
+    "language": "Afrikaans",
     "country": "ZA",
     "outings": [],
     "aftercare": {
@@ -17817,7 +17833,11 @@
         }
       ]
     },
-    "hiddenCosts": []
+    "hiddenCosts": [],
+    "languageInfo": {
+      "source": "https://www.hsoosterlig.co.za/",
+      "checked": "2027-01-01"
+    }
   },
   {
     "email": null,
