@@ -18766,5 +18766,185 @@
         "included": false
       }
     ]
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "sports": [],
+    "lastChecked": "2027-01-01",
+    "postcode": null,
+    "id": "parkhurst-primary-school",
+    "name": "Parkhurst Primary School",
+    "type": "Public",
+    "phase": "Primary",
+    "grades": "Gr R-7",
+    "area": "Parkhurst",
+    "city": "Johannesburg",
+    "province": "Gauteng",
+    "address": "102 15th Street, Parkhurst, Johannesburg",
+    "lat": -26.1376,
+    "lng": 28.0204,
+    "website": "https://www.parkhurstprimary.org.za/",
+    "phone": "011 880 3800",
+    "emis": "700151126",
+    "quintile": 5,
+    "sources": [
+      "https://www.parkhurstprimary.org.za/_files/ugd/d0e672_7782d02a8022481fb6ed59a456fa3b47.pdf"
+    ],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "fees": {
+      "sourceKind": "the school's 2027 fee letter",
+      "year": 2027,
+      "yearly": 13750,
+      "monthly": 1250,
+      "instalments": 11,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-paying public primary school in Parkhurst, Johannesburg, Grade R to Grade 7 (the school also has an LSEN class). The 2027 school fee is R13,750 per learner for every grade. Paying the full year upfront by 28 February 2027 costs R12,500 (R1,250 off). Otherwise R1,250 a month over 11 months by debit order; if every debit order is honoured, R1,250 is given back at the end of the period. Current parents may also pay R1,145.83 a month over 12 months by debit order (no discount, credit check) or R1,250 a month over 11 months by EFT, card or deposit (no discount). New parents pay by debit order and pay the first month when the admission is accepted. No registration fee is printed. A once-off, voluntary R1,000 development, sports and projects levy is payable by 5 February 2027."
+    },
+    "hiddenCosts": [
+      {
+        "item": "Stationery and book pack",
+        "amount": 1450,
+        "frequency": "yearly",
+        "note": "Grade R-4 (and LSEN): R1,450; due by 31 December 2026 for 2027",
+        "applies": "some",
+        "included": false
+      },
+      {
+        "item": "Stationery and book pack (Gr 5-7)",
+        "amount": 750,
+        "frequency": "yearly",
+        "note": "Grade 5-7: R750; due by 31 December 2026 for 2027",
+        "applies": "some",
+        "included": false
+      },
+      {
+        "item": "Development, sports and projects levy",
+        "amount": 1000,
+        "frequency": "once",
+        "note": "Voluntary, once-off, per learner, payable by 5 February 2027; not part of school fees",
+        "applies": "optional",
+        "included": false
+      }
+    ]
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "sports": [],
+    "lastChecked": "2027-01-01",
+    "postcode": null,
+    "id": "curro-thatchfield",
+    "name": "Curro Thatchfield",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr 1-12",
+    "area": "Centurion",
+    "city": "Pretoria",
+    "province": "Gauteng",
+    "address": "Cnr Barbet and Brakfontein Road, Thatchfield Hills, Centurion",
+    "lat": -25.9016,
+    "lng": 28.1081,
+    "website": "https://www.curro.co.za/",
+    "phone": "087 286 8268",
+    "emis": "700400756",
+    "quintile": null,
+    "sources": [
+      "https://www.curro.co.za/media/canlb4w0/curro-thatchfield-2027-primary-school-fee-letter-final-for-web.pdf",
+      "https://www.curro.co.za/media/mdicxdsr/curro-thatchfield-2027-high-school-fee-letter-final-for-web.pdf"
+    ],
+    "aftercare": {
+      "available": true,
+      "monthly": 2400,
+      "note": "Grade 1-7; day visitor R215 a day; late collection R300"
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "fees": {
+      "sourceKind": "the school's 2027 fee letters",
+      "year": 2027,
+      "yearly": 72000,
+      "monthly": 6000,
+      "instalments": 12,
+      "registration": 4540,
+      "deposit": null,
+      "notes": "Independent Curro school in Thatchfield Hills, Centurion, Grade 1 to Grade 12 (no Grade R on the 2027 letters). 2027 school fees are paid over 12 months, January to December: Grade 1 R6,000 a month (R72,000 a year), rising to R8,500 a month in Grade 10-12. 'Registration' is the non-refundable enrolment fee, R4,540 for Grade 1-7 and for Grade 8-12, payable on approval of the application. Savings: 5% for 12 months paid in advance, 2.5% for 6 months; up to 10% for a third child. Grade 8-12 use e-learning devices (not included in fees). An extra Curro Choice subject costs R1,065 a month; clubs (robotics, esports R275, fine arts R170 a month) are optional.",
+      "byGrade": [
+        {
+          "grade": "Gr 1",
+          "yearly": 72000,
+          "monthly": 6000
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 76320,
+          "monthly": 6360
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 81480,
+          "monthly": 6790
+        },
+        {
+          "grade": "Gr 4-6",
+          "yearly": 87360,
+          "monthly": 7280
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 92280,
+          "monthly": 7690
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": 94200,
+          "monthly": 7850
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 97080,
+          "monthly": 8090
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 102000,
+          "monthly": 8500
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 102000,
+          "monthly": 8500
+        },
+        {
+          "grade": "Gr 12",
+          "yearly": 102000,
+          "monthly": 8500
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "IEB exam fee",
+        "amount": 10400,
+        "frequency": "yearly",
+        "note": "Grade 12: R1,040 a month over 10 months (February to November)",
+        "applies": "Gr 12",
+        "included": false
+      }
+    ]
   }
 ]

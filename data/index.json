@@ -49,8 +49,8 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 194,
-      "updated": "2026-12",
+      "schoolCount": 196,
+      "updated": "2027-01",
       "ids": [
         "curro-pretoria-primary",
         "curro-pretoria-high",
@@ -245,7 +245,9 @@
         "laerskool-concordia",
         "curro-douglasdale",
         "meridian-cosmo-city",
-        "curro-helderwyk"
+        "curro-helderwyk",
+        "parkhurst-primary-school",
+        "curro-thatchfield"
       ],
       "bounds": [
         -26.7360185101,
@@ -261,8 +263,8 @@
       "short": "KZN",
       "file": "schools/za-kzn.json",
       "rules": "rules/za-kzn.json",
-      "schoolCount": 86,
-      "updated": "2026-12",
+      "schoolCount": 87,
+      "updated": "2027-01",
       "ids": [
         "waterfall-preparatory",
         "waterfall-college",
@@ -349,7 +351,8 @@
         "treverton-preparatory",
         "cordwalles-preparatory-school",
         "howick-high-school",
-        "windsor-secondary-school"
+        "windsor-secondary-school",
+        "creston-college"
       ],
       "bounds": [
         -30.8726,
