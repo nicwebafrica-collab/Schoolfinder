@@ -18817,7 +18817,7 @@
         "amount": 1450,
         "frequency": "yearly",
         "note": "Grade R-4 (and LSEN): R1,450; due by 31 December 2026 for 2027",
-        "applies": "some",
+        "applies": "Gr R-4",
         "included": false
       },
       {
@@ -18825,7 +18825,7 @@
         "amount": 750,
         "frequency": "yearly",
         "note": "Grade 5-7: R750; due by 31 December 2026 for 2027",
-        "applies": "some",
+        "applies": "Gr 5-7",
         "included": false
       },
       {
@@ -18882,7 +18882,7 @@
       "instalments": 12,
       "registration": 4540,
       "deposit": null,
-      "notes": "Independent Curro school in Thatchfield Hills, Centurion, Grade 1 to Grade 12 (no Grade R on the 2027 letters). 2027 school fees are paid over 12 months, January to December: Grade 1 R6,000 a month (R72,000 a year), rising to R8,500 a month in Grade 10-12. 'Registration' is the non-refundable enrolment fee, R4,540 for Grade 1-7 and for Grade 8-12, payable on approval of the application. Savings: 5% for 12 months paid in advance, 2.5% for 6 months; up to 10% for a third child. Grade 8-12 use e-learning devices (not included in fees). An extra Curro Choice subject costs R1,065 a month; clubs (robotics, esports R275, fine arts R170 a month) are optional.",
+      "notes": "Independent Curro school in Thatchfield Hills, Centurion, Grade 1 to Grade 12 (no Grade R on the 2027 letters). 2027 school fees are paid over 12 months, January to December: Grade 1 R6,000 a month (R72,000 a year), rising to R8,500 a month in Grade 10-12. 'Registration' is the non-refundable enrolment fee, R4,540 for Grade 1-7 and for Grade 8-12, payable on approval of the application. Savings: 5% for 12 months paid in advance, 2.5% for 6 months; up to 10% for a third child. Grade 8-12 use e-learning devices (not included in fees). An extra Curro Choice subject costs R1,065 a month; clubs (robotics, esports R275, fine arts R170 a month) are optional. A lost or damaged reader costs R160.",
       "byGrade": [
         {
           "grade": "Gr 1",

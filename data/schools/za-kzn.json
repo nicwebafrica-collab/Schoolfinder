@@ -9875,7 +9875,7 @@
     },
     "transport": {
       "available": true,
-      "monthly": 1295,
+      "monthly": null,
       "note": "Bus, 10 payments (February to November): Shelly Beach R1,295 a month up to Port Edward R4,095 (Uvongo R1,810, Umtentweni R1,895, Southport R2,150, Hibberdene R2,945, Southbroom R3,250, Scottburgh R3,600); subject to change"
     },
     "fees": {
@@ -9886,7 +9886,7 @@
       "instalments": 12,
       "registration": 2000,
       "deposit": null,
-      "notes": "Independent Curro school at Oslo Beach near Port Shepstone (Hibiscus Coast), pre-school to Grade 12. 2027 school fees are paid over 12 months, January to December: Grade R R4,630 a month (R55,560 a year), Grade 1 R4,880, rising to R10,310 a month in Grade 12. Pre-school Group 4 and Group 5: R3,710 a month (R44,520). 'Registration' is the non-refundable enrolment fee, payable on approval of the application: R2,000 for pre-school and Grade R, R3,000 for Grade 1-7, R4,000 for Grade 8-12. Savings: 5% for 12 months paid in advance, 2.5% for 6 months; up to 10% for a third child. Extra: lockers R165 (if required), Consumer Studies levy R1,250 (Gr 10-12), Baker Baker R105 a term (pre-school), extra IEB subjects and an extra Curro Choice subject (R1,065 a month).",
+      "notes": "Independent Curro school at Oslo Beach near Port Shepstone (Hibiscus Coast), pre-school to Grade 12. 2027 school fees are paid over 12 months, January to December: Grade R R4,630 a month (R55,560 a year), Grade 1 R4,880, rising to R10,310 a month in Grade 12. Pre-school Group 4 and Group 5: R3,710 a month (R44,520). 'Registration' is the non-refundable enrolment fee, payable on approval of the application: R2,000 for pre-school and Grade R, R3,000 for Grade 1-7, R4,000 for Grade 8-12. Savings: 5% for 12 months paid in advance, 2.5% for 6 months; up to 10% for a third child. Bus (10 payments, February to November): R1,295 to R4,095 a month, depending on the route. Extra: lockers R165 (if required), Consumer Studies levy R1,250 (Gr 10-12), Baker Baker levy R105 a term (Group 4 to Grade R), extra IEB subjects and an extra Curro Choice subject (R1,065 a month).",
       "byGrade": [
         {
           "grade": "Gr R",
@@ -9973,6 +9973,14 @@
         "amount": 1180,
         "frequency": "yearly",
         "note": "Grade R, charged in February (Group 4 R1,045, Group 5 R1,110)",
+        "applies": "Gr R",
+        "included": false
+      },
+      {
+        "item": "Baker Baker levy",
+        "amount": 105,
+        "frequency": "per term",
+        "note": "Group 4 to Grade R, charged with the stationery levies",
         "applies": "Gr R",
         "included": false
       },
