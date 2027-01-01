@@ -2060,7 +2060,7 @@
     "website": "https://emfulenipark.co.za/",
     "phone": "016 932 2010",
     "email": null,
-    "language": "Parallel medium",
+    "language": null,
     "emis": "700330365",
     "country": "ZA",
     "quintile": 5,
@@ -2106,11 +2106,7 @@
         }
       ]
     },
-    "hiddenCosts": [],
-    "languageInfo": {
-      "source": "https://emfulenipark.co.za/ons-skool/",
-      "checked": "2027-01-01"
-    }
+    "hiddenCosts": []
   },
   {
     "id": "amberfield-college",

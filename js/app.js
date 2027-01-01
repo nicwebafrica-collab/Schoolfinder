@@ -403,7 +403,7 @@
       // and ask for the suburb. Schools with Afrikaans in their name still show below.
       if (/^(afrikaans|afrikaanse|dual medium|parallel medium|dubbelmedium|parallelmedium)(\s|$)/i.test(text)) {
         state.afrikaans = true; state.showFilters = true;
-        suggestions.appendChild(el("p", { className: "muted small lang-hint" }, "Afrikaans, dual and parallel medium schools only: now type your suburb or town (like Centurion) to see the ones near you. You can turn this off under Filters."));
+        suggestions.appendChild(el("p", { className: "muted small lang-hint" }, "Schools that teach in Afrikaans (also dual medium) only: now type your suburb or town (like Centurion) to see the ones near you. You can turn this off under Filters."));
         schools.filter(function (s) { return L.normalise(s.name).indexOf(L.normalise(text)) !== -1; }).slice(0, 5).forEach(function (s) {
           suggestions.appendChild(el("a", { className: "suggestion", href: schoolHref(s), role: "option" }, s.name));
         });
@@ -592,7 +592,7 @@
     chip("type", "Public", "Public", more);
     chip("type", "Private", "Private", more);
     chip("under3000", true, "Under " + L.formatRand(L.COUNTRY.budgetFilter) + "/mo", more);
-    chip("afrikaans", true, "Afrikaans or dual/parallel medium", more);
+    chip("afrikaans", true, "Teaches in Afrikaans", more);
     wrap.appendChild(row);
     wrap.appendChild(more);
     return wrap;

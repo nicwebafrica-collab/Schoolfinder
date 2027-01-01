@@ -345,10 +345,11 @@
     });
   }
 
-  // For the "Afrikaans or dual/parallel medium" filter: the school's own source says it teaches in Afrikaans, or
-  // that it is dual or parallel medium (the school page shows the exact wording). Unknown language = false, never a guess.
+  // For the "Teaches in Afrikaans" filter: the school's own source says it teaches in Afrikaans, alone or as one of
+  // two languages ("Dual medium (Afrikaans and English)"). A dual or parallel medium school whose two languages
+  // aren't named doesn't count (it could be English and isiZulu). Unknown language = false, never a guess.
   function offersAfrikaans(s) {
-    return !!(s && typeof s.language === "string" && /afrikaans|dual[ -]?medium|parallel[ -]?medium/i.test(s.language));
+    return !!(s && typeof s.language === "string" && /afrikaans/i.test(s.language));
   }
 
   // filters: { query, type, phase, afrikaans, maxMonthly, near: {lat, lng} }
