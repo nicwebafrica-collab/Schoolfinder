@@ -18946,5 +18946,92 @@
         "included": false
       }
     ]
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "sports": [],
+    "lastChecked": "2027-01-01",
+    "postcode": null,
+    "id": "asamaths-institute-of-learning-pretoria",
+    "name": "Asamaths Institute of Learning (Pretoria)",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr R-9",
+    "area": "Winterveldt",
+    "city": "Pretoria",
+    "province": "Gauteng",
+    "address": "1287 7th Road, Winterveldt, Pretoria",
+    "lat": -25.4928,
+    "lng": 28.0488,
+    "website": "https://asamathsinstituteoflearning.com/",
+    "phone": "012 725 8044",
+    "emis": "700400979",
+    "quintile": null,
+    "sources": [
+      "https://asamathsinstituteoflearning.com/fees"
+    ],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "fees": {
+      "sourceKind": "the school's 2027 fee page",
+      "year": 2027,
+      "yearly": 8400,
+      "monthly": 700,
+      "instalments": 12,
+      "registration": 1000,
+      "deposit": null,
+      "notes": "Independent school in Winterveldt, Pretoria (Asamaths Institute of Learning, Pretoria campus). The 2027 fee page lists Grade R to Grade 9: Grade R R700 a month (R8,400 a year), Grade 1-3 R750, Grade 4-6 R800, Grade 7 R850, Grade 8-9 R900 a month. Fees can be paid monthly (by the 3rd), per term (three months' fees) or yearly (before 31 January). Registration for new learners is R1,000 (non-refundable); returning learners pay a R450 re-registration fee (R500 if late). The page says the school's own correspondence is what counts if amounts differ.",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": 8400,
+          "monthly": 700
+        },
+        {
+          "grade": "Gr 1-3",
+          "yearly": 9000,
+          "monthly": 750
+        },
+        {
+          "grade": "Gr 4-6",
+          "yearly": 9600,
+          "monthly": 800
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 10200,
+          "monthly": 850
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": 10800,
+          "monthly": 900
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 10800,
+          "monthly": 900
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Re-registration fee",
+        "amount": 450,
+        "frequency": "yearly",
+        "note": "Returning learners each year; R500 if late",
+        "applies": "some",
+        "included": false
+      }
+    ]
   }
 ]

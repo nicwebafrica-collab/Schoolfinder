@@ -49,7 +49,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 196,
+      "schoolCount": 197,
       "updated": "2027-01",
       "ids": [
         "curro-pretoria-primary",
@@ -247,12 +247,13 @@
         "meridian-cosmo-city",
         "curro-helderwyk",
         "parkhurst-primary-school",
-        "curro-thatchfield"
+        "curro-thatchfield",
+        "asamaths-institute-of-learning-pretoria"
       ],
       "bounds": [
         -26.7360185101,
         27.407,
-        -25.573378,
+        -25.4928,
         28.4479
       ]
     },
