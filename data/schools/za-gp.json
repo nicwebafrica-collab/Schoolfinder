@@ -18989,7 +18989,7 @@
       "instalments": 12,
       "registration": 1000,
       "deposit": null,
-      "notes": "Independent school in Winterveldt, Pretoria (Asamaths Institute of Learning, Pretoria campus). The 2027 fee page lists Grade R to Grade 9: Grade R R700 a month (R8,400 a year), Grade 1-3 R750, Grade 4-6 R800, Grade 7 R850, Grade 8-9 R900 a month. Fees can be paid monthly (by the 3rd), per term (three months' fees) or yearly (before 31 January). Registration for new learners is R1,000 (non-refundable); returning learners pay a R450 re-registration fee (R500 if late). The page says the school's own correspondence is what counts if amounts differ.",
+      "notes": "Independent school in Winterveldt, Pretoria (Asamaths Institute of Learning, Pretoria campus). The 2027 fee page lists Grade R to Grade 9: Grade R R700 a month (R8,400 a year), Grade 1-3 R750, Grade 4-6 R800, Grade 7 R850, Grade 8-9 R900 a month. Fees can be paid monthly (by the 3rd), per term (by the 3rd) or yearly (before 31 January). Registration for new learners is R1,000 (non-refundable); returning learners pay a R450 re-registration fee (R500 if late). The page says the school's own correspondence is what counts if amounts differ.",
       "byGrade": [
         {
           "grade": "Gr R",
