@@ -264,7 +264,7 @@
       "short": "KZN",
       "file": "schools/za-kzn.json",
       "rules": "rules/za-kzn.json",
-      "schoolCount": 87,
+      "schoolCount": 88,
       "updated": "2027-01",
       "ids": [
         "waterfall-preparatory",
@@ -353,7 +353,8 @@
         "cordwalles-preparatory-school",
         "howick-high-school",
         "windsor-secondary-school",
-        "creston-college"
+        "creston-college",
+        "nkosiyethu-primary-school"
       ],
       "bounds": [
         -30.8726,
