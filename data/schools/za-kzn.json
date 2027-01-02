@@ -9993,5 +9993,60 @@
         "included": false
       }
     ]
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "sports": [],
+    "lastChecked": "2027-01-02",
+    "postcode": null,
+    "id": "nkosiyethu-primary-school",
+    "name": "Nkosiyethu Primary School",
+    "type": "Public",
+    "phase": "Primary",
+    "grades": null,
+    "area": "Nongoma",
+    "city": "Nongoma",
+    "province": "KwaZulu-Natal",
+    "address": "Vryheid-Nongoma Road, Nongoma",
+    "lat": -27.8959,
+    "lng": 31.6414,
+    "website": "https://www.nkosiyethu.co.za/",
+    "phone": "035 831 0112",
+    "emis": "500232804",
+    "quintile": 4,
+    "sources": [
+      "https://www.nkosiyethu.co.za/newsflash"
+    ],
+    "aftercare": {
+      "available": null,
+      "monthly": null
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "fees": {
+      "sourceKind": "the school's 2027 fee notice",
+      "year": 2027,
+      "yearly": 2770,
+      "monthly": null,
+      "instalments": null,
+      "registration": null,
+      "deposit": null,
+      "notes": "Fee-charging public primary school (quintile 4) in Nongoma, Zululand, with day scholars and boarders. The 2027 day-scholar school fee is R2,770 a year (previously R2,270). It is paid as a R500 registration fee towards the annual fee, then R1,135 by the end of Term 1 and R1,135 by the end of Term 2; parents are encouraged to pay the full R2,770 by the end of Term 2. Boarding fees for 2027 are R20,000 a year (previously R18,000): a R4,000 commitment payment before school opens in January 2027, then R4,000 each term for four terms. The page lists boarding as a separate schedule and does not say whether it includes the day-scholar fee."
+    },
+    "hiddenCosts": [
+      {
+        "item": "Boarding fees",
+        "amount": 20000,
+        "frequency": "yearly",
+        "note": "Boarders only: R4,000 commitment payment before school opens in January 2027, then R4,000 a term for four terms. The page does not say whether this includes the day-scholar fee.",
+        "applies": "boarders",
+        "included": false
+      }
+    ]
   }
 ]

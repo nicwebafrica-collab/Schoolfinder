@@ -19049,5 +19049,215 @@
         "included": false
       }
     ]
+  },
+  {
+    "email": null,
+    "language": null,
+    "country": "ZA",
+    "outings": [],
+    "sports": [],
+    "lastChecked": "2027-01-02",
+    "postcode": null,
+    "id": "sunward-christian-academy",
+    "name": "Sunward Christian Academy",
+    "type": "Private",
+    "phase": "Combined",
+    "grades": "Gr R-11",
+    "area": "Parkrand",
+    "city": "Boksburg",
+    "province": "Gauteng",
+    "address": "Corner Trichardts Road and Schreiner Street, Parkrand, Boksburg",
+    "lat": -26.2498,
+    "lng": 28.2645,
+    "website": "https://scacademy.co.za/",
+    "phone": "011 896 1276",
+    "emis": "700400048",
+    "quintile": null,
+    "sources": [
+      "https://scacademy.co.za/fee-structures/"
+    ],
+    "aftercare": {
+      "available": true,
+      "monthly": 880,
+      "note": "Grade RR to 6: R880 a month, including school-holiday care except in December"
+    },
+    "transport": {
+      "available": null,
+      "monthly": null
+    },
+    "fees": {
+      "sourceKind": "the school's 2027 fee page",
+      "year": 2027,
+      "yearly": 39600,
+      "monthly": 3300,
+      "instalments": 12,
+      "registration": 5500,
+      "deposit": null,
+      "notes": "Independent Christian school in Parkrand, Boksburg. 2027 fees for new enrolments, Grade RR to Grade 11 (the page prints no Grade 12 fees). Three options, choose one: 12 monthly payments by the 3rd of each month (Grade R R3,300, Grade 1 R5,700, up to R7,200 in Grade 11), two payments in January and June, or one payment by 3 January 2027 (saves R1,400 to R4,400 a year against monthly). Grade RR: R2,350 a month. 'Registration' is the registration package, paid on registering: R4,300 to R5,500 by grade (Grade RR and R include textbooks). Every grade also pays a compulsory capital development fee of R100 a month. Families with more than one child get 2.5% off monthly tuition. Extra tests (Grade 6, 7 and 9, R282 to R366), an aptitude test (about R450) and hearing and vision screening (about R400) are charged separately.",
+      "byGrade": [
+        {
+          "grade": "Gr R",
+          "yearly": 39600,
+          "monthly": 3300,
+          "registration": 5500
+        },
+        {
+          "grade": "Gr 1",
+          "yearly": 68400,
+          "monthly": 5700,
+          "registration": 4500
+        },
+        {
+          "grade": "Gr 2",
+          "yearly": 70200,
+          "monthly": 5850,
+          "registration": 4300
+        },
+        {
+          "grade": "Gr 3",
+          "yearly": 70200,
+          "monthly": 5850,
+          "registration": 4300
+        },
+        {
+          "grade": "Gr 4",
+          "yearly": 70200,
+          "monthly": 5850,
+          "registration": 4300
+        },
+        {
+          "grade": "Gr 5",
+          "yearly": 70200,
+          "monthly": 5850,
+          "registration": 4300
+        },
+        {
+          "grade": "Gr 6",
+          "yearly": 70200,
+          "monthly": 5850,
+          "registration": 4300
+        },
+        {
+          "grade": "Gr 7",
+          "yearly": 70800,
+          "monthly": 5900,
+          "registration": 4600
+        },
+        {
+          "grade": "Gr 8",
+          "yearly": 69600,
+          "monthly": 5800,
+          "registration": 4600
+        },
+        {
+          "grade": "Gr 9",
+          "yearly": 70800,
+          "monthly": 5900,
+          "registration": 4600
+        },
+        {
+          "grade": "Gr 10",
+          "yearly": 85200,
+          "monthly": 7100,
+          "registration": 4800
+        },
+        {
+          "grade": "Gr 11",
+          "yearly": 86400,
+          "monthly": 7200,
+          "registration": 4800
+        }
+      ]
+    },
+    "hiddenCosts": [
+      {
+        "item": "Capital development fee",
+        "amount": 100,
+        "frequency": "monthly",
+        "note": "Compulsory for every grade, R100 a month, not included in the school fees",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Textbooks and exercise books",
+        "amount": 3250,
+        "frequency": "yearly",
+        "note": "Gr 1-3: R3,250 for 2027, due by 30 November 2026 (Grade RR and R: in the registration package)",
+        "applies": "Gr 1-3",
+        "included": false
+      },
+      {
+        "item": "Textbooks and exercise books (Gr 4-6)",
+        "amount": 3600,
+        "frequency": "yearly",
+        "note": "Gr 4-6: R3,600 for 2027, due by 30 November 2026 (Grade RR and R: in the registration package)",
+        "applies": "Gr 4-6",
+        "included": false
+      },
+      {
+        "item": "Textbooks and exercise books (Gr 7)",
+        "amount": 5500,
+        "frequency": "yearly",
+        "note": "Gr 7: R5,500 for 2027, due by 30 November 2026 (Grade RR and R: in the registration package)",
+        "applies": "Gr 7",
+        "included": false
+      },
+      {
+        "item": "Textbooks and exercise books (Gr 8)",
+        "amount": 6400,
+        "frequency": "yearly",
+        "note": "Gr 8: R6,400 for 2027, due by 30 November 2026 (Grade RR and R: in the registration package)",
+        "applies": "Gr 8",
+        "included": false
+      },
+      {
+        "item": "Textbooks and exercise books (Gr 9)",
+        "amount": 6700,
+        "frequency": "yearly",
+        "note": "Gr 9: R6,700 for 2027, due by 30 November 2026 (Grade RR and R: in the registration package)",
+        "applies": "Gr 9",
+        "included": false
+      },
+      {
+        "item": "Textbooks and exercise books (Gr 10)",
+        "amount": 7600,
+        "frequency": "yearly",
+        "note": "Gr 10: R7,600 for 2027, due by 30 November 2026 (Grade RR and R: in the registration package)",
+        "applies": "Gr 10",
+        "included": false
+      },
+      {
+        "item": "Textbooks and exercise books (Gr 11)",
+        "amount": 7800,
+        "frequency": "yearly",
+        "note": "Gr 11: R7,800 for 2027, due by 30 November 2026 (Grade RR and R: in the registration package)",
+        "applies": "Gr 11",
+        "included": false
+      },
+      {
+        "item": "Concert fee",
+        "amount": 550,
+        "frequency": "once",
+        "note": "Once-off in 2027, by 30 April 2027",
+        "applies": "everyone",
+        "included": false
+      },
+      {
+        "item": "Leadership camp",
+        "amount": 4000,
+        "frequency": "once",
+        "note": "About R4,000, in August, Grade 11",
+        "applies": "Gr 11",
+        "included": false
+      },
+      {
+        "item": "Consumer Studies lab fee",
+        "amount": 660,
+        "frequency": "per term",
+        "note": "R660 per trimester, Grade 8-11 learners who take Consumer Studies",
+        "applies": "optional",
+        "included": false
+      }
+    ]
   }
 ]

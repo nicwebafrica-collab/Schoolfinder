@@ -49,7 +49,7 @@
       "short": "Gauteng",
       "file": "schools/za-gp.json",
       "rules": null,
-      "schoolCount": 197,
+      "schoolCount": 198,
       "updated": "2027-01",
       "ids": [
         "curro-pretoria-primary",
@@ -248,7 +248,8 @@
         "curro-helderwyk",
         "parkhurst-primary-school",
         "curro-thatchfield",
-        "asamaths-institute-of-learning-pretoria"
+        "asamaths-institute-of-learning-pretoria",
+        "sunward-christian-academy"
       ],
       "bounds": [
         -26.7360185101,
@@ -264,7 +265,7 @@
       "short": "KZN",
       "file": "schools/za-kzn.json",
       "rules": "rules/za-kzn.json",
-      "schoolCount": 87,
+      "schoolCount": 88,
       "updated": "2027-01",
       "ids": [
         "waterfall-preparatory",
@@ -353,7 +354,8 @@
         "cordwalles-preparatory-school",
         "howick-high-school",
         "windsor-secondary-school",
-        "creston-college"
+        "creston-college",
+        "nkosiyethu-primary-school"
       ],
       "bounds": [
         -30.8726,
